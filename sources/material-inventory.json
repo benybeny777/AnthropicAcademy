@@ -1,0 +1,743 @@
+{
+  "capturedAt": "2026-07-30",
+  "course": "Claude 101",
+  "lessons": [
+    {
+      "id": "383389",
+      "title": "What is Claude?",
+      "chapter": "Meet Claude",
+      "url": "https://anthropic.skilljar.com/claude-101/383389",
+      "sourceFile": "sources/claude-101/383389.txt",
+      "assets": [
+        {
+          "download": "",
+          "href": "https://claude.com/resources/use-cases",
+          "kind": "",
+          "src": "",
+          "tag": "A",
+          "text": "use-case gallery",
+          "type": ""
+        },
+        {
+          "download": "",
+          "href": "https://anthropic.skilljar.com/ai-capabilities-and-limitations",
+          "kind": "",
+          "src": "",
+          "tag": "A",
+          "text": "AI Capabilities",
+          "type": ""
+        },
+        {
+          "download": "",
+          "href": "https://Claude.ai",
+          "kind": "",
+          "src": "",
+          "tag": "A",
+          "text": "Claude.ai",
+          "type": ""
+        },
+        {
+          "download": "",
+          "href": "https://claude.com/product/claude-code",
+          "kind": "",
+          "src": "",
+          "tag": "A",
+          "text": "Claude Code",
+          "type": ""
+        },
+        {
+          "download": "",
+          "href": "https://claude.com/claude-and-slack",
+          "kind": "",
+          "src": "",
+          "tag": "A",
+          "text": "@Claude",
+          "type": ""
+        },
+        {
+          "download": "",
+          "href": "https://claude.ai/design",
+          "kind": "",
+          "src": "",
+          "tag": "A",
+          "text": "Claude Design",
+          "type": ""
+        },
+        {
+          "download": "",
+          "href": "https://support.claude.com/en/articles/13892150-work-across-excel-powerpoint-and-word",
+          "kind": "",
+          "src": "",
+          "tag": "A",
+          "text": "Claude for Microsoft 365",
+          "type": ""
+        },
+        {
+          "download": "",
+          "href": "https://Claude.ai",
+          "kind": "",
+          "src": "",
+          "tag": "A",
+          "text": "Claude.ai",
+          "type": ""
+        },
+        {
+          "download": "",
+          "href": "https://anthropic.skilljar.com/claude-code-in-action",
+          "kind": "",
+          "src": "",
+          "tag": "A",
+          "text": "Claude Code in Action",
+          "type": ""
+        },
+        {
+          "download": "",
+          "href": "https://forms.gle/sY9ou5fqZBd3TjHF8",
+          "kind": "",
+          "src": "",
+          "tag": "A",
+          "text": "here",
+          "type": ""
+        }
+      ]
+    },
+    {
+      "id": "383390",
+      "title": "Your first conversation with Claude",
+      "chapter": "Meet Claude",
+      "url": "https://anthropic.skilljar.com/claude-101/383390",
+      "sourceFile": "sources/claude-101/383390.txt",
+      "assets": [
+        {
+          "download": "",
+          "href": "",
+          "kind": "",
+          "src": "https://www.youtube.com/embed/0vZ_UVLhSQQ",
+          "tag": "IFRAME",
+          "text": "",
+          "type": ""
+        },
+        {
+          "download": "",
+          "href": "https://www.anthropic.com/ai-fluency",
+          "kind": "",
+          "src": "",
+          "tag": "A",
+          "text": "Take our free AI Fluency course",
+          "type": ""
+        },
+        {
+          "download": "",
+          "href": "https://claude.com/resources/use-cases",
+          "kind": "",
+          "src": "",
+          "tag": "A",
+          "text": "use-case gallery",
+          "type": ""
+        },
+        {
+          "download": "",
+          "href": "https://forms.gle/sY9ou5fqZBd3TjHF8",
+          "kind": "",
+          "src": "",
+          "tag": "A",
+          "text": "here",
+          "type": ""
+        }
+      ]
+    },
+    {
+      "id": "383392",
+      "title": "Getting better results",
+      "chapter": "Meet Claude",
+      "url": "https://anthropic.skilljar.com/claude-101/383392",
+      "sourceFile": "sources/claude-101/383392.txt",
+      "assets": [
+        {
+          "download": "",
+          "href": "https://www.anthropic.com/ai-fluency",
+          "kind": "",
+          "src": "",
+          "tag": "A",
+          "text": "AI Fluency course",
+          "type": ""
+        },
+        {
+          "download": "",
+          "href": "",
+          "kind": "",
+          "src": "https://www.youtube.com/embed/Zzn-g8lvLMA",
+          "tag": "IFRAME",
+          "text": "",
+          "type": ""
+        },
+        {
+          "download": "",
+          "href": "https://forms.gle/sY9ou5fqZBd3TjHF8",
+          "kind": "",
+          "src": "",
+          "tag": "A",
+          "text": "here",
+          "type": ""
+        }
+      ]
+    },
+    {
+      "id": "440908",
+      "title": "How you'll work with Claude on your desktop",
+      "chapter": "Meet Claude",
+      "url": "https://anthropic.skilljar.com/claude-101/440908",
+      "sourceFile": "sources/claude-101/440908.txt",
+      "assets": [
+        {
+          "download": "",
+          "href": "https://anthropic.skilljar.com/claude-code-in-action",
+          "kind": "",
+          "src": "",
+          "tag": "A",
+          "text": "Claude Code in Action",
+          "type": ""
+        },
+        {
+          "download": "",
+          "href": "https://anthropic.skilljar.com/introduction-to-claude-cowork",
+          "kind": "",
+          "src": "",
+          "tag": "A",
+          "text": "Cowork in the cloud",
+          "type": ""
+        },
+        {
+          "download": "",
+          "href": "https://forms.gle/RvHPBwQt9ZmcDc1P9",
+          "kind": "",
+          "src": "",
+          "tag": "A",
+          "text": "here",
+          "type": ""
+        }
+      ]
+    },
+    {
+      "id": "383393",
+      "title": "Introduction to projects",
+      "chapter": "Organizing your work and knowledge",
+      "url": "https://anthropic.skilljar.com/claude-101/383393",
+      "sourceFile": "sources/claude-101/383393.txt",
+      "assets": [
+        {
+          "download": "",
+          "href": "",
+          "kind": "",
+          "src": "https://www.youtube.com/embed/GJ5jTgcbRHA",
+          "tag": "IFRAME",
+          "text": "",
+          "type": ""
+        },
+        {
+          "download": "",
+          "href": "https://support.anthropic.com/en/articles/9519177-how-can-i-create-and-manage-projects",
+          "kind": "",
+          "src": "",
+          "tag": "A",
+          "text": "Anthropic Help Center",
+          "type": ""
+        },
+        {
+          "download": "",
+          "href": "https://forms.gle/sY9ou5fqZBd3TjHF8",
+          "kind": "",
+          "src": "",
+          "tag": "A",
+          "text": "here",
+          "type": ""
+        }
+      ]
+    },
+    {
+      "id": "383394",
+      "title": "Creating with artifacts",
+      "chapter": "Organizing your work and knowledge",
+      "url": "https://anthropic.skilljar.com/claude-101/383394",
+      "sourceFile": "sources/claude-101/383394.txt",
+      "assets": [
+        {
+          "download": "",
+          "href": "https://forms.gle/sY9ou5fqZBd3TjHF8",
+          "kind": "",
+          "src": "",
+          "tag": "A",
+          "text": "here",
+          "type": ""
+        }
+      ]
+    },
+    {
+      "id": "383396",
+      "title": "Working with skills",
+      "chapter": "Organizing your work and knowledge",
+      "url": "https://anthropic.skilljar.com/claude-101/383396",
+      "sourceFile": "sources/claude-101/383396.txt",
+      "assets": [
+        {
+          "download": "",
+          "href": "",
+          "kind": "",
+          "src": "https://www.youtube.com/embed/LpGpwhORWr0?si=cqzbvB-BFxt39f4-",
+          "tag": "IFRAME",
+          "text": "",
+          "type": ""
+        },
+        {
+          "download": "",
+          "href": "",
+          "kind": "",
+          "src": "https://downloads.intercomcdn.com/i/o/lupk8zyo/1789944703/e9af099affd9b52e18cf9decd373/8ecc03cc-e50b-43b0-8694-c500638cb781",
+          "tag": "IMG",
+          "text": "",
+          "type": ""
+        },
+        {
+          "download": "",
+          "href": "https://support.claude.com/en/articles/12512176-what-are-skills",
+          "kind": "",
+          "src": "",
+          "tag": "A",
+          "text": "Anthropic Help Center",
+          "type": ""
+        },
+        {
+          "download": "",
+          "href": "https://forms.gle/sY9ou5fqZBd3TjHF8",
+          "kind": "",
+          "src": "",
+          "tag": "A",
+          "text": "here",
+          "type": ""
+        }
+      ]
+    },
+    {
+      "id": "383397",
+      "title": "Connecting your tools",
+      "chapter": "Expanding Claude's reach",
+      "url": "https://anthropic.skilljar.com/claude-101/383397",
+      "sourceFile": "sources/claude-101/383397.txt",
+      "assets": [
+        {
+          "download": "",
+          "href": "https://claude.ai/download",
+          "kind": "",
+          "src": "",
+          "tag": "A",
+          "text": "Claude Desktop app",
+          "type": ""
+        },
+        {
+          "download": "",
+          "href": "https://support.anthropic.com/en/articles/11176164-pre-built-web-connectors-using-remote-mcp",
+          "kind": "",
+          "src": "",
+          "tag": "A",
+          "text": "Anthropic Help Center",
+          "type": ""
+        },
+        {
+          "download": "",
+          "href": "https://forms.gle/sY9ou5fqZBd3TjHF8",
+          "kind": "",
+          "src": "",
+          "tag": "A",
+          "text": "here",
+          "type": ""
+        }
+      ]
+    },
+    {
+      "id": "383398",
+      "title": "Enterprise search",
+      "chapter": "Expanding Claude's reach",
+      "url": "https://anthropic.skilljar.com/claude-101/383398",
+      "sourceFile": "sources/claude-101/383398.txt",
+      "assets": [
+        {
+          "download": "",
+          "href": "https://support.claude.com/en/articles/12489464-using-enterprise-search",
+          "kind": "",
+          "src": "",
+          "tag": "A",
+          "text": "Anthropic Help Center",
+          "type": ""
+        },
+        {
+          "download": "",
+          "href": "https://forms.gle/sY9ou5fqZBd3TjHF8",
+          "kind": "",
+          "src": "",
+          "tag": "A",
+          "text": "here",
+          "type": ""
+        }
+      ]
+    },
+    {
+      "id": "383399",
+      "title": "Research for deep dives",
+      "chapter": "Expanding Claude's reach",
+      "url": "https://anthropic.skilljar.com/claude-101/383399",
+      "sourceFile": "sources/claude-101/383399.txt",
+      "assets": [
+        {
+          "download": "",
+          "href": "https://support.anthropic.com/en/articles/11088861-using-research-on-claude-ai",
+          "kind": "",
+          "src": "",
+          "tag": "A",
+          "text": "Anthropic Help Center",
+          "type": ""
+        },
+        {
+          "download": "",
+          "href": "https://forms.gle/sY9ou5fqZBd3TjHF8",
+          "kind": "",
+          "src": "",
+          "tag": "A",
+          "text": "here",
+          "type": ""
+        }
+      ]
+    },
+    {
+      "id": "383401",
+      "title": "Claude in action: use-cases by role",
+      "chapter": "Putting it all together",
+      "url": "https://anthropic.skilljar.com/claude-101/383401",
+      "sourceFile": "sources/claude-101/383401.txt",
+      "assets": [
+        {
+          "download": "",
+          "href": "https://claude.com/resources/use-cases/generate-project-status-reports",
+          "kind": "",
+          "src": "",
+          "tag": "A",
+          "text": "Generate project status reports",
+          "type": ""
+        },
+        {
+          "download": "",
+          "href": "https://claude.com/resources/use-cases/analyze-patterns-in-user-feedback",
+          "kind": "",
+          "src": "",
+          "tag": "A",
+          "text": "Analyze patterns in user feedback",
+          "type": ""
+        },
+        {
+          "download": "",
+          "href": "https://claude.com/resources/use-cases/package-your-brand-guidelines-in-a-skill",
+          "kind": "",
+          "src": "",
+          "tag": "A",
+          "text": "Package your brand guidelines in a skill",
+          "type": ""
+        },
+        {
+          "download": "",
+          "href": "https://claude.com/resources/use-cases/build-a-battle-card-library",
+          "kind": "",
+          "src": "",
+          "tag": "A",
+          "text": "Build a battle card library",
+          "type": ""
+        },
+        {
+          "download": "",
+          "href": "https://claude.com/resources/use-cases/prepare-for-sales-deals",
+          "kind": "",
+          "src": "",
+          "tag": "A",
+          "text": "Prepare for sales deals",
+          "type": ""
+        },
+        {
+          "download": "",
+          "href": "https://claude.com/resources/use-cases/create-sales-reports",
+          "kind": "",
+          "src": "",
+          "tag": "A",
+          "text": "Create sales reports",
+          "type": ""
+        },
+        {
+          "download": "",
+          "href": "https://claude.com/resources/use-cases/analyze-campaign-performance",
+          "kind": "",
+          "src": "",
+          "tag": "A",
+          "text": "Analyze campaign performance",
+          "type": ""
+        },
+        {
+          "download": "",
+          "href": "https://claude.com/resources/use-cases/adapt-content-across-platforms",
+          "kind": "",
+          "src": "",
+          "tag": "A",
+          "text": "Adapt content across platforms",
+          "type": ""
+        },
+        {
+          "download": "",
+          "href": "https://claude.com/resources/use-cases/build-financial-models",
+          "kind": "",
+          "src": "",
+          "tag": "A",
+          "text": "Build financial models",
+          "type": ""
+        },
+        {
+          "download": "",
+          "href": "https://claude.com/resources/use-cases/draft-investment-memos",
+          "kind": "",
+          "src": "",
+          "tag": "A",
+          "text": "Draft investment memos",
+          "type": ""
+        },
+        {
+          "download": "",
+          "href": "https://claude.com/resources/use-cases/understand-and-extend-an-inherited-spreadsheet",
+          "kind": "",
+          "src": "",
+          "tag": "A",
+          "text": "Understand and extend an inherited spreadsheet",
+          "type": ""
+        },
+        {
+          "download": "",
+          "href": "https://claude.com/resources/use-cases/create-new-hire-onboarding-guides",
+          "kind": "",
+          "src": "",
+          "tag": "A",
+          "text": "Create new hire onboarding guides",
+          "type": ""
+        },
+        {
+          "download": "",
+          "href": "https://claude.com/resources/use-cases/track-discovery-timelines-and-analyze-patterns",
+          "kind": "",
+          "src": "",
+          "tag": "A",
+          "text": "Track discovery timelines and analyze patterns",
+          "type": ""
+        },
+        {
+          "download": "",
+          "href": "https://claude.com/resources/use-cases/plan-your-literature-review",
+          "kind": "",
+          "src": "",
+          "tag": "A",
+          "text": "Plan your literature review",
+          "type": ""
+        },
+        {
+          "download": "",
+          "href": "https://claude.com/resources/use-cases/verify-statistics-from-raw-data",
+          "kind": "",
+          "src": "",
+          "tag": "A",
+          "text": "Verify statistics from raw data",
+          "type": ""
+        },
+        {
+          "download": "",
+          "href": "https://claude.com/resources/use-cases",
+          "kind": "",
+          "src": "",
+          "tag": "A",
+          "text": "Use Case Gallery",
+          "type": ""
+        },
+        {
+          "download": "",
+          "href": "https://forms.gle/sY9ou5fqZBd3TjHF8",
+          "kind": "",
+          "src": "",
+          "tag": "A",
+          "text": "here",
+          "type": ""
+        }
+      ]
+    },
+    {
+      "id": "383402",
+      "title": "Other ways to work with Claude",
+      "chapter": "Putting it all together",
+      "url": "https://anthropic.skilljar.com/claude-101/383402",
+      "sourceFile": "sources/claude-101/383402.txt",
+      "assets": [
+        {
+          "download": "",
+          "href": "https://Claude.ai",
+          "kind": "",
+          "src": "",
+          "tag": "A",
+          "text": "Claude.ai",
+          "type": ""
+        },
+        {
+          "download": "",
+          "href": "",
+          "kind": "",
+          "src": "https://www.youtube.com/embed/s-avRazvmLg",
+          "tag": "IFRAME",
+          "text": "",
+          "type": ""
+        },
+        {
+          "download": "",
+          "href": "",
+          "kind": "",
+          "src": "https://www.youtube.com/embed/VojDzHaciKQ",
+          "tag": "IFRAME",
+          "text": "",
+          "type": ""
+        },
+        {
+          "download": "",
+          "href": "",
+          "kind": "",
+          "src": "https://www.youtube.com/embed/8ZRTSIRWLu4",
+          "tag": "IFRAME",
+          "text": "",
+          "type": ""
+        },
+        {
+          "download": "",
+          "href": "https://support.claude.com/en/articles/14855664-use-claude-for-outlook",
+          "kind": "",
+          "src": "",
+          "tag": "A",
+          "text": "Claude for Outlook",
+          "type": ""
+        },
+        {
+          "download": "",
+          "href": "",
+          "kind": "",
+          "src": "https://www.youtube.com/embed/IypXvHej9eY",
+          "tag": "IFRAME",
+          "text": "",
+          "type": ""
+        },
+        {
+          "download": "",
+          "href": "https://forms.gle/sY9ou5fqZBd3TjHF8",
+          "kind": "",
+          "src": "",
+          "tag": "A",
+          "text": "here",
+          "type": ""
+        }
+      ]
+    },
+    {
+      "id": "385338",
+      "title": "What's next?",
+      "chapter": "Conclusion & certificate",
+      "url": "https://anthropic.skilljar.com/claude-101/385338",
+      "sourceFile": "sources/claude-101/385338.txt",
+      "assets": [
+        {
+          "download": "",
+          "href": "https://www.anthropic.com/ai-fluency",
+          "kind": "",
+          "src": "",
+          "tag": "A",
+          "text": "AI Fluency courses",
+          "type": ""
+        },
+        {
+          "download": "",
+          "href": "https://anthropic.skilljar.com/ai-capabilities-and-limitations",
+          "kind": "",
+          "src": "",
+          "tag": "A",
+          "text": "AI Capabilities and Limitations",
+          "type": ""
+        },
+        {
+          "download": "",
+          "href": "https://claude.com/resources/use-cases",
+          "kind": "",
+          "src": "",
+          "tag": "A",
+          "text": "Use Case Gallery",
+          "type": ""
+        },
+        {
+          "download": "",
+          "href": "https://support.anthropic.com/",
+          "kind": "",
+          "src": "",
+          "tag": "A",
+          "text": "Anthropic Help Center",
+          "type": ""
+        },
+        {
+          "download": "",
+          "href": "https://docs.claude.com/en/docs/build-with-claude/prompt-engineering/overview",
+          "kind": "",
+          "src": "",
+          "tag": "A",
+          "text": "Prompting documentation",
+          "type": ""
+        },
+        {
+          "download": "",
+          "href": "https://anthropic.skilljar.com/claude-code-in-action",
+          "kind": "",
+          "src": "",
+          "tag": "A",
+          "text": "Claude Code in Action",
+          "type": ""
+        },
+        {
+          "download": "",
+          "href": "https://anthropic.skilljar.com/introduction-to-claude-cowork",
+          "kind": "",
+          "src": "",
+          "tag": "A",
+          "text": "Introduction to Claude Cowork",
+          "type": ""
+        },
+        {
+          "download": "",
+          "href": "https://claude.com/connectors",
+          "kind": "",
+          "src": "",
+          "tag": "A",
+          "text": "Connector Directory",
+          "type": ""
+        },
+        {
+          "download": "",
+          "href": "https://docs.google.com/forms/d/e/1FAIpQLSfQaHi3t78qf7Jx7GubgMhCvurP5C7CcnaFxEwqBYl5nWyGKA/viewform?usp=sharing&ouid=109248321071652123872",
+          "kind": "",
+          "src": "",
+          "tag": "A",
+          "text": "here",
+          "type": ""
+        }
+      ]
+    },
+    {
+      "id": "385349",
+      "title": "Certificate of completion",
+      "chapter": "Conclusion & certificate",
+      "url": "https://anthropic.skilljar.com/claude-101/385349",
+      "sourceFile": "sources/claude-101/385349.txt",
+      "assets": []
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Claude 101 日本語学習版</title>
+  <meta name="description" content="Anthropic Academy Claude 101を日本語で学ぶためのオフライン教材">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#lesson-content">本文へ移動</a>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="講座目次">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">C</div>
+        <div>
+          <p class="eyebrow">ANTHROPIC ACADEMY</p>
+          <h1>Claude 101</h1>
+          <p>日本語学習版</p>
+        </div>
+      </div>
+      <div class="sidebar-tools">
+        <label class="search-box">
+          <span aria-hidden="true">⌕</span>
+          <span class="sr-only">全文検索</span>
+          <input id="search-input" type="search" placeholder="レッスンを全文検索" autocomplete="off">
+          <kbd>/</kbd>
+        </label>
+        <div id="search-results" class="search-results" hidden></div>
+      </div>
+      <div class="progress-card">
+        <div>
+          <span>学習進捗</span>
+          <strong id="progress-label">0 / 14</strong>
+        </div>
+        <div class="progress-track" aria-hidden="true"><span id="progress-bar"></span></div>
+      </div>
+      <nav id="course-nav" class="course-nav"></nav>
+      <footer class="sidebar-footer">
+        <span>オフライン対応</span>
+        <span>取得日 2026-07-30</span>
+      </footer>
+    </aside>
+
+    <div class="main-column">
+      <header class="topbar">
+        <button id="menu-button" class="icon-button menu-button" type="button" aria-label="目次を開く" aria-expanded="false">☰</button>
+        <div class="crumbs" id="crumbs"></div>
+        <button id="theme-button" class="theme-button" type="button" aria-label="テーマを切り替える">
+          <span id="theme-icon" aria-hidden="true">☾</span>
+          <span id="theme-label">ダーク</span>
+        </button>
+      </header>
+
+      <main id="lesson-content" tabindex="-1"></main>
+
+      <footer class="lesson-footer">
+        <button id="prev-button" class="pager-button" type="button">
+          <span aria-hidden="true">←</span>
+          <span><small>前へ</small><strong id="prev-label">—</strong></span>
+        </button>
+        <button id="next-button" class="pager-button pager-next" type="button">
+          <span><small>次へ</small><strong id="next-label">—</strong></span>
+          <span aria-hidden="true">→</span>
+        </button>
+      </footer>
+    </div>
+  </div>
+  <div id="sidebar-backdrop" class="sidebar-backdrop" hidden></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="lessons.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
