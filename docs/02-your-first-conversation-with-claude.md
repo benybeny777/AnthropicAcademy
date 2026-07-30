@@ -4,8 +4,8 @@
 
 - 章: Claudeとの出会い
 - 目安時間: 20分
-- レッスンID: 383390
 - 原文スナップショット: [`sources/claude-101/383390.txt`](../sources/claude-101/383390.txt)
+- 原講座ページ: https://anthropic.skilljar.com/claude-101/383390
 
 ## 概要
 
@@ -70,4 +70,4 @@ YouTube動画（0vZ_UVLhSQQ）は確認しましたが、字幕ファイルを�
 
 ---
 
-⬅️ 前: [Claudeとは？](01-what-is-claude.md) ・ 📚 [目次](README.md) ・ ➡️ 次: [より良い結果を得る](03-getting-better-results.md)
+⬅️ 前: [Claudeとは？](01-what-is-claude.md) ・ 📚 [目次](../README.md) ・ ➡️ 次: [より良い結果を得る](03-getting-better-results.md)

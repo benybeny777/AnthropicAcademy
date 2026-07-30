@@ -4,8 +4,8 @@
 
 - 章: 仕事と知識を整理する
 - 目安時間: 20分
-- レッスンID: 383394
 - 原文スナップショット: [`sources/claude-101/383394.txt`](../sources/claude-101/383394.txt)
+- 原講座ページ: https://anthropic.skilljar.com/claude-101/383394
 
 ## 概要
 
@@ -69,4 +69,4 @@ Artifactsを、会話の横に独立して表示され、編集・再利用・�
 
 ---
 
-⬅️ 前: [Projects入門](05-introduction-to-projects.md) ・ 📚 [目次](README.md) ・ ➡️ 次: [Skillsを使う](07-working-with-skills.md)
+⬅️ 前: [Projects入門](05-introduction-to-projects.md) ・ 📚 [目次](../README.md) ・ ➡️ 次: [Skillsを使う](07-working-with-skills.md)

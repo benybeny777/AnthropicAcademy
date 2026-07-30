@@ -4,8 +4,8 @@
 
 - 章: Claudeの到達範囲を広げる
 - 目安時間: 15分
-- レッスンID: 383399
 - 原文スナップショット: [`sources/claude-101/383399.txt`](../sources/claude-101/383399.txt)
+- 原講座ページ: https://anthropic.skilljar.com/claude-101/383399
 
 ## 概要
 
@@ -71,4 +71,4 @@ Claudeは調査計画を立て、複数の検索を実行し、発見した情�
 
 ---
 
-⬅️ 前: [Enterprise Search](09-enterprise-search.md) ・ 📚 [目次](README.md) ・ ➡️ 次: [役割別の活用例](11-claude-in-action-use-cases-by-role.md)
+⬅️ 前: [Enterprise Search](09-enterprise-search.md) ・ 📚 [目次](../README.md) ・ ➡️ 次: [役割別の活用例](11-claude-in-action-use-cases-by-role.md)

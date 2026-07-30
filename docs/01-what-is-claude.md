@@ -4,8 +4,8 @@
 
 - 章: Claudeとの出会い
 - 目安時間: 15分
-- レッスンID: 383389
 - 原文スナップショット: [`sources/claude-101/383389.txt`](../sources/claude-101/383389.txt)
+- 原講座ページ: https://anthropic.skilljar.com/claude-101/383389
 
 ## 概要
 
@@ -65,4 +65,4 @@ Claudeの価値は、単発の事実を返すことだけではありません�
 
 ---
 
-📚 [目次](README.md) ・ ➡️ 次: [Claudeとの最初の会話](02-your-first-conversation-with-claude.md)
+📚 [目次](../README.md) ・ ➡️ 次: [Claudeとの最初の会話](02-your-first-conversation-with-claude.md)

@@ -4,8 +4,8 @@
 
 - 章: 修了と次の学習
 - 目安時間: 5分
-- レッスンID: 385338
 - 原文スナップショット: [`sources/claude-101/385338.txt`](../sources/claude-101/385338.txt)
+- 原講座ページ: https://anthropic.skilljar.com/claude-101/385338
 
 ## 概要
 
@@ -69,4 +69,4 @@ Claudeへ渡す文脈: [対象読者・資料・制約]
 
 ---
 
-⬅️ 前: [Claudeを使うその他の場所](12-other-ways-to-work-with-claude.md) ・ 📚 [目次](README.md) ・ ➡️ 次: [修了証](14-certificate-of-completion.md)
+⬅️ 前: [Claudeを使うその他の場所](12-other-ways-to-work-with-claude.md) ・ 📚 [目次](../README.md) ・ ➡️ 次: [修了証](14-certificate-of-completion.md)

@@ -4,8 +4,8 @@
 
 - 章: Claudeの到達範囲を広げる
 - 目安時間: 20分
-- レッスンID: 383397
 - 原文スナップショット: [`sources/claude-101/383397.txt`](../sources/claude-101/383397.txt)
+- 原講座ページ: https://anthropic.skilljar.com/claude-101/383397
 
 ## 概要
 
@@ -70,4 +70,4 @@ Claudeが見られる範囲は原則として接続した利用者の権限範�
 
 ---
 
-⬅️ 前: [Skillsを使う](07-working-with-skills.md) ・ 📚 [目次](README.md) ・ ➡️ 次: [Enterprise Search](09-enterprise-search.md)
+⬅️ 前: [Skillsを使う](07-working-with-skills.md) ・ 📚 [目次](../README.md) ・ ➡️ 次: [Enterprise Search](09-enterprise-search.md)

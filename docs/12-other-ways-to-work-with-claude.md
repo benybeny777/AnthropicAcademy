@@ -4,8 +4,8 @@
 
 - 章: 学びを統合する
 - 目安時間: 10分
-- レッスンID: 383402
 - 原文スナップショット: [`sources/claude-101/383402.txt`](../sources/claude-101/383402.txt)
+- 原講座ページ: https://anthropic.skilljar.com/claude-101/383402
 
 ## 概要
 
@@ -69,4 +69,4 @@ YouTube動画4本（s-avRazvmLg、VojDzHaciKQ、8ZRTSIRWLu4、IypXvHej9eY）は�
 
 ---
 
-⬅️ 前: [役割別の活用例](11-claude-in-action-use-cases-by-role.md) ・ 📚 [目次](README.md) ・ ➡️ 次: [次に進む](13-what-s-next.md)
+⬅️ 前: [役割別の活用例](11-claude-in-action-use-cases-by-role.md) ・ 📚 [目次](../README.md) ・ ➡️ 次: [次に進む](13-what-s-next.md)

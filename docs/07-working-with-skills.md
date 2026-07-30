@@ -4,8 +4,8 @@
 
 - 章: 仕事と知識を整理する
 - 目安時間: 15分
-- レッスンID: 383396
 - 原文スナップショット: [`sources/claude-101/383396.txt`](../sources/claude-101/383396.txt)
+- 原講座ページ: https://anthropic.skilljar.com/claude-101/383396
 
 ## 概要
 
@@ -70,4 +70,4 @@ YouTube動画（LpGpwhORWr0）は確認しましたが字幕を取得できま�
 
 ---
 
-⬅️ 前: [Artifactsで作る](06-creating-with-artifacts.md) ・ 📚 [目次](README.md) ・ ➡️ 次: [ツールを接続する](08-connecting-your-tools.md)
+⬅️ 前: [Artifactsで作る](06-creating-with-artifacts.md) ・ 📚 [目次](../README.md) ・ ➡️ 次: [ツールを接続する](08-connecting-your-tools.md)

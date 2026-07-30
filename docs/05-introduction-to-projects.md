@@ -4,8 +4,8 @@
 
 - 章: 仕事と知識を整理する
 - 目安時間: 20分
-- レッスンID: 383393
 - 原文スナップショット: [`sources/claude-101/383393.txt`](../sources/claude-101/383393.txt)
+- 原講座ページ: https://anthropic.skilljar.com/claude-101/383393
 
 ## 概要
 
@@ -72,4 +72,4 @@ YouTube動画（GJ5jTgcbRHA）は確認しましたが、字幕ファイルを�
 
 ---
 
-⬅️ 前: [デスクトップでの3つの働き方](04-how-you-ll-work-with-claude-on-your-desktop.md) ・ 📚 [目次](README.md) ・ ➡️ 次: [Artifactsで作る](06-creating-with-artifacts.md)
+⬅️ 前: [デスクトップでの3つの働き方](04-how-you-ll-work-with-claude-on-your-desktop.md) ・ 📚 [目次](../README.md) ・ ➡️ 次: [Artifactsで作る](06-creating-with-artifacts.md)

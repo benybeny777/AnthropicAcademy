@@ -4,8 +4,8 @@
 
 - 章: 修了と次の学習
 - 目安時間: 0分
-- レッスンID: 385349
 - 原文スナップショット: [`sources/claude-101/385349.txt`](../sources/claude-101/385349.txt)
+- 原講座ページ: https://anthropic.skilljar.com/claude-101/385349
 
 ## 概要
 
@@ -59,4 +59,4 @@ Anthropic Academy上で講座を修了した後に扱われる修了証ページ
 
 ---
 
-⬅️ 前: [次に進む](13-what-s-next.md) ・ 📚 [目次](README.md)
+⬅️ 前: [次に進む](13-what-s-next.md) ・ 📚 [目次](../README.md)

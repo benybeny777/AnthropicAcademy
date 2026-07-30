@@ -4,8 +4,8 @@
 
 - 章: Claudeとの出会い
 - 目安時間: 6分
-- レッスンID: 440908
 - 原文スナップショット: [`sources/claude-101/440908.txt`](../sources/claude-101/440908.txt)
+- 原講座ページ: https://anthropic.skilljar.com/claude-101/440908
 
 ## 概要
 
@@ -66,4 +66,4 @@ Claude Code: このリポジトリの不具合を調査し、修正・テスト�
 
 ---
 
-⬅️ 前: [より良い結果を得る](03-getting-better-results.md) ・ 📚 [目次](README.md) ・ ➡️ 次: [Projects入門](05-introduction-to-projects.md)
+⬅️ 前: [より良い結果を得る](03-getting-better-results.md) ・ 📚 [目次](../README.md) ・ ➡️ 次: [Projects入門](05-introduction-to-projects.md)

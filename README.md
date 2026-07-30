@@ -1,74 +1,68 @@
 # Claude 101 日本語学習版
 
-Anthropic Academyの登録済み講座「Claude 101」を、内容を保ちながら日本語の学習教材として再構成したローカルHTMLです。外部CDNやオンラインAPIを使わず、教材の基本機能はオフラインで動作します。
+Claudeを日常業務で活用するための基礎、整理方法、外部ツール連携、実践例を学ぶ講座です。
 
-## 対象講座
+Anthropic Academyの登録済み講座「Claude 101」を、内容を保ちながら日本語の学習教材として再構成したものです。Markdownだけで構成しているので、GitHub上でこの目次からリンクをたどるだけで最初から最後まで読めます。アプリやサーバーの起動は不要です。
 
-- 講座: Claude 101
+- 原講座: Claude 101
 - 章: 5章
 - レッスン: 14件
+- 合計目安時間: 約186分
 - 原教材取得日: 2026-07-30
 
 登録されていない他のAnthropic Academy講座は、登録操作を行わず対象外としました。
 
-## GitHubで読む（Markdown版）
+## 目次
 
-ブラウザやローカルサーバーを使わずに、GitHub上でそのまま教材を読めます。
+最初のレッスンは [Claudeとは？](docs/01-what-is-claude.md) です。各ページの最後にある「前」「次」のリンクで読み進められます。
 
-- 目次: [`docs/README.md`](docs/README.md)
-- 各レッスン: [`docs/`](docs) 配下に講座順の番号付きMarkdown（14件）
+### 第1章 Claudeとの出会い
 
-Markdownは `lessons.js` の教材データから生成しています。教材を更新したときは次を実行し、生成物をコミットしてください。
+1. [Claudeとは？](docs/01-what-is-claude.md) — 15分（原題: What is Claude?）
+2. [Claudeとの最初の会話](docs/02-your-first-conversation-with-claude.md) — 20分（原題: Your first conversation with Claude）
+3. [より良い結果を得る](docs/03-getting-better-results.md) — 15分（原題: Getting better results）
+4. [デスクトップでの3つの働き方](docs/04-how-you-ll-work-with-claude-on-your-desktop.md) — 6分（原題: How you'll work with Claude on your desktop）
 
-```powershell
-node tools/generate-markdown.js
-```
+### 第2章 仕事と知識を整理する
 
-`docs/*.md` を直接編集すると再生成時に上書きされます。本文を直すときは `lessons.js` を編集してください。
+5. [Projects入門](docs/05-introduction-to-projects.md) — 20分（原題: Introduction to projects）
+6. [Artifactsで作る](docs/06-creating-with-artifacts.md) — 20分（原題: Creating with artifacts）
+7. [Skillsを使う](docs/07-working-with-skills.md) — 15分（原題: Working with skills）
 
-## 起動方法
+### 第3章 Claudeの到達範囲を広げる
 
-PowerShellでこのフォルダへ移動し、同梱のローカルサーバーを起動します。Node.js以外の追加パッケージは不要です。
+8. [ツールを接続する](docs/08-connecting-your-tools.md) — 20分（原題: Connecting your tools）
+9. [Enterprise Search](docs/09-enterprise-search.md) — 15分（原題: Enterprise search）
+10. [Researchで深く調べる](docs/10-research-for-deep-dives.md) — 15分（原題: Research for deep dives）
 
-```powershell
-cd C:\00_PG\AnthropicAcademy
-node serve-local.js
-```
+### 第4章 学びを統合する
 
-ブラウザで次を開きます。
+11. [役割別の活用例](docs/11-claude-in-action-use-cases-by-role.md) — 10分（原題: Claude in action: use-cases by role）
+12. [Claudeを使うその他の場所](docs/12-other-ways-to-work-with-claude.md) — 10分（原題: Other ways to work with Claude）
 
-```text
-http://127.0.0.1:8000/
-```
+### 第5章 修了と次の学習
 
-終了するときはPowerShellで `Ctrl+C` を押します。`index.html` を直接ダブルクリックしても基本表示はできますが、ブラウザのセキュリティ制約を避けるためローカルサーバーを推奨します。
+13. [次に進む](docs/13-what-s-next.md) — 5分（原題: What's next?）
+14. [修了証](docs/14-certificate-of-completion.md) — 0分（原題: Certificate of completion）
 
-## 生成ファイル
+## 各レッスンページの構成
 
-- `index.html` — 教材の入口
-- `styles.css` — レスポンシブ表示とライト／ダークテーマ
-- `app.js` — 目次、全文検索、前後移動、進捗、コピー機能
-- `lessons.js` — 日本語へ再構成した全レッスンの教材データ
-- `serve-local.js` — UTF-8で配信する追加パッケージ不要のローカルサーバー
-- `sources/material-inventory.json` — 調査したレッスンと素材の一覧
+- 概要 — そのレッスンで扱う範囲
+- 要点 — 押さえるべき項目の箇条書き
+- 詳細 — 見出しごとの解説
+- プロンプト・コード例 — そのまま試せる入力例
+- 確認問題 — 解答は折りたたみ表示（クリックで開く）
+- 取得できなかった素材 — 動画・字幕・PDFなどの欠落を明示
+- 末尾のナビゲーション — 前のレッスン／目次／次のレッスン
+
+## ファイル構成
+
+- `README.md` — この目次（入口）
+- `docs/NN-*.md` — レッスン本文14件（講座の並び順、ファイル名は英語原題）
 - `sources/claude-101/*.txt` — 各レッスンの取得時点の原文スナップショット
-- `docs/README.md` — GitHubで読むためのMarkdown目次
-- `docs/NN-*.md` — レッスンごとのMarkdown（`lessons.js` から生成）
-- `tools/generate-markdown.js` — `lessons.js` から `docs/` を生成するスクリプト
+- `sources/material-inventory.json` — 調査したレッスンと素材の一覧
 
-## 機能
-
-- 左側の講座・章・レッスン目次
-- 日本語本文を対象にした全文検索（`/` キーで検索欄へ移動）
-- 前へ／次へ移動
-- ライト／ダークテーマ
-- スマートフォン対応
-- `localStorage` による端末内の学習進捗保存
-- プロンプト／コードブロックのコピー
-- 各ページへの出典ローカルファイル名表示
-- 翻訳できなかった動画字幕や取得不能部分の明示
-
-進捗は公式Anthropic Academyへ送信されず、このブラウザ内だけに保存されます。
+本文はMarkdownが唯一の正本です。修正するときは該当する `docs/*.md` を直接編集してください。
 
 ## 教材調査結果
 
@@ -86,8 +80,8 @@ http://127.0.0.1:8000/
 - ダウンロード可能な補助教材
 - 修了証ページの具体的本文（取得時は `Loading...`）
 
-YouTube動画は外部依存になるためオフライン版へ埋め込まず、取得できなかった字幕を推測で翻訳していません。期限付き画像も安定したオフライン素材にならないため収録していません。
+YouTube動画は外部依存になるため収録せず、取得できなかった字幕を推測で翻訳していません。期限付き画像も安定した素材にならないため収録していません。各レッスンページの「取得できなかった素材」に該当箇所を記載しています。
 
 ## 認証情報について
 
-ログインID、パスワード、Cookie、アクセストークンは生成ファイルに保存していません。`sources` に保存した内容は教材本文と公開リンクの情報のみです。
+ログインID、パスワード、Cookie、アクセストークンはこのリポジトリに保存していません。`sources` に保存した内容は教材本文と公開リンクの情報のみです。学習の進捗も記録せず、公式Anthropic Academyへ送信されるものはありません。

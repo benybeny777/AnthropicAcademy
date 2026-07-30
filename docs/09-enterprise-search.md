@@ -4,8 +4,8 @@
 
 - 章: Claudeの到達範囲を広げる
 - 目安時間: 15分
-- レッスンID: 383398
 - 原文スナップショット: [`sources/claude-101/383398.txt`](../sources/claude-101/383398.txt)
+- 原講座ページ: https://anthropic.skilljar.com/claude-101/383398
 
 ## 概要
 
@@ -69,4 +69,4 @@ OwnerがAsk Your Orgから、文書用Connectorとチャット用Connectorを選
 
 ---
 
-⬅️ 前: [ツールを接続する](08-connecting-your-tools.md) ・ 📚 [目次](README.md) ・ ➡️ 次: [Researchで深く調べる](10-research-for-deep-dives.md)
+⬅️ 前: [ツールを接続する](08-connecting-your-tools.md) ・ 📚 [目次](../README.md) ・ ➡️ 次: [Researchで深く調べる](10-research-for-deep-dives.md)

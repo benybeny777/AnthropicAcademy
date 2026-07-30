@@ -4,8 +4,8 @@
 
 - 章: 学びを統合する
 - 目安時間: 10分
-- レッスンID: 383401
 - 原文スナップショット: [`sources/claude-101/383401.txt`](../sources/claude-101/383401.txt)
+- 原講座ページ: https://anthropic.skilljar.com/claude-101/383401
 
 ## 概要
 
@@ -69,4 +69,4 @@ Use Case Galleryの外部ページ本文はオフライン収録していませ�
 
 ---
 
-⬅️ 前: [Researchで深く調べる](10-research-for-deep-dives.md) ・ 📚 [目次](README.md) ・ ➡️ 次: [Claudeを使うその他の場所](12-other-ways-to-work-with-claude.md)
+⬅️ 前: [Researchで深く調べる](10-research-for-deep-dives.md) ・ 📚 [目次](../README.md) ・ ➡️ 次: [Claudeを使うその他の場所](12-other-ways-to-work-with-claude.md)

@@ -4,8 +4,8 @@
 
 - 章: Claudeとの出会い
 - 目安時間: 15分
-- レッスンID: 383392
 - 原文スナップショット: [`sources/claude-101/383392.txt`](../sources/claude-101/383392.txt)
+- 原講座ページ: https://anthropic.skilljar.com/claude-101/383392
 
 ## 概要
 
@@ -67,4 +67,4 @@ YouTube動画（Zzn-g8lvLMA）は確認しましたが、字幕ファイルを�
 
 ---
 
-⬅️ 前: [Claudeとの最初の会話](02-your-first-conversation-with-claude.md) ・ 📚 [目次](README.md) ・ ➡️ 次: [デスクトップでの3つの働き方](04-how-you-ll-work-with-claude-on-your-desktop.md)
+⬅️ 前: [Claudeとの最初の会話](02-your-first-conversation-with-claude.md) ・ 📚 [目次](../README.md) ・ ➡️ 次: [デスクトップでの3つの働き方](04-how-you-ll-work-with-claude-on-your-desktop.md)
