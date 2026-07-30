@@ -118,7 +118,7 @@ for (const course of catalog.courses) {
       if (!content.split(/\r?\n/).includes(`> 章: ${expectedChapter}`)) {
         errors.push(`${path.relative(ROOT, file)}: 章表示が日英併記ではありません`);
       }
-      if (!courseIndexContent.includes(`## ${expectedChapter}\n`)) {
+      if (!courseIndexContent.split(/\r?\n/).includes(`## ${expectedChapter}`)) {
         errors.push(`${path.relative(ROOT, courseIndex)}: 章目次が日英併記ではありません`);
       }
     }
