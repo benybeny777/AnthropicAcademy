@@ -9,34 +9,24 @@ const catalog = JSON.parse(
 const titleTranslations = JSON.parse(
   await fs.readFile(path.join(COURSES_DIR, "title-translations.json"), "utf8"),
 );
+// 講座ページではレッスン見出しがh2、レッスン内の節見出しがh3になる。
 const requiredHeadings = [
-  "## 概要",
-  "## 重要ポイント",
-  "## 詳しい解説",
-  "## コード例",
-  "## 確認問題",
-  "## 利用可能な素材",
-  "## 翻訳・要約できなかった箇所",
+  "### 概要",
+  "### 重要ポイント",
+  "### 詳しい解説",
+  "### コード例",
+  "### 確認問題",
+  "### 利用可能な素材",
+  "### 翻訳・要約できなかった箇所",
 ];
 const errors = [];
 
-function slugify(value) {
-  const slug = value
-    .normalize("NFKD")
-    .replace(/[^\x00-\x7F]/g, "")
-    .toLowerCase()
-    .replace(/&/g, " and ")
-    .replace(/[^a-z0-9]+/g, "-")
-    .replace(/^-+|-+$/g, "");
-  return slug || "lesson";
-}
-
-function lessonFilename(lesson) {
-  return `${String(lesson.index).padStart(3, "0")}-${slugify(lesson.title)}.md`;
-}
-
 function bilingual(japanese, english) {
   return japanese === english ? english : `${japanese}（${english}）`;
+}
+
+function lessonAnchor(index) {
+  return `lesson-${String(index).padStart(2, "0")}`;
 }
 
 async function exists(target) {
@@ -48,6 +38,16 @@ async function exists(target) {
   }
 }
 
+// 講座ページをレッスン単位へ切り出す。見出しの重複を避けるためアンカーで分割する。
+function splitLessons(content) {
+  const sections = new Map();
+  const parts = content.split(/^<a id="(lesson-\d+)"[^>]*><\/a>\s*$/m);
+  for (let i = 1; i < parts.length; i += 2) {
+    sections.set(parts[i], parts[i + 1] ?? "");
+  }
+  return sections;
+}
+
 const markdownFiles = [path.join(ROOT, "README.md"), path.join(COURSES_DIR, "README.md")];
 const rootCourseIndexContent = await fs.readFile(
   path.join(COURSES_DIR, "README.md"),
@@ -57,20 +57,23 @@ let lessonCount = 0;
 let emptySourceCount = 0;
 
 for (const course of catalog.courses) {
-  const courseIndex = path.join(COURSES_DIR, course.slug, "README.md");
-  markdownFiles.push(courseIndex);
-  if (!(await exists(courseIndex))) errors.push(`講座目次がありません: ${course.slug}`);
-  const courseIndexContent = (await exists(courseIndex))
-    ? await fs.readFile(courseIndex, "utf8")
-    : "";
-  const courseHeading = courseIndexContent.split(/\r?\n/, 1)[0] || "";
+  const coursePage = path.join(COURSES_DIR, course.slug, "README.md");
+  markdownFiles.push(coursePage);
+  if (!(await exists(coursePage))) {
+    errors.push(`講座ページがありません: ${course.slug}`);
+    continue;
+  }
+  const relativePage = path.relative(ROOT, coursePage);
+  const content = await fs.readFile(coursePage, "utf8");
+  const courseHeading = content.split(/\r?\n/, 1)[0] || "";
   if (
     !courseHeading.startsWith("# ") ||
     !courseHeading.includes(course.title) ||
     !/[ぁ-んァ-ヶ一-龠々ー]/u.test(courseHeading)
   ) {
-    errors.push(`${path.relative(ROOT, courseIndex)}: 講座H1が日英併記ではありません`);
+    errors.push(`${relativePage}: 講座H1が日英併記ではありません`);
   }
+
   const escapedSlug = course.slug.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
   const rootCourseLink = rootCourseIndexContent.match(
     new RegExp(`\\| \\[([^\\]]+)]\\(${escapedSlug}/README\\.md\\) \\|`),
@@ -83,75 +86,73 @@ for (const course of catalog.courses) {
     errors.push(`courses/README.md: ${course.title} の講座名が日英併記ではありません`);
   }
 
+  // 分割ファイルへ戻っていないか。
+  if (await exists(path.join(COURSES_DIR, course.slug, "lessons"))) {
+    errors.push(`${course.slug}: lessons/ が残っています（1講座＝1ページ形式ではありません）`);
+  }
+
+  // <details> の開閉。1ページ形式では閉じ忘れが後続レッスンを巻き込む。
+  const opened = (content.match(/<details>/g) || []).length;
+  const closed = (content.match(/<\/details>/g) || []).length;
+  if (opened !== closed) {
+    errors.push(`${relativePage}: <details>が${opened}個、</details>が${closed}個で対応しません`);
+  }
+
+  const lessonSections = splitLessons(content);
+
   for (const lesson of course.lessons) {
     lessonCount += 1;
-    const file = path.join(COURSES_DIR, course.slug, "lessons", lessonFilename(lesson));
-    markdownFiles.push(file);
-    if (!(await exists(file))) {
-      errors.push(`レッスンがありません: ${path.relative(ROOT, file)}`);
+    const anchor = lessonAnchor(lesson.index);
+    const section = lessonSections.get(anchor);
+    if (section === undefined) {
+      errors.push(`${relativePage}: レッスンのアンカーがありません ${anchor}`);
       continue;
     }
-    const content = await fs.readFile(file, "utf8");
+
     const translatedTitle = titleTranslations.titles[lesson.title];
     const chapter = lesson.chapter || "章情報なし";
     const translatedChapter = titleTranslations.chapters[chapter];
+
     if (!translatedTitle) {
-      errors.push(`${path.relative(ROOT, file)}: 日本語タイトル対応がありません`);
+      errors.push(`${relativePage}: 日本語タイトル対応がありません ${lesson.title}`);
     } else {
       const expectedTitle = bilingual(translatedTitle, lesson.title);
-      const h1 = content.split(/\r?\n/, 3)[1];
-      if (h1 !== `# ${expectedTitle}`) {
-        errors.push(`${path.relative(ROOT, file)}: H1が日英併記ではありません`);
+      if (!section.includes(`## ${lesson.index}. ${expectedTitle}`)) {
+        errors.push(`${relativePage}: レッスン見出しが日英併記ではありません ${anchor}`);
       }
-      if (
-        !courseIndexContent.includes(
-          `[${expectedTitle}](lessons/${lessonFilename(lesson)})`,
-        )
-      ) {
-        errors.push(`${path.relative(ROOT, courseIndex)}: 目次タイトルが日英併記ではありません`);
+      if (!content.includes(`[${expectedTitle}](#${anchor})`)) {
+        errors.push(`${relativePage}: 目次リンクがありません ${anchor}`);
       }
     }
+
     if (!translatedChapter) {
-      errors.push(`${path.relative(ROOT, file)}: 日本語章タイトル対応がありません`);
+      errors.push(`${relativePage}: 日本語章タイトル対応がありません ${chapter}`);
     } else {
       const expectedChapter = bilingual(translatedChapter, chapter);
-      if (!content.split(/\r?\n/).includes(`> 章: ${expectedChapter}`)) {
-        errors.push(`${path.relative(ROOT, file)}: 章表示が日英併記ではありません`);
-      }
-      if (!courseIndexContent.split(/\r?\n/).includes(`## ${expectedChapter}`)) {
-        errors.push(`${path.relative(ROOT, courseIndex)}: 章目次が日英併記ではありません`);
+      if (!new RegExp(`^# 第\\d+章 ${expectedChapter.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}$`, "m").test(content)) {
+        errors.push(`${relativePage}: 章見出しが日英併記ではありません ${expectedChapter}`);
       }
     }
-    const courseLine = content.match(
-      /^> 講座: \[([^\]]+)]\(\.\.\/README\.md\)\r?$/m,
-    );
-    if (
-      !courseLine ||
-      !courseLine[1].includes(course.title) ||
-      !/[ぁ-んァ-ヶ一-龠々ー]/u.test(courseLine[1])
-    ) {
-      errors.push(`${path.relative(ROOT, file)}: 講座名が日英併記ではありません`);
-    }
+
     for (const heading of requiredHeadings) {
-      if (!content.includes(heading)) {
-        errors.push(`${path.relative(ROOT, file)}: 見出し不足 ${heading}`);
+      if (!section.includes(heading)) {
+        errors.push(`${relativePage}: 見出し不足 ${heading} (${anchor})`);
       }
     }
-    if (!content.includes(`> 出典: [Anthropic Academy](${lesson.url})`)) {
-      errors.push(`${path.relative(ROOT, file)}: 出典URLが一致しません`);
+
+    if (!section.includes(`出典: [Anthropic Academy](${lesson.url})`)) {
+      errors.push(`${relativePage}: 出典URLが一致しません ${anchor}`);
     }
-    if (
-      !content.includes(
-        "> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）",
-      )
-    ) {
-      errors.push(`${path.relative(ROOT, file)}: ローカル出典ファイル名がありません`);
+
+    if (!section.includes("[↑ 目次へ戻る](#目次)")) {
+      errors.push(`${relativePage}: 目次へ戻るリンクがありません ${anchor}`);
     }
+
     if (!lesson.text) {
       emptySourceCount += 1;
       const link = `[Anthropic Academyで元ページを確認する](${lesson.url})`;
-      if (!content.includes(link)) {
-        errors.push(`${path.relative(ROOT, file)}: 取得不能ページへのリンクがありません`);
+      if (!section.includes(link)) {
+        errors.push(`${relativePage}: 取得不能ページへのリンクがありません ${anchor}`);
       }
     }
   }
@@ -162,7 +163,7 @@ for (const file of markdownFiles) {
   const content = await fs.readFile(file, "utf8");
   const relative = path.relative(ROOT, file);
 
-  if (/(?:�|窶|ﾂ|Ã|Â|譌･|縺)/u.test(content)) {
+  if (/(?:�|窶|ﾂ|Ã|Â|譌･|縺)/u.test(content)) {
     errors.push(`${relative}: 文字化けの疑いがあります`);
   }
   if (
@@ -176,7 +177,19 @@ for (const file of markdownFiles) {
   const linkPattern = /\[[^\]]*]\(([^)]+)\)/g;
   for (const match of content.matchAll(linkPattern)) {
     const href = match[1].trim().replace(/^<|>$/g, "");
-    if (!href || /^(?:https?:|mailto:|#)/i.test(href)) continue;
+    if (!href || /^(?:https?:|mailto:)/i.test(href)) continue;
+    if (href.startsWith("#")) {
+      // ページ内リンク。アンカーか見出しが存在するか確認する。
+      const fragment = href.slice(1);
+      if (
+        !content.includes(`id="${fragment}"`) &&
+        !content.includes(`name="${fragment}"`) &&
+        !new RegExp(`^#{1,6} ${fragment.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\s*$`, "m").test(content)
+      ) {
+        errors.push(`${relative}: ページ内リンク先がありません ${href}`);
+      }
+      continue;
+    }
     const targetPart = decodeURIComponent(href.split("#")[0].split("?")[0]);
     const target = path.resolve(path.dirname(file), targetPart);
     if (!(await exists(target))) {

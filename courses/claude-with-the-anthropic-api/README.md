@@ -4,7 +4,7 @@
 
 > 原題: `Building with the Claude API`
 
-Anthropic Academyの講座を、取得できた原文の意味を保ちながら日本語の学習教材として再構成したものです。これはAnthropic公式の日本語訳ではありません。
+Anthropic Academy「Claude APIによる開発（Building with the Claude API）」を、取得できた原文の意味を保ちながら日本語の学習教材として再構成したものです。これはAnthropic公式の日本語訳ではありません。
 
 **全レッスンをこの1ページにまとめています。** 上から順に読み進められます。
 

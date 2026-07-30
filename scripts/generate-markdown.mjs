@@ -44,17 +44,6 @@ const TITLE_TRANSLATIONS = JSON.parse(
 );
 await fs.mkdir(OUTPUT, { recursive: true });
 
-function slugify(value) {
-  const slug = value
-    .normalize("NFKD")
-    .replace(/[^\x00-\x7F]/g, "")
-    .toLowerCase()
-    .replace(/&/g, " and ")
-    .replace(/[^a-z0-9]+/g, "-")
-    .replace(/^-+|-+$/g, "");
-  return slug || "lesson";
-}
-
 function cleanInline(value) {
   return String(value ?? "")
     .replace(/\r/g, "")
@@ -109,8 +98,54 @@ function sanitizeMarkdownLinks(content) {
   });
 }
 
-function lessonFilename(lesson) {
-  return `${String(lesson.index).padStart(3, "0")}-${slugify(lesson.title)}.md`;
+function lessonAnchor(index) {
+  return `lesson-${String(index).padStart(2, "0")}`;
+}
+
+// 講座ページではレッスン見出しがh2になるため、レッスン本文の見出しを1段下げる。
+function demoteHeadings(markdown) {
+  return markdown.replace(/^(#{1,5})(?= )/gm, "$1#");
+}
+
+// 既存ページから本文を読み戻すときは逆に1段上げる。
+function promoteHeadings(markdown) {
+  return markdown.replace(/^#(#+)(?= )/gm, "$1");
+}
+
+// 生成結果に閉じられていない <details> が混ざることがある。1ページへ連結すると
+// 以降のレッスンが折りたたみへ飲み込まれるため、設問ごとの位置で閉じる。
+function repairDetails(markdown) {
+  const lines = markdown.split("\n");
+  const fixed = [];
+  let depth = 0;
+  // 「<details><summary>解答</summary>本文」と1行で始まった場合、解答は次の空行で終わる。
+  let inline = false;
+
+  for (const line of lines) {
+    const opens = (line.match(/<details>/g) || []).length;
+    const closes = (line.match(/<\/details>/g) || []).length;
+    const boundary =
+      opens > 0 || /^#{1,6} /.test(line) || (inline && depth > 0 && line.trim() === "");
+
+    if (depth > 0 && boundary) {
+      while (fixed.length && fixed[fixed.length - 1].trim() === "") fixed.pop();
+      for (let i = 0; i < depth; i += 1) fixed.push("</details>");
+      fixed.push("");
+      depth = 0;
+    }
+
+    fixed.push(line);
+    const before = depth;
+    depth = Math.max(0, depth + opens - closes);
+    if (opens > 0 && depth > before) inline = /<\/summary>\s*\S/.test(line);
+  }
+
+  while (depth > 0) {
+    fixed.push("</details>");
+    depth -= 1;
+  }
+
+  return fixed.join("\n");
 }
 
 function bilingualTitle(japanese, english) {
@@ -331,61 +366,120 @@ function unavailableSection(lesson, truncated, repaired) {
 ${notes.map((note) => `- ${note}`).join("\n")}`;
 }
 
-function pageDocument(course, lesson, body, truncated, repaired = false) {
-  const marker = `<!-- generated-from: ${lesson.url} -->`;
-  return `${marker}
-# ${translatedLessonTitle(lesson)}
-
-> 原題: \`${cleanInline(lesson.title)}\`
-> 講座: [${translatedCourseTitle(course)}](../README.md)
-> 章: ${translatedChapterTitle(lesson)}
-> 出典: [Anthropic Academy](${lesson.url})
-> ローカル出典: \`sources/catalog-2026-07-30.json\`（Git管理対象外の作業用ファイル）
-> 取得日: ${catalog.capturedAt?.slice(0, 10) || "2026-07-30"}
-
-${body}
+// 1レッスン分の本文（h2見出し）。講座ページへ載せるときに1段下げる。
+function lessonSection(lesson, body, truncated, repaired = false) {
+  return repairDetails(`${body}
 
 ${materialSection(lesson)}
 
-${unavailableSection(lesson, truncated, repaired)}
-`;
+${unavailableSection(lesson, truncated, repaired)}`);
 }
 
-async function writeCourseIndex(course, stats) {
+// 既存の講座ページから、レッスンごとの本文を出典URLをキーに読み戻す。
+// Ollamaでの再構成は時間がかかるため、生成済みの内容は再利用する。
+function parseExistingPage(content) {
+  const sections = new Map();
+  const blocks = content.split(/^<a id="lesson-\d+"[^>]*><\/a>\s*$/m).slice(1);
+
+  for (const block of blocks) {
+    const url = (block.match(/^> .*出典: \[Anthropic Academy]\(([^)]+)\)/m) || [])[1];
+    if (!url) continue;
+    const lines = block.split("\n");
+    // 「## N. タイトル」と引用メタ行を飛ばした残りが本文。
+    let start = lines.findIndex((line) => line.startsWith("## "));
+    if (start < 0) continue;
+    start += 1;
+    while (start < lines.length && (lines[start].trim() === "" || lines[start].startsWith("> "))) {
+      start += 1;
+    }
+    let end = lines.findIndex((line) => line.startsWith("[↑ 目次へ戻る]"));
+    if (end < 0) end = lines.length;
+    const body = lines.slice(start, end).join("\n").trim();
+    if (body) sections.set(url, promoteHeadings(body));
+  }
+
+  return sections;
+}
+
+async function readExistingPage(course) {
+  try {
+    return await fs.readFile(path.join(OUTPUT, course.slug, "README.md"), "utf8");
+  } catch (error) {
+    if (error.code !== "ENOENT") throw error;
+    return "";
+  }
+}
+
+// 講座の全レッスンを1ページへまとめて書き出す。
+async function writeCoursePage(course, stats, sections) {
   const chapters = new Map();
   for (const lesson of course.lessons) {
     const chapter = lesson.chapter || "章情報なし";
     if (!chapters.has(chapter)) chapters.set(chapter, []);
     chapters.get(chapter).push(lesson);
   }
-  const sections = [];
+
+  const lines = [];
+  lines.push(`# ${translatedCourseTitle(course)}`);
+  lines.push("");
+  lines.push("[← 全講座一覧](../README.md)");
+  lines.push("");
+  lines.push(`> 原題: \`${cleanInline(course.title)}\``);
+  lines.push("");
+  lines.push(
+    `Anthropic Academy「${translatedCourseTitle(course)}」を、取得できた原文の意味を保ちながら日本語の学習教材として再構成したものです。これはAnthropic公式の日本語訳ではありません。`,
+  );
+  lines.push("");
+  lines.push("**全レッスンをこの1ページにまとめています。** 上から順に読み進められます。");
+  lines.push("");
+  lines.push(`- レッスン数: ${course.lessons.length}`);
+  lines.push(`- 日本語へ再構成したレッスン: ${stats.translated}`);
+  lines.push(`- 取得本文が不足し、内容を明示できなかったレッスン: ${stats.unavailable}`);
+  lines.push(`- 出典講座: [Anthropic Academy](https://anthropic.skilljar.com${course.base})`);
+  lines.push(`- 取得日: ${catalog.capturedAt?.slice(0, 10) || "2026-07-30"}`);
+  lines.push("");
+  lines.push("## 目次");
+  lines.push("");
+
+  let chapterNumber = 0;
   for (const [chapter, lessons] of chapters) {
-    sections.push(
-      `## ${bilingualTitle(TITLE_TRANSLATIONS.chapters[chapter], chapter)}\n`,
-    );
+    chapterNumber += 1;
+    lines.push(`**第${chapterNumber}章 ${bilingualTitle(TITLE_TRANSLATIONS.chapters[chapter], chapter)}**`);
+    lines.push("");
     for (const lesson of lessons) {
-      sections.push(
-        `${lesson.index}. [${translatedLessonTitle(lesson)}](lessons/${lessonFilename(lesson)})`,
+      lines.push(
+        `${lesson.index}. [${translatedLessonTitle(lesson)}](#${lessonAnchor(lesson.index)})`,
       );
     }
-    sections.push("");
+    lines.push("");
   }
-  const content = `# ${translatedCourseTitle(course)}
 
-[← 全講座一覧](../README.md)
+  chapterNumber = 0;
+  for (const [chapter, lessons] of chapters) {
+    chapterNumber += 1;
+    lines.push("---");
+    lines.push("");
+    lines.push(`# 第${chapterNumber}章 ${bilingualTitle(TITLE_TRANSLATIONS.chapters[chapter], chapter)}`);
+    lines.push("");
+    for (const lesson of lessons) {
+      const anchor = lessonAnchor(lesson.index);
+      // GitHubは id を書き換えることがあるため name も併記する。
+      lines.push(`<a id="${anchor}" name="${anchor}"></a>`);
+      lines.push("");
+      lines.push(`## ${lesson.index}. ${translatedLessonTitle(lesson)}`);
+      lines.push("");
+      lines.push(
+        `> 原題: \`${cleanInline(lesson.title)}\` ／ 出典: [Anthropic Academy](${lesson.url})`,
+      );
+      lines.push("");
+      lines.push(demoteHeadings(sections.get(lesson.url) ?? ""));
+      lines.push("");
+      lines.push("[↑ 目次へ戻る](#目次)");
+      lines.push("");
+    }
+  }
 
-> 原題: \`${cleanInline(course.title)}\`
-
-Anthropic Academy「${translatedCourseTitle(course)}」を、取得できた原文の意味を保ちながら日本語の学習教材として再構成したものです。これはAnthropic公式の日本語訳ではありません。
-
-- レッスン数: ${course.lessons.length}
-- 日本語へ再構成したレッスン: ${stats.translated}
-- 取得本文が不足し、内容を明示できなかったレッスン: ${stats.unavailable}
-- 出典講座: [Anthropic Academy](https://anthropic.skilljar.com${course.base})
-- 取得日: ${catalog.capturedAt?.slice(0, 10) || "2026-07-30"}
-
-${sections.join("\n")}
-`;
+  const content = lines.join("\n").replace(/\n{4,}/g, "\n\n\n") + "\n";
   await fs.writeFile(path.join(OUTPUT, course.slug, "README.md"), content, "utf8");
 }
 
@@ -395,74 +489,46 @@ let translated = 0;
 let unavailable = 0;
 let failures = 0;
 
+const totalLessonCount = catalog.courses.reduce(
+  (sum, course) => sum + course.lessons.length,
+  0,
+);
+
 for (const course of catalog.courses) {
-  const courseDir = path.join(OUTPUT, course.slug);
-  const lessonsDir = path.join(courseDir, "lessons");
-  await fs.mkdir(lessonsDir, { recursive: true });
+  await fs.mkdir(path.join(OUTPUT, course.slug), { recursive: true });
   const stats = { translated: 0, unavailable: 0 };
+  const existingSections = parseExistingPage(await readExistingPage(course));
+  const sections = new Map();
 
   for (const lesson of course.lessons) {
-    const outputFile = path.join(lessonsDir, lessonFilename(lesson));
     const text = cleanSourceText(lesson.text);
     let body;
     let truncated = false;
     let repaired = false;
 
-    try {
-      let existing = await fs.readFile(outputFile, "utf8");
-      if (
-        existing.includes(`<!-- generated-from: ${lesson.url} -->`) &&
-        validBody(existing) &&
-        !existing.includes("日本語再構成結果の一部が途中で終了") &&
-        !existing.includes("日本語再構成処理に失敗しました")
-      ) {
-        if (!lesson.text) {
-          existing = existing.replace(
-            "出典ページは2回取得を試みましたが、翻訳できる本文を取得できませんでした。内容は推測で補っていません。",
-            `出典ページは2回取得を試みましたが、翻訳できる本文を取得できませんでした。内容は推測で補っていません。[Anthropic Academyで元ページを確認する](${lesson.url})。`,
-          );
-        }
-        if (!existing.includes("> ローカル出典:")) {
-          existing = existing.replace(
-            /(> 出典: \[Anthropic Academy]\([^)]+\)  \r?\n)/,
-            "$1> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  \n",
-          );
-        }
-        existing = existing.replace(
-          /^(> (?:原題|講座|章|出典|ローカル出典):[^\r\n]*?)[ \t]+(?=\r?$)/gm,
-          "$1",
-        );
-        existing = existing.replace(
-          /^# [^\r\n]+/m,
-          `# ${translatedLessonTitle(lesson)}`,
-        );
-        existing = existing.replace(
-          /^> 講座: \[[^\]]+]\(\.\.\/README\.md\)\r?$/m,
-          `> 講座: [${translatedCourseTitle(course)}](../README.md)`,
-        );
-        existing = existing.replace(
-          /^> 章: [^\r\n]+\r?$/m,
-          `> 章: ${translatedChapterTitle(lesson)}`,
-        );
-        existing = sanitizeMarkdownLinks(existing);
-        await fs.writeFile(outputFile, existing, "utf8");
-        if (text.length > 300) {
-          translated += 1;
-          stats.translated += 1;
-        } else {
-          unavailable += 1;
-          stats.unavailable += 1;
-        }
-        processed += 1;
-        if (processed % 5 === 0) {
-          console.log(
-            `[${processed}/459] translated=${translated} unavailable=${unavailable} failures=${failures} (resume)`,
-          );
-        }
-        continue;
+    // 生成済みの本文があれば再利用する（Ollamaでの再構成をやり直さない）。
+    const existing = existingSections.get(lesson.url);
+    if (
+      existing &&
+      validBody(existing) &&
+      !existing.includes("日本語再構成結果の一部が途中で終了") &&
+      !existing.includes("日本語再構成処理に失敗しました")
+    ) {
+      sections.set(lesson.url, repairDetails(sanitizeMarkdownLinks(existing)));
+      if (text.length > 300) {
+        translated += 1;
+        stats.translated += 1;
+      } else {
+        unavailable += 1;
+        stats.unavailable += 1;
       }
-    } catch (error) {
-      if (error.code !== "ENOENT") throw error;
+      processed += 1;
+      if (processed % 5 === 0) {
+        console.log(
+          `[${processed}/${totalLessonCount}] translated=${translated} unavailable=${unavailable} failures=${failures} (resume)`,
+        );
+      }
+      continue;
     }
 
     if (text.length > 300) {
@@ -491,20 +557,19 @@ for (const course of catalog.courses) {
       body = fallbackBody(lesson, reason);
     }
 
-    await fs.writeFile(
-      outputFile,
-      pageDocument(course, lesson, body, truncated, repaired),
-      "utf8",
+    sections.set(
+      lesson.url,
+      sanitizeMarkdownLinks(lessonSection(lesson, body, truncated, repaired)),
     );
     processed += 1;
-    if (processed % 5 === 0 || processed === 459) {
+    if (processed % 5 === 0 || processed === totalLessonCount) {
       console.log(
-        `[${processed}/459] translated=${translated} unavailable=${unavailable} failures=${failures}`,
+        `[${processed}/${totalLessonCount}] translated=${translated} unavailable=${unavailable} failures=${failures}`,
       );
     }
   }
 
-  await writeCourseIndex(course, stats);
+  await writeCoursePage(course, stats, sections);
   courseStats.push({ ...stats, course });
 }
 
@@ -519,6 +584,8 @@ const totalLessons = catalog.courses.reduce((sum, course) => sum + course.lesson
 const index = `# Anthropic Academy 日本語教材：全講座一覧
 
 Anthropic Academyで確認できた全講座を、GitHub上で参照しやすいMarkdown教材として再構成しています。原文の単純な丸写しではなく、取得できた内容を「概要」「重要ポイント」「詳しい解説」「コード例」「確認問題」に整理しました。
+
+講座名をクリックすると、その講座の全レッスンが1ページにまとまったページが開きます。冒頭の目次から各レッスンへ飛べます。
 
 > [!IMPORTANT]
 > これはAnthropic公式の日本語訳ではありません。本文を取得できなかった動画・演習・クイズ等は推測で補わず、該当ページに明記しています。
@@ -536,8 +603,8 @@ ${rows}
 ## 読み方
 
 1. 上の表から講座を選びます。
-2. 講座ページの章別目次からレッスンを開きます。
-3. 各ページ下部の「翻訳・要約できなかった箇所」で、取得範囲を確認できます。
+2. 講座ページの冒頭にある章別目次から読みたいレッスンへ移動するか、そのまま下へ読み進めます。
+3. 各レッスンの「翻訳・要約できなかった箇所」で、取得範囲を確認できます。
 
 すべて標準Markdownで記述されているため、Webサーバーの起動は不要です。
 `;
