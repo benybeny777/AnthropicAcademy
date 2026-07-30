@@ -1,0 +1,9 @@
+# ログイン済みページから作成したローカル作業用カタログ。
+# GitHub には再構成済みの日本語 Markdown のみを公開する。
+sources/catalog-*.json
+
+# Markdown 生成の再開情報
+courses/.generation-state.json
+generation.out.log
+generation.err.log
+.generator-pid
