@@ -50,7 +50,6 @@ AnthropicAcademy/
 │     ├─ README.md              # 章別レッスン目次
 │     └─ lessons/
 │        └─ NNN-lesson-name.md  # 日本語教材
-├─ docs/                        # 先行作成したClaude 101 Markdown版
 ├─ scripts/
 │  ├─ generate-markdown.mjs     # ローカル作業用の生成スクリプト
 │  └─ validate-markdown.mjs     # 件数・リンク・文字化け等の検証
@@ -58,7 +57,7 @@ AnthropicAcademy/
 └─ README.md
 ```
 
-全講座版の正本は `courses/` 以下です。`docs/` は先行作成されたClaude 101版を既存リンクの互換性のため残しています。
+全講座版の正本は `courses/` 以下です。
 
 ## 編集方針
 
