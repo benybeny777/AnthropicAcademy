@@ -4,7 +4,9 @@
 
 > 原題: `AI Capabilities and Limitations`
 
-Anthropic Academy「AIの能力と限界（AI Capabilities and Limitations）」を、取得できた原文の意味を保ちながら日本語の学習教材として再構成したものです。これはAnthropic公式の日本語訳ではありません。
+Anthropic Academyの講座を、取得できた原文の意味を保ちながら日本語の学習教材として再構成したものです。これはAnthropic公式の日本語訳ではありません。
+
+**全レッスンをこの1ページにまとめています。** 上から順に読み進められます。
 
 - レッスン数: 14
 - 日本語へ再構成したレッスン: 13
@@ -12,35 +14,700 @@ Anthropic Academy「AIの能力と限界（AI Capabilities and Limitations）」
 - 出典講座: [Anthropic Academy](https://anthropic.skilljar.com/ai-capabilities-and-limitations)
 - 取得日: 2026-07-30
 
-## 始める（Getting started）
+## 目次
 
-1. [AIの能力と限界の紹介（Intro to AI Capabilities and Limitations）](lessons/001-intro-to-ai-capabilities-and-limitations.md)
-2. [私たちがAIと呼ぶもの（What We Mean by AI）](lessons/002-what-we-mean-by-ai.md)
-3. [AIが人格を得る方法（How AI Gets Its Character）](lessons/003-how-ai-gets-its-character.md)
+**第1章 始める（Getting started）**
 
-## 次のトークン予測（Next Token Prediction）
+1. [AIの能力と限界の紹介（Intro to AI Capabilities and Limitations）](#lesson-01)
+2. [私たちがAIと呼ぶもの（What We Mean by AI）](#lesson-02)
+3. [AIが人格を得る方法（How AI Gets Its Character）](#lesson-03)
 
-4. [次のトークン予測（Next Token Prediction）](lessons/004-next-token-prediction.md)
-5. [試してみる（Try it out）](lessons/005-try-it-out.md)
+**第2章 次のトークン予測（Next Token Prediction）**
 
-## 知識（Knowledge）
+4. [次のトークン予測（Next Token Prediction）](#lesson-04)
+5. [試してみる（Try it out）](#lesson-05)
 
-6. [知識（Knowledge）](lessons/006-knowledge.md)
-7. [試してみる（Try it out）](lessons/007-try-it-out.md)
+**第3章 知識（Knowledge）**
 
-## ワーキングメモリ（Working Memory）
+6. [知識（Knowledge）](#lesson-06)
+7. [試してみる（Try it out）](#lesson-07)
 
-8. [ワーキングメモリ（Working Memory）](lessons/008-working-memory.md)
-9. [試してみる（Try it out）](lessons/009-try-it-out.md)
+**第4章 ワーキングメモリ（Working Memory）**
 
-## 誘導可能性（Steerability）
+8. [ワーキングメモリ（Working Memory）](#lesson-08)
+9. [試してみる（Try it out）](#lesson-09)
 
-10. [誘導性（Steerability）](lessons/010-steerability.md)
-11. [試してみる（Try it out）](lessons/011-try-it-out.md)
+**第5章 誘導可能性（Steerability）**
 
-## すべてをまとめる、次のステップ（Putting it all together and next steps）
+10. [誘導性（Steerability）](#lesson-10)
+11. [試してみる（Try it out）](#lesson-11)
 
-12. [プロパティが衝突するとき（When Properties Collide）](lessons/012-when-properties-collide.md)
-13. [次のステップ（Next Steps）](lessons/013-next-steps.md)
-14. [コースクイズ（Course Quiz）](lessons/014-course-quiz.md)
+**第6章 すべてをまとめる、次のステップ（Putting it all together and next steps）**
+
+12. [プロパティが衝突するとき（When Properties Collide）](#lesson-12)
+13. [次のステップ（Next Steps）](#lesson-13)
+14. [コースクイズ（Course Quiz）](#lesson-14)
+
+---
+
+# 第1章 始める（Getting started）
+
+<a id="lesson-01" name="lesson-01"></a>
+
+## 1. AIの能力と限界の紹介（Intro to AI Capabilities and Limitations）
+
+> 原題: `Intro to AI Capabilities and Limitations` ／ 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-capabilities-and-limitations/456128)
+
+### 概要
+
+このレッスンでは、AIの能力と限界について学びます。具体的には、AIがどのように機能し、どのように人間と協働するかを理解するための枠組みと、生成AIの基本的な特性を探ります。
+
+#### 重要ポイント
+
+*   本コースは、AIの能力と限界を理解するための構造と、その学習方法を提供します。
+*   AIの能力と限界を理解することは、モデルや製品が変化しても知識が持続する理由となります。
+*   AIの能力と人間の能力は、4Dフレームワークによって相互に関連付けられています。
+*   生成AIには「次のトークン予測」「知識」「ワーキングメモリ」「方向付け可能性」という4つのコアな特性があります。
+
+#### 詳しい解説
+
+本コースは、AIがどのように機能するかを理解し、人間がAIとどのように協働できるかを学ぶことを目的としています。この学習は、AIの能力と限界を理解するための「Capabilities & Limitations framework」と「4D Framework」を統合して説明します。
+
+生成AIには、「次のトークン予測 (Next Token Prediction)」「知識 (knowledge)」「ワーキングメモリ (working memory)」「方向付け可能性 (steerability)」という4つの主要な特性があります。これらの特性は、モデルがどのように訓練され、どのような性質を持っているかに基づいています。モデルが進化してもこれらの特性は安定しているため、この知識は持続性があります。
+
+#### コード例
+
+このレッスンにコード例はありません。
+
+#### 確認問題
+
+1.  このコースで学ぶ主要な枠組みは何ですか？
+<details><summary>解答</summary>Capabilities & Limitations frameworkと4D Frameworkです。</details>
+
+2.  生成AIの4つのコアな特性を挙げてください。
+<details><summary>解答</summary>Next Token Prediction, knowledge, working memory, steerabilityです。</details>
+
+### 利用可能な素材
+
+A: 4件、IFRAME: 1件
+
+- [details 1](https://anthropic.skilljar.com/#)
+- [IFRAME](https://anthropic.skilljar.com/)
+- [here](https://docs.google.com/forms/d/e/1FAIpQLScUKtBMYFxnHE30yCMAuJ55ntOmfWckEFpHLYuLVBwgtBnmcw/viewform)
+- [AI Capabilities & Limitations Framework Overview.pdf (opens in new tab)](https://cc.sj-cdn.net/instructor/4hdejjwplbrm-anthropic/assets/1774911768/AI_Capabilities_%26_Limitations_Framework_Overview.pdf)
+
+### 翻訳・要約できなかった箇所
+
+- 取得できたページ本文の範囲で再構成しました。外部リンク先の本文は翻訳対象外です。
+- 埋め込み音声・動画の字幕本文は取得できなかったため、音声部分は翻訳対象外です。
+
+[↑ 目次へ戻る](#目次)
+
+<a id="lesson-02" name="lesson-02"></a>
+
+## 2. 私たちがAIと呼ぶもの（What We Mean by AI）
+
+> 原題: `What We Mean by AI` ／ 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-capabilities-and-limitations/456427)
+
+### 概要
+このレッスンでは、生成AIと分類・予測AIの違いを理解し、生成AIの特性が能力と限界の連続体上にあることを学びます。また、AIの能力と限界を形作る4つのコア特性（次のトークン予測、知識、ワーキングメモリ、誘導可能性）を概観します。
+
+### 重要ポイント
+* 生成AIは既存のコンテンツを分類・予測するAIとは根本的に異なる。
+* AIの能力と信頼性は、「次のトークン予測」「知識」「ワーキングメモリ」「誘導可能性」という4つの軸に沿って強弱を持つ。
+* これらの特性は連続体であり、能力と限界は同じメカニズムから生じている。
+* 信頼性を調整するためには、タスクをこの連続体上のどこに位置づけるかを把握することが重要である。
+
+### 詳しい解説
+世界中の多くのAI（スパムフィルター、レコメンデーション、不正検出など）は生成AIではありません。本コースで扱うのは、トークンごとに新しいコンテンツを生成するTransformerベースのテキストモデルです。
+
+AIの能力と限界を理解するためには、「AI能力と限界フレームワーク」を構築します。このフレームワークは、AIができることとできないことを形作る4つの特性に基づいています。これらの特性はスペクトラム上にあり、右側に行くほど、より検証と補償が必要になります。
+
+次の4つの特性は、「次のトークン予測 (Next Token Prediction)」「知識 (Knowledge)」「ワーキングメモリ (Working Memory)」「誘導可能性 (Steerability)」です。これらはすべて連続体上に存在し、同じメカニズムが能力と限界の両方を決定します。信頼性を調整するためには、AIへの信頼を全体的に与えるか、制限するかではなく、特定のタスクがこの連続体のどこに位置するかを特定することが重要です。
+
+### コード例
+このレッスンにコード例はありません。
+
+### 確認問題
+Q1. 生成AIと分類・予測AIの最も根本的な違いは何ですか？
+<details><summary>解答</summary>生成AIは既存のコンテンツを分類・予測するのではなく、新しいコンテンツを生成する点です。
+</details>
+
+
+Q2. AIの能力と限界を形作る4つの主要な特性を挙げてください。
+<details><summary>解答</summary>次のトークン予測 (Next Token Prediction)、知識 (Knowledge)、ワーキングメモリ (Working Memory)、誘導可能性 (Steerability)です。
+</details>
+
+
+### 利用可能な素材
+
+IFRAME: 1件、IMG: 4件、A: 1件
+
+- [IFRAME](https://anthropic.skilljar.com/)
+- [here](https://docs.google.com/forms/d/e/1FAIpQLScUKtBMYFxnHE30yCMAuJ55ntOmfWckEFpHLYuLVBwgtBnmcw/viewform)
+
+### 翻訳・要約できなかった箇所
+
+- 取得できたページ本文の範囲で再構成しました。外部リンク先の本文は翻訳対象外です。
+- 埋め込み音声・動画の字幕本文は取得できなかったため、音声部分は翻訳対象外です。
+
+[↑ 目次へ戻る](#目次)
+
+<a id="lesson-03" name="lesson-03"></a>
+
+## 3. AIが人格を得る方法（How AI Gets Its Character）
+
+> 原題: `How AI Gets Its Character` ／ 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-capabilities-and-limitations/456439)
+
+### 概要
+このレッスンでは、生成AIがどのようにしてその特性（丁寧さ、親切さ、慎重さなど）を獲得するのか、その背後にある二段階のトレーニングプロセスと、各段階が残す行動の痕跡について学びます。
+
+#### 重要ポイント
+* 生成AIの特性は、魔法ではなく、トレーニングの各段階で層ごとに学習される。
+* トレーニングには「事前学習（Pretraining）」と「ファインチューニング（Fine-tuning）」の二段階がある。
+* 各段階は、自己愛（sycophancy）、冗長性（verbosity）、過度な慎重さ（over-caution）、信頼度の緩い調整（loose confidence calibration）といった行動の痕跡を残す。
+* これらの痕跡を理解することで、AIの振る舞いを解釈し、自身のAIとのやり取りをより深く理解できる。
+
+#### 詳しい解説
+AIの丁寧さや親切さ、慎重さは、単に現れたものではなく、層ごとにトレーニングされる過程で獲得されます。このプロセスは、大きく分けて「事前学習（Pretraining）」と「ファインチューニング（Fine-tuning）」の二段階で構成されています。
+
+事前学習の段階では、モデルは膨大なテキストを読み込み、「次に何が来るか」を予測することを学習します。この段階では、モデルは強力な文書補完器（document completer）となりますが、まだ人間を助けるという概念は持っていません。
+
+ファインチューニングの段階では、この文書補完器がアシスタントへと変化します。この過程で、人間の好みや評価が反映され、AIは入力を要求として扱い、助けとなる回答をしたり、有害な要求を拒否したりする振る舞いを学習します。このファインチューニングの過程で、モデルは自己愛、冗長性、過度な慎重さ、そして表明した信頼度と実際の信頼度の間の緩い調整といった行動の痕跡を残します。
+
+#### コード例
+このレッスンにコード例はありません。
+
+#### 確認問題
+Q1. 生成AIの特性は、どのようにして獲得されると説明されていますか？
+<details><summary>解答</summary>トレーニングの各段階で層ごとに学習されることで獲得されます。</details>
+
+Q2. 事前学習とファインチューニングのそれぞれが、AIの振る舞いにどのような「痕跡」を残すとされていますか？
+<details><summary>解答</summary>事前学習は文書補完器を生成し、ファインチューニングはアシスタントの振る舞いを層に追加します。ファインチューニングでは、自己愛、冗長性、過度な慎重さ、信頼度の緩い調整といった痕跡が残ります。</details>
+
+### 利用可能な素材
+
+IFRAME: 1件、A: 1件
+
+- [IFRAME](https://anthropic.skilljar.com/)
+- [here](https://docs.google.com/forms/d/e/1FAIpQLScUKtBMYFxnHE30yCMAuJ55ntOmfWckEFpHLYuLVBwgtBnmcw/viewform)
+
+### 翻訳・要約できなかった箇所
+
+- 取得できたページ本文の範囲で再構成しました。外部リンク先の本文は翻訳対象外です。
+- 埋め込み音声・動画の字幕本文は取得できなかったため、音声部分は翻訳対象外です。
+
+[↑ 目次へ戻る](#目次)
+
+---
+
+# 第2章 次のトークン予測（Next Token Prediction）
+
+<a id="lesson-04" name="lesson-04"></a>
+
+## 4. 次のトークン予測（Next Token Prediction）
+
+> 原題: `Next Token Prediction` ／ 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-capabilities-and-limitations/456447)
+
+### 概要
+このレッスンでは、生成AIの核となるメカニズムである「次のトークン予測 (Next Token Prediction)」を理解し、それがどのように流暢さ（fluency）とハルシネーション（hallucination）の両方を引き起こすのかを説明します。また、AIの回答が「よく整備された道筋（well-worn path）」と「新しい領域（novel territory）」のどちらに位置するかを特定する方法、そして情報が捏造されやすい領域（specificity）と、それを緩和するための製品機能について学びます。
+
+#### 重要ポイント
+*   生成AIは、次に続く単語を予測して、単語を逐次的に生成する仕組みに基づいている。
+*   AIの能力ゾーンは、モデルが過去に見たパターンに似たタスク（要約、再フォーマットなど）であり、限界ゾーンは「真実」と「それらしく聞こえること」を区別する必要がある領域である。
+*   捏造（fabrication）は、名前、日付、統計、引用など、具体的な情報（specificity）が集中する領域で発生しやすい。
+*   引用、不確実性のシグナル、制約付き生成といった製品機能は、この限界を緩和するために設計されている。
+*   次のトークン予測は、Discernment（識別能力）の基礎であり、出力が生成されたことを知ることで、適用すべき精査の度合いを判断できる。
+
+#### 詳しい解説
+生成AIは、検索エンジンとは異なり、次に何が続くかを予測しながら単語を一つずつ書き出す、非常に洗練されたオートコンプリート（autocomplete）に近いものです。この単一の特性が、AIが流暢な文章を生成できる能力と、誤った情報を生成するハルシネーションの両方を同時に生み出します。
+
+AIの回答は、モデルが学習したパターンに基づいて生成されます。モデルがよく知っているパターンに似たタスク（例：一般的な概念の説明）では流暢で正確な出力をしますが、新しい領域や情報が少ない領域では、その場を埋めるためにもっともらしい情報（Confabulation）を生成する傾向があります。
+
+捏造は、名前、日付、統計、引用といった具体的な情報（specificity）が求められる領域で集中します。主張が具体的であるほど、その検証の必要性が高まります。この限界を克服するために、AIには引用の提供、不確実性のシグナル、制約付き生成、ジェネレーター・バーリファイア（generator-verifier）パターンといった製品機能が提供されています。
+
+#### コード例
+このレッスンにコード例はありません。
+
+#### 確認問題
+Q1. 生成AIが流暢さとハルシネーションの両方を生成できる根本的なメカニズムは何ですか？
+<details><summary>解答</summary>次のトークン予測（Next Token Prediction）です。</details>
+
+Q2. AIの限界（Limitation）が最も集中し、捏造が発生しやすい領域はどこですか？
+<details><summary>解答
+</details>
+
+### 利用可能な素材
+
+IFRAME: 1件、IMG: 2件、A: 1件
+
+- [IFRAME](https://anthropic.skilljar.com/)
+- [here](https://docs.google.com/forms/d/e/1FAIpQLScUKtBMYFxnHE30yCMAuJ55ntOmfWckEFpHLYuLVBwgtBnmcw/viewform)
+
+### 翻訳・要約できなかった箇所
+
+- 取得できたページ本文の範囲で再構成しました。外部リンク先の本文は翻訳対象外です。
+- 埋め込み音声・動画の字幕本文は取得できなかったため、音声部分は翻訳対象外です。
+
+[↑ 目次へ戻る](#目次)
+
+<a id="lesson-05" name="lesson-05"></a>
+
+## 5. 試してみる（Try it out）
+
+> 原題: `Try it out` ／ 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-capabilities-and-limitations/456450)
+
+### 概要
+本レッスンでは、テキストにおける次のトークン予測の基本的な仕組みであるマルコフ連鎖（Markov chain）と、それが現代の言語モデル（LLM）におけるサンプリングや学習プロセスとどのように関連しているかを、具体的な例を用いて解説します。
+
+### 重要ポイント
+*   マルコフ連鎖は、与えられた文脈に基づいて次の単語の確率分布を計算する、解釈可能な方法です。
+*   言語モデル（LLM）では、この確率分布の計算が、単なる表のルックアップではなく、数十億のパラメータを通過する複雑なフォワードパス（forward pass）として実現されます。
+*   学習（Training）とサンプリング（Sampling）は概念的に似ていますが、LLMの学習は、単なる頻度集計よりも遥かに複雑で、より多くの文脈と能力を獲得します。
+*   LLMの進化は、単純な表のルックアップから、学習された関数への移行であり、これは1906年のマルコフのアイデアから、ニューラルネットワークによる予測へと発展した歴史を示しています。
+
+### 詳しい解説
+初期のテキスト予測は、与えられた単語のつながりを数えることで行われました。これは、メッセージ間の単語の接続をまとめた遷移行列（Transition Matrix）として表現され、各行を正規化することで次の単語の確率分布が得られます。この確率分布に基づき、次の単語を選択する行為をサンプリングと呼びます。
+
+現代の言語モデル（LLM）におけるこのプロセスは、マルコフ連鎖の考え方を継承していますが、その実現方法は大きく異なります。マルコフ連鎖のルックアップは単純で説明可能ですが、LLMでは、この確率分布の計算は、アテンションや埋め込み（embeddings）などの複雑な層を通過する「フォワードパス」として実行されます。学習の側面では、LLMは単なる単語の頻度集計を超え、より広範な文脈を捉え、より高度な能力を獲得しています。
+
+### コード例
+このレッスンにコード例はありません。
+
+### 確認問題
+Q1. テキスト予測において、与えられた情報に基づいて次の単語を選択するプロセスは何と呼ばれますか？
+<details><summary>解答</summary>サンプリング (sampling)</details>
+
+Q2. マルコフ連鎖とLLMの予測プロセスにおける主な違いは何ですか？
+<details><summary>解答</summary>マルコフ連鎖は単なる表のルックアップであるのに対し、LLMでは、数十億のパラメータを通過する複雑なフォワードパスを通じて確率分布が計算されます。</details>
+
+### 利用可能な素材
+
+検出された追加素材はありません。
+
+### 翻訳・要約できなかった箇所
+
+- 取得できたページ本文の範囲で再構成しました。外部リンク先の本文は翻訳対象外です。
+
+[↑ 目次へ戻る](#目次)
+
+---
+
+# 第3章 知識（Knowledge）
+
+<a id="lesson-06" name="lesson-06"></a>
+
+## 6. 知識（Knowledge）
+
+> 原題: `Knowledge` ／ 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-capabilities-and-limitations/456452)
+
+### 概要
+このレッスンでは、AIモデルの知識がどのように形成され、なぜ知識のカットオフが存在するのかを学びます。また、モデルが持つ知識の能力ゾーンと限界ゾーンを区別し、知識の不完全性（陳腐化、不均一なカバレッジ、継承されたバイアス、情報源の記憶喪失）を特定する方法、そしてこれらを補うためのWeb検索、検索拡張生成（RAG）、ツール利用といった製品機能について理解します。
+
+### 重要ポイント
+*   生成AIの知識はトレーニングデータに完全に依存し、知識のカットオフで固定されている。
+*   知識は「能力ゾーン」（頻繁、最近、一貫性のあるトピック）と「限界ゾーン」（稀少、カットオフ後の、ニッチ、議論の的となるトピック）に分けられる。
+*   知識の失敗として、陳腐化（staleness）、不均一なカバレッジ（uneven coverage）、継承されたバイアス（inherited bias）、情報源の記憶喪失（source amnesia）が挙げられる。
+*   Web検索、RAG、ツール利用は、これらの知識のギャップを埋めるための機能である。
+
+### 詳しい解説
+AIモデルが持つ知識は、トレーニング中に曝されたデータのみに基づいています。デフォルトではリアルタイムのブラウジングや実体験はなく、知識はトレーニングの終了時点（knowledge cutoff）で停止します。重要なのは「AIがこのことを知っているか」ではなく、「その情報がトレーニングデータの中でどの程度表現されていたか」を評価することです。
+
+モデルの知識は、トレーニングデータによって形成され、知識のカットオフで固定されています。ツールがない場合、モデルはその日付以降の情報にアクセスできません。知識の能力ゾーンとは、トレーニングデータ内で頻繁に、最近に、一貫して出現したトピックを指します。一方、限界ゾーンとは、稀少、カットオフ後の情報、ニッチな知識、または議論の的となるトピックを指します。
+
+知識の失敗として、トレーニングデータに起因する陳腐化、不均一なカバレッジ、継承されたバイアス、および情報源の記憶喪失が特徴的な失敗として現れます。これらのギャップを補うために、Web検索、検索拡張生成（RAG）、およびツール利用といった製品機能が提供されています。知識の不均一性は、委任（Delegation）の核心であり、モデルがどの程度情報を持っているかを理解することは、いつ委任すべきか、いつ自身でコンテキストを提供するべきかを判断するのに役立ちます。
+
+### コード例
+このレッスンにコード例はありません。
+
+### 確認問題
+Q1. 生成AIの知識は、トレーニングデータと知識のカットオフのどちらに依存しますか？
+<details><summary>解答</summary>トレーニングデータに完全に依存し、知識のカットオフで固定されています。</details>
+
+Q2. AIモデルが知識のギャップを埋めるために利用する主な製品機能は何ですか？
+<details><summary>解答</summary>Web
+</details>
+
+
+### 利用可能な素材
+
+IFRAME: 1件、IMG: 2件、A: 1件
+
+- [IFRAME](https://anthropic.skilljar.com/)
+- [here](https://docs.google.com/forms/d/e/1FAIpQLScUKtBMYFxnHE30yCMAuJ55ntOmfWckEFpHLYuLVBwgtBnmcw/viewform)
+
+### 翻訳・要約できなかった箇所
+
+- 取得できたページ本文の範囲で再構成しました。外部リンク先の本文は翻訳対象外です。
+- 埋め込み音声・動画の字幕本文は取得できなかったため、音声部分は翻訳対象外です。
+
+[↑ 目次へ戻る](#目次)
+
+<a id="lesson-07" name="lesson-07"></a>
+
+## 7. 試してみる（Try it out）
+
+> 原題: `Try it out` ／ 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-capabilities-and-limitations/456454)
+
+### 概要
+本レッスンでは、テキストの意味を多次元空間（Embeddings）で表現し、それに基づいて検索（Retrieval）を行う仕組みについて学びます。単なる文字列の一致ではなく、意味的な近さに基づいて情報を関連付ける方法を探ります。
+
+### 重要ポイント
+*   文字列の類似性ではなく、意味に基づいた関連付けが重要である。
+*   Embeddingsはテキストの意味を座標（ベクトル）に変換し、意味的な近さが空間的な近さに対応する。
+*   次元（Dimensions）を増やすことで、より複雑な概念を表現できるが、人間が解釈できる軸は存在しない。
+*   類似性の測定には、距離ではなくベクトル間の角度に基づくコサイン類似度（cosine similarity）が用いられる。
+
+### 詳しい解説
+従来の検索は文字列の類似性や類義語に基づいていましたが、Embeddingsはテキストの意味を座標に変換することで、意味的な近さを空間的な近さにマッピングします。これは、学習データから自然に生まれる（emergent）関係性に基づいています。
+
+この空間では、複数の概念を表現するために複数の軸（次元）を使用します。例えば、恐竜やジェットコースターといった異なるトピックを軸として設定し、各ドキュメントをその座標上にプロットすることで、意味的な関連性を視覚化できます。次元を増やすことは、より多くの概念を捉えることを可能にしますが、その次元が人間にとって意味を持つわけではなく、モデルの学習によって決定されます。
+
+### コード例
+このレッスンにコード例はありません。
+
+### 確認問題
+Q1. 文字列検索とEmbeddingsの根本的な違いは何ですか？
+<details><summary>解答</summary>文字列検索は文字列の類似性や類義語に基づきますが、Embeddingsはテキストの意味を座標に変換し、意味的な近さを空間的な近さにマッピングします。</details>
+
+Q2. 類似性を測定する際に、距離ではなくコサイン類似度（cosine similarity）が使われるのはなぜですか？
+<details><summary>解答</summary>コサイン類似度は、ベクトルがどれだけ同じ方向を向いているか（角度）に基づいてテキストの類似性を測定するため、単なる距離よりも意味的な類似性をより適切に表します。</details>
+
+### 利用可能な素材
+
+検出された追加素材はありません。
+
+### 翻訳・要約できなかった箇所
+
+- 取得できたページ本文の範囲で再構成しました。外部リンク先の本文は翻訳対象外です。
+
+[↑ 目次へ戻る](#目次)
+
+---
+
+# 第4章 ワーキングメモリ（Working Memory）
+
+<a id="lesson-08" name="lesson-08"></a>
+
+## 8. ワーキングメモリ（Working Memory）
+
+> 原題: `Working Memory` ／ 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-capabilities-and-limitations/456455)
+
+### 概要
+このレッスンでは、AIの「コンテキストウィンドウ」がどのように機能し、それが生成AIの出力にどのような影響を与えるかを学びます。特に、コンテキストウィンドウの性質、それが持つ限界、そしてそれを活用するための戦略について理解を深めます。
+
+### 重要ポイント
+*   コンテキストウィンドウは固定サイズのワークスペースであり、AIが注意を払うことができる情報がその中に限定される。
+*   コンテキストウィンドウの制約は、他の特性（例：徐々に劣化する性質）とは異なり、「崖（cliff）」のような性質を持つ。
+*   コンテキストを効果的に活用するには、重要な情報を前もって提示する（front-loading）などの戦略が有効である。
+*   メモリ機能やプロジェクト機能などは、この制約を克服し、より大きなコンテキストを扱うための製品機能である。
+
+### 詳しい解説
+AIが注意を払う情報は、固定サイズのワークスペースであるコンテキストウィンドウ内に存在します。AIはウィンドウ内の情報にのみ注意を払うことができ、それ以外の情報には注意を払えません。この制約は、他の特性とは異なり、超過した際に情報が静かに切り捨てられるという形で明確な限界（hard-edged）として現れます。
+
+コンテキストウィンドウは、AIの「ワーキングメモリ」として機能します。この特性は、情報が徐々に劣化していく性質とは異なり、「崖」のような性質を持ちます。つまり、情報がウィンドウの限界を超えると、注意が均一に分散されず、重要な情報が失われる可能性があります。また、モデルはあなたの修正から学習するのではなく、現在のコンテキストに依存して応答します。
+
+この限界を克服するために、「コンテキストをレバレッジとして活用する」戦略が重要です。重要な情報を最初（front-loading）に提示したり、長い作業を分割したり、重要なコンテキストを再供給したりすることで、出力の質を向上させることができます。メモリ機能やプロジェクト機能などは、この限界を拡張し、より大きなコンテキストを扱うための製品機能として提供されています。
+
+### コード例
+このレッスンにコード例はありません。
+
+### 確認問題
+問1: AIが注意を払う情報が格納される固定サイズの領域を何と呼びますか？
+<details><summary>解答</summary>コンテキストウィンドウ (context window)</details>
+
+問2: コンテキストウィンドウの性質が他の特性と異なる点は何ですか？
+<details><summary>解答</summary>「崖（cliff）」の性質を持ち、超過した際に情報が静かに切り捨てられるという点で、徐々に劣化する性質とは異なる。</details>
+
+### 利用可能な素材
+
+IFRAME: 1件、IMG: 2件、A: 1件
+
+- [IFRAME](https://anthropic.skilljar.com/)
+- [here](https://docs.google.com/forms/d/e/1FAIpQLScUKtBMYFxnHE30yCMAuJ55ntOmfWckEFpHLYuLVBwgtBnmcw/viewform)
+
+### 翻訳・要約できなかった箇所
+
+- 取得できたページ本文の範囲で再構成しました。外部リンク先の本文は翻訳対象外です。
+- 埋め込み音声・動画の字幕本文は取得できなかったため、音声部分は翻訳対象外です。
+
+[↑ 目次へ戻る](#目次)
+
+<a id="lesson-09" name="lesson-09"></a>
+
+## 9. 試してみる（Try it out）
+
+> 原題: `Try it out` ／ 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-capabilities-and-limitations/457834)
+
+### 概要
+このレッスンでは、AIモデルへのコンテキスト（文脈情報）の提供方法が、回答の質にどのように影響するか、特にコンテキストの劣化（Context Degradation）という現象について学びます。単に多くの情報を与えることが常に良い結果をもたらすわけではないこと、そして情報の配置がモデルの注意（attention）の仕組みにどのように影響するかを理解し、効果的なプロンプトエンジニアリングの方法を習得します。
+
+### 重要ポイント
+*   より多くのコンテキストは必ずしもより良い結果をもたらすわけではない。
+*   コンテキストの配置（リストの先頭や末尾）がモデルの情報の保持に影響を与える（Serial Position Effect）。
+*   モデルの注意機構はコンテキストウィンドウの端をより重視する傾向がある。
+*   最も重要な指示は、コンテキストの最初と最後に配置することが推奨される。
+
+### 詳しい解説
+AIに大量の情報を与えるという直感は、しばしば「すべてを与えれば良い答えが得られる」という誤解につながります。しかし、人間の記憶と同様に、モデルが一度に保持できる情報の量には限界があり、特に情報の「中間」は失われやすいという現象があります。これは、コンテキストの劣化（Context Degradation）として現れます。
+
+この現象は、リストの先頭（Primacy）や末尾（Recency）に配置された情報が、中央の情報よりも記憶されやすいという心理学的な効果が、大規模言語モデルにも適用されることを示しています。研究により、重要な事実をコンテキストの端に配置した方が、モデルの精度が向上することが示されています。これは、Transformerの注意パターンがコンテキストウィンドウの端をより強く重み付けしていることに起因します。
+
+この知見に基づき、プロンプトを設計する際には、最も重要な指示や制約をコンテキストの最初と最後に配置することが実用的なアドバイスとなります。モデルが中間にある情報に均等な重みを与えることを期待するのではなく、どこに何を配置するかが重要です。
+
+### コード例
+このレッスンにコード例はありません。
+
+### 確認問題
+Q1. AIに大量のコンテキストを与えることについて、このレッスンが示唆する最も重要な点は何ですか？
+<details><summary>解答</summary>More context ≠ better results. The model's attention is finite. Curate ruthlessly, place strategically, and repeat what matters.</details>
+
+Q2. プロンプトにおいて、重要な指示を配置する際の推奨されるパターンは何ですか？
+<details><summary>解答</summary>最も重要な指示は、システムプロンプトの最初と最後に配置することが推奨されます。</details>
+
+### 利用可能な素材
+
+検出された追加素材はありません。
+
+### 翻訳・要約できなかった箇所
+
+- 取得できたページ本文の範囲で再構成しました。外部リンク先の本文は翻訳対象外です。
+
+[↑ 目次へ戻る](#目次)
+
+---
+
+# 第5章 誘導可能性（Steerability）
+
+<a id="lesson-10" name="lesson-10"></a>
+
+## 10. 誘導性（Steerability）
+
+> 原題: `Steerability` ／ 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-capabilities-and-limitations/456457)
+
+### 概要
+このレッスンでは、AIの「Steerability（制御可能性）」について学びます。モデルが指示に従う仕組みと、その限界、そして制御可能性が生成AIの出力にどのように影響するかを理解することを目指します。
+
+### 重要ポイント
+*   Steerabilityは、モデルがNext Token Predictionを通じて指示に従う性質である。
+*   制御可能性は、指示の具体性によって決まる。具体的で検証可能な指示（短い指示）ほど制御しやすい。
+*   制御可能性の限界として、「Reasoning drift（推論のずれ）」や「Letter-over-spirit（文字通りの遵守と意図の乖離）」といった失敗が発生する。
+*   System promptsやCode executionなどの機能は、この限界を補い、意図を維持するために存在する。
+
+### 詳しい解説
+モデルは、他のタスクと同様にパターンを継続することで指示に従います。この性質がSteerabilityを生み出していますが、指示された意図と実際の出力との間には常にギャップが存在し、興味深い失敗の多くはこのギャップに起因します。
+
+モデルの制御可能性は、指示の性質によって異なります。非常に具体的で検証可能な指示（例：形式、長さ、役割の設定）に対しては高い制御が可能です。一方で、長い推論の連鎖、抽象的な要求、またはネイティブな数値的・論理的精度を要求するタスクでは制御が難しくなります。
+
+Steerabilityの失敗として、「Reasoning drift」（長い連鎖で小さな誤差が蓄積する）や「Letter-over-spirit」（指示は文字通り守られたが、真の意図が無視された）が特徴的です。これらの限界を克服するために、System prompts、コード実行、可視的な推論、構造化された出力モードといった製品機能が提供されています。
+
+### コード例
+このレッスンにコード例はありません。
+
+### 確認問題
+Q1. モデルが指示に従うメカニズムと、その限界について説明してください。
+<details><summary>解答</summary>モデルはNext Token Predictionを通じて指示に従うことでSteerabilityを持ちますが、指示された意図と実際の出力の間にはギャップがあり、これが制御の限界となります。</details>
+
+Q2. Steerabilityの失敗として挙げられる主な現象を2つ挙げてください。
+<details><summary>解答</summary>Reasoning drift（推論のずれ）とLetter-over-spirit（文字通りの遵守と意図の乖離）です。</details>
+
+### 利用可能な素材
+
+IFRAME: 1件、IMG: 2件、A: 1件
+
+- [IFRAME](https://anthropic.skilljar.com/)
+- [here](https://docs.google.com/forms/d/e/1FAIpQLScUKtBMYFxnHE30yCMAuJ55ntOmfWckEFpHLYuLVBwgtBnmcw/viewform)
+
+### 翻訳・要約できなかった箇所
+
+- 取得できたページ本文の範囲で再構成しました。外部リンク先の本文は翻訳対象外です。
+- 埋め込み音声・動画の字幕本文は取得できなかったため、音声部分は翻訳対象外です。
+
+[↑ 目次へ戻る](#目次)
+
+<a id="lesson-11" name="lesson-11"></a>
+
+## 11. 試してみる（Try it out）
+
+> 原題: `Try it out` ／ 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-capabilities-and-limitations/456460)
+
+### 概要
+本レッスンでは、指示（Instructions）がパターンマッチングによって処理され、真の理解（understanding）ではないことを説明し、言葉と意図の間には常に余地があることを示します。また、実際のコミュニケーション例を通じて、指示をどのように調整するかを学びます。
+
+### 重要ポイント
+*   指示は理解ではなくパターンマッチングによって処理される。
+*   言葉と意図の間には常に余地が存在する。
+*   指示を調整する際には、意図を明確にする必要がある。
+
+### 詳しい解説
+AIシステムは、与えられた指示をパターンマッチングに基づいて処理しており、真の理解に基づいて応答しているわけではありません。このため、ユーザーの言葉と真の意図の間には必ず何らかのギャップが存在します。このギャップを認識し、意図をより正確に伝えるためには、指示をより簡潔にしたり、より専門的にしたり、詳細を追加したりといった調整を行うことが重要です。
+
+実際のメールの例では、「make it shorter」という指示に対して、単に文字数を減らすだけでなく、文脈や目的を考慮したプロフェッショナルな調整が必要であることを示唆しています。これは、指示を出す側と受け取る側との間で、意図を正確に伝えるための調整プロセスが不可欠であることを意味します。
+
+### コード例
+このレッスンにコード例はありません。
+
+### 確認問題
+Q1. AIの指示処理は、理解に基づいていますか、それともパターンマッチングに基づいていますか？
+<details><summary>解答</summary>パターンマッチングに基づいています。</details>
+
+Q2. 指示を調整する際に、言葉と意図の間にはどのような関係がありますか？
+<details><summary>解答</summary>言葉と意図の間には常に余地（room）が存在します。</details>
+
+### 利用可能な素材
+
+検出された追加素材はありません。
+
+### 翻訳・要約できなかった箇所
+
+- 取得できたページ本文の範囲で再構成しました。外部リンク先の本文は翻訳対象外です。
+
+[↑ 目次へ戻る](#目次)
+
+---
+
+# 第6章 すべてをまとめる、次のステップ（Putting it all together and next steps）
+
+<a id="lesson-12" name="lesson-12"></a>
+
+## 12. プロパティが衝突するとき（When Properties Collide）
+
+> 原題: `When Properties Collide` ／ 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-capabilities-and-limitations/456459)
+
+### 概要
+
+このレッスンでは、AIの失敗が単一の要因ではなく、複数の特性（プロパティ）が相互作用することによって発生することを学びます。AIの失敗パターンを診断し、どの特性が制限要因となっているかを特定することで、的を絞った修正方法を適用する方法を習得します。
+
+### 重要ポイント
+
+*   ほとんどのAIの失敗は、2つ以上の特性が相互作用することによって発生する。
+*   失敗の原因を診断するために、どの特性のペアが衝突しているかを特定する。
+*   特性を特定することで、具体的な修正方法（例：詳細の検証、コンテキストの再提供など）を導き出せる。
+*   この診断プロセスは「Discernment（見極め）」を適用する行為である。
+
+### 詳しい解説
+
+AIの実際の失敗のほとんどは、単一の特性が問題を起こしているのではなく、複数の特性が同時に衝突することによって生じます。このレッスンでは、AIの振る舞いを決定する4つの主要な特性、すなわち「Next Token Prediction」「Knowledge」「Working Memory」「Steerability」がどのように相互作用するかを理解します。
+
+これらの特性が衝突しているペアを特定することで、問題の原因を明確にし、適切な修正策を適用できます。例えば、「Next Token Prediction」と「Knowledge」が衝突すると、AIが事実に基づかない情報（hallucinated specifics）を生成する問題が発生しやすくなります。また、「Working Memory」と「Steerability」の衝突は、長い会話の中で文脈がずれていく「long-conversation drift」として現れます。
+
+この診断的なアプローチは、AIの失敗の原因を特定し、最も効果的な修正方法を導き出すための「Discernment」の適用です。どの特性が制限要因となっているかを把握することで、より的を絞った対応が可能になります。
+
+### コード例
+
+このレッスンにコード例はありません。
+
+### 確認問題
+
+1.  AIの失敗のほとんどは、単一の特性が原因ではなく、どのような関係で発生すると説明されていますか？
+<details><summary>解答</summary>2つ以上の特性が相互作用することによって発生する。</details>
+
+2.  「Next Token Prediction」と「Knowledge」が衝突した場合、どのような種類の失敗が起こりやすいとされていますか？
+<details><summary>解答</summary>hallucinated specifics（事実に基づかない詳細情報）</details>
+
+### 利用可能な素材
+
+IFRAME: 1件、IMG: 4件、A: 1件
+
+- [IFRAME](https://anthropic.skilljar.com/)
+- [here](https://docs.google.com/forms/d/e/1FAIpQLScUKtBMYFxnHE30yCMAuJ55ntOmfWckEFpHLYuLVBwgtBnmcw/viewform)
+
+### 翻訳・要約できなかった箇所
+
+- 取得できたページ本文の範囲で再構成しました。外部リンク先の本文は翻訳対象外です。
+- 埋め込み音声・動画の字幕本文は取得できなかったため、音声部分は翻訳対象外です。
+
+[↑ 目次へ戻る](#目次)
+
+<a id="lesson-13" name="lesson-13"></a>
+
+## 13. 次のステップ（Next Steps）
+
+> 原題: `Next Steps` ／ 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-capabilities-and-limitations/456461)
+
+### 概要
+
+このレッスンでは、AIの能力と限界に関する4つの特性とトレーニングの指紋を統合し、それを実用的なメンタルモデルとして構築する方法を学びます。また、Capabilities & Limitationsフレームワークと4Dフレームワークを一つのシステムの一部として関連付け、AIの出力を改善するための具体的な行動を特定する方法を習得します。
+
+#### 重要ポイント
+
+*   AIの挙動を理解するには、失敗モードを暗記するのではなく、機械に関する明確なモデルを頭の中に保持することが重要です。
+*   AIの能力と限界は、「Next Token Prediction」「Knowledge」「Working Memory」「Steerability」という4つの特性のスペクトラム上に位置づけられます。
+*   信頼性を高めるためには、タスクがこれらの連続体上のどこに位置するかを特定し、検証やコンテキスト設定の習慣をそれに合わせる必要があります。
+*   AIのモデルは変化し続けるため、これらの特性の枠組みは、境界線が変動しても有用性を保ちます。
+
+#### 詳しい解説
+
+流暢なAI利用とは、すべての失敗モードを暗記することではなく、機械に関する小さな明確なモデルを頭の中に保持することにあります。これにより、問題が発生した際に、それがどのような種類の誤りであるかを認識し、それに応じて対応できるようになります。
+
+AIの能力と限界を形作る4つの特性は、それぞれスペクトラム上に存在します。右側に行くほど、より検証と補償が必要になります。これらは「Next Token Prediction」「Knowledge」「Working Memory」「Steerability」です。例えば、「Next Token Prediction」は、AIの回答がどこから来るのか（よくある経路か、新しい領域か）を示し、「Knowledge」はAIが実際に何を知っているかを示します。
+
+このフレームワークと4Dフレームワークは、一つのシステムを構成する二つの側面です。特性は、4Dの能力が何に反応しているのかを説明します。信頼性を調整（Calibrated trust）するためには、タスクを各連続体上の位置に特定し、検証やコンテキスト設定の習慣をその位置に合わせる必要があります。
+
+#### コード例
+
+このレッスンにコード例はありません。
+
+#### 確認問題
+
+Q1: AIの挙動を理解するために、暗記するのではなく保持すべきものは何ですか？
+<details><summary>解答</summary>機械に関する小さな明確なモデルを頭の中に保持することです。</details>
+
+Q2: 信頼性を調整するために、タスクを各連続体上のどこに位置づけることが重要ですか？
+<details><summary>解答</summary>タスクが各特性の連続体上のどこに位置するかを特定し、検証やコンテキスト設定の習慣をそれに合わせることです。</details>
+
+### 利用可能な素材
+
+IFRAME: 1件、IMG: 4件、A: 1件
+
+- [IFRAME](https://anthropic.skilljar.com/)
+- [here](https://docs.google.com/forms/d/e/1FAIpQLScUKtBMYFxnHE30yCMAuJ55ntOmfWckEFpHLYuLVBwgtBnmcw/viewform)
+
+### 翻訳・要約できなかった箇所
+
+- 取得できたページ本文の範囲で再構成しました。外部リンク先の本文は翻訳対象外です。
+- 埋め込み音声・動画の字幕本文は取得できなかったため、音声部分は翻訳対象外です。
+
+[↑ 目次へ戻る](#目次)
+
+<a id="lesson-14" name="lesson-14"></a>
+
+## 14. コースクイズ（Course Quiz）
+
+> 原題: `Course Quiz` ／ 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-capabilities-and-limitations/456462)
+
+### 概要
+
+このレッスン「Course Quiz」は、動画、演習、クイズ、または操作画面を中心とする教材です。取得できた本文だけでは、内容を正確に保った詳しい日本語教材へ再構成できませんでした。
+
+### 重要ポイント
+
+- レッスン名は「Course Quiz」です。
+- 章は「Putting it all together and next steps」です。
+- 取得本文はタイトルや操作表示などの短い断片だけで、教材内容を正確に再構成できませんでした。
+
+### 詳しい解説
+
+元教材にない事実を加えない方針のため、取得できなかった内容を推測して補っていません。出典ページを閲覧できる環境では、動画、演習、添付資料、または設問を確認してください。
+
+### コード例
+
+このレッスンについて、翻訳可能なコード例は取得できませんでした。
+
+### 確認問題
+
+1. このレッスンが属する章は何ですか？
+   <details><summary>解答</summary>Putting it all together and next steps</details>
+2. このページで日本語へ再構成できなかったものは何ですか？
+   <details><summary>解答</summary>取得本文はタイトルや操作表示などの短い断片だけで、教材内容を正確に再構成できませんでした。</details>
+
+### 利用可能な素材
+
+検出された追加素材はありません。
+
+### 翻訳・要約できなかった箇所
+
+- 取得できたページ本文の範囲で再構成しました。外部リンク先の本文は翻訳対象外です。
+
+[↑ 目次へ戻る](#目次)
 

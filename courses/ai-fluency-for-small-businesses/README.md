@@ -4,7 +4,9 @@
 
 > 原題: `AI Fluency for Small Businesses`
 
-Anthropic Academy「中小企業のためのAIフルエンシー（AI Fluency for Small Businesses）」を、取得できた原文の意味を保ちながら日本語の学習教材として再構成したものです。これはAnthropic公式の日本語訳ではありません。
+Anthropic Academyの講座を、取得できた原文の意味を保ちながら日本語の学習教材として再構成したものです。これはAnthropic公式の日本語訳ではありません。
+
+**全レッスンをこの1ページにまとめています。** 上から順に読み進められます。
 
 - レッスン数: 10
 - 日本語へ再構成したレッスン: 9
@@ -12,31 +14,527 @@ Anthropic Academy「中小企業のためのAIフルエンシー（AI Fluency fo
 - 出典講座: [Anthropic Academy](https://anthropic.skilljar.com/ai-fluency-for-small-businesses)
 - 取得日: 2026-07-30
 
-## 導入とAIリテラシーフレームワーク（Introduction and AI Fluency framework）
+## 目次
 
-1. [中小企業のためのAIリテラシー（AI Fluency for small businesses）](lessons/001-ai-fluency-for-small-businesses.md)
-2. [4Dフレームワーク（The 4D Framework）](lessons/002-the-4d-framework.md)
+**第1章 導入とAIリテラシーフレームワーク（Introduction and AI Fluency framework）**
 
-## AIの仕組み（How AI works）
+1. [中小企業のためのAIリテラシー（AI Fluency for small businesses）](#lesson-01)
+2. [4Dフレームワーク（The 4D Framework）](#lesson-02)
 
-3. [AIの能力と限界（AI capabilities and limitations）](lessons/003-ai-capabilities-and-limitations.md)
-4. [探求！（Explore!）](lessons/004-explore.md)
+**第2章 AIの仕組み（How AI works）**
 
-## 記述と見極めのループ（The Description-Discernment loop）
+3. [AIの能力と限界（AI capabilities and limitations）](#lesson-03)
+4. [探求！（Explore!）](#lesson-04)
 
-5. [AIによる洗練（Refining with AI）](lessons/005-refining-with-ai.md)
+**第3章 記述と見極めのループ（The Description-Discernment loop）**
 
-## 委任と勤勉のループ（The Delegation-Diligence loop）
+5. [AIによる洗練（Refining with AI）](#lesson-05)
 
-6. [透明性のあるAI利用（Transparent AI use）](lessons/006-transparent-ai-use.md)
+**第4章 委任と勤勉のループ（The Delegation-Diligence loop）**
 
-## すべてをまとめる（Putting it all together）
+6. [透明性のあるAI利用（Transparent AI use）](#lesson-06)
 
-7. [すべてをまとめる（Tying it all together）](lessons/007-tying-it-all-together.md)
-8. [人間の関与（Human in the loop）](lessons/008-human-in-the-loop.md)
+**第5章 すべてをまとめる（Putting it all together）**
 
-## 結論と証明書（Conclusion and certificate）
+7. [すべてをまとめる（Tying it all together）](#lesson-07)
+8. [人間の関与（Human in the loop）](#lesson-08)
 
-9. [締めくくりと展望（Closure and looking forward）](lessons/009-closure-and-looking-forward.md)
-10. [コースクイズ（Course quiz）](lessons/010-course-quiz.md)
+**第6章 結論と証明書（Conclusion and certificate）**
+
+9. [締めくくりと展望（Closure and looking forward）](#lesson-09)
+10. [コースクイズ（Course quiz）](#lesson-10)
+
+---
+
+# 第1章 導入とAIリテラシーフレームワーク（Introduction and AI Fluency framework）
+
+<a id="lesson-01" name="lesson-01"></a>
+
+## 1. 中小企業のためのAIリテラシー（AI Fluency for small businesses）
+
+> 原題: `AI Fluency for small businesses` ／ 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-fluency-for-small-businesses/483578)
+
+### 概要
+このレッスンでは、小規模ビジネスオーナーがAIを効果的に活用するための「AIリテラシー（AI Fluency）」の概念とフレームワークについて学びます。AIをビジネスに統合する際の目的設定、価値観の明確化、そしてAIとの協働における具体的な手順を習得します。
+
+#### 重要ポイント
+*   AI Fluencyとは、AIを効率的、効果的、倫理的、安全に利用する能力を指します。
+*   AI Fluencyの基盤となるのは、「委任（Delegation）」「記述（Description）」「識別（Discernment）」「勤勉（Diligence）」の4Dフレームワークです。
+*   責任あるAI利用には、委任と勤勉のループ、記述と識別とのループが重要です。
+*   AIの活用は、顧客サービス向上や高付加価値な業務に時間を割くことにつながります。
+
+#### 詳しい解説
+AI Fluencyとは、AIをビジネスにおいて効率的かつ効果的、かつ倫理的・安全に活用するための能力です。この能力を育むためには、まず自身の価値観、目標、制約を明確にし、AIとの協働における目的を特定することが重要です。
+
+AIとの協働をより効果的に行うためには、「4Dフレームワーク」（委任、記述、識別、勤勉）を基盤とします。特に、委任と勤勉のループはAIの利用のタイミングと方法に関する責任ある選択を導き、記述と識別とのループは、相互のフィードバックを通じてより質の高いアウトプットを生み出すための対話的なコラボレーションを促進します。
+
+#### コード例
+このレッスンにコード例はありません。
+
+#### 確認問題
+Q1. AI Fluencyとは、具体的にどのような能力を指しますか？
+<details><summary>解答</summary>AI Fluencyとは、AIを効率的、効果的、倫理的、安全に利用する能力を指します。</details>
+
+Q2. AI Fluencyの基盤となる4Dフレームワークを教えてください。
+<details><summary>解答</summary>委任（Delegation）、記述（Description）、識別（Discernment）、勤勉（Diligence）です。</details>
+
+### 利用可能な素材
+
+IFRAME: 1件、A: 2件
+
+- [IFRAME](https://anthropic.skilljar.com/)
+- [claude.ai](https://claude.ai/)
+- [here](https://docs.google.com/forms/d/e/1FAIpQLScUKtBMYFxnHE30yCMAuJ55ntOmfWckEFpHLYuLVBwgtBnmcw/viewform?usp=header)
+
+### 翻訳・要約できなかった箇所
+
+- 取得できたページ本文の範囲で再構成しました。外部リンク先の本文は翻訳対象外です。
+- 埋め込み音声・動画の字幕本文は取得できなかったため、音声部分は翻訳対象外です。
+
+[↑ 目次へ戻る](#目次)
+
+<a id="lesson-02" name="lesson-02"></a>
+
+## 2. 4Dフレームワーク（The 4D Framework）
+
+> 原題: `The 4D Framework` ／ 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-fluency-for-small-businesses/483583)
+
+### 概要
+
+このレッスンでは、AIリテラシーのための4Dフレームワーク（委任、説明、判断、勤勉）を導入し、それが日々の業務にどのように適用できるかを学びます。このフレームワークは、AIとの関わり方をより効果的かつ責任を持って行うための指針を提供します。
+
+#### 重要ポイント
+
+*   4Dフレームワークは、AIとの相互作用を導く2つのループ（内側のループと外側のループ）で構成されています。
+*   内側のループ（説明と判断）は日々のAIとのやり取りを、外側のループ（委任と勤勉）はAIの利用に関するより広範な意思決定をガイドします。
+*   各Dは、AIを効果的に活用するために必要な具体的なスキルを示しています。
+*   実践を通じて、どの能力が最も重要であるかを特定し、AIとの対話を改善する方法を学びます。
+
+#### 詳しい解説
+
+4Dフレームワークは、AIを業務に組み込む際の思考プロセスを構造化するための枠組みです。内側のループである「説明 (Description)」と「判断 (Discernment)」は、日々のAIとの具体的なやり取りをガイドします。一方、外側のループである「委任 (Delegation)」と「勤勉 (Diligence)」は、AIをいつ、どのように使うかというより大きな決定を導きます。
+
+具体的には、「委任」はAIに何を任せ、何を自分自身で保持するかを決定すること、「説明」はAIに対して何を、どのように求めているかを明確に伝えることです。「判断」はAIが出した結果を、行動に移す前に評価し、信頼性を吟味することを意味します。「勤勉」はAIの利用に対する完全な責任を取り、最終的な結果に対する責任を負うことを意味します。
+
+#### コード例
+
+このレッスンにコード例はありません。
+
+#### 確認問題
+
+Q1: 4Dフレームワークの「内側のループ」と「外側のループ」それぞれが、それぞれどのような側面に焦点を当てていますか？
+<details><summary>解答</summary>内側のループ（説明と判断）は日々のAIとの相互作用を、外側のループ（委任と勤勉）はAIの利用に関するより広範な意思決定をガイドします。</details>
+
+Q2: AIの出力に対して「判断 (Discernment)」を適用する際、具体的に何を評価すべきですか？
+<details><summary>解答</summary>AIが出した結果を、行動に移す前に評価し、信頼性を吟味する必要があります。</details>
+
+### 利用可能な素材
+
+IFRAME: 1件、A: 1件
+
+- [IFRAME](https://anthropic.skilljar.com/)
+- [here](https://docs.google.com/forms/d/e/1FAIpQLScUKtBMYFxnHE30yCMAuJ55ntOmfWckEFpHLYuLVBwgtBnmcw/viewform?usp=header)
+
+### 翻訳・要約できなかった箇所
+
+- 取得できたページ本文の範囲で再構成しました。外部リンク先の本文は翻訳対象外です。
+- 埋め込み音声・動画の字幕本文は取得できなかったため、音声部分は翻訳対象外です。
+
+[↑ 目次へ戻る](#目次)
+
+---
+
+# 第2章 AIの仕組み（How AI works）
+
+<a id="lesson-03" name="lesson-03"></a>
+
+## 3. AIの能力と限界（AI capabilities and limitations）
+
+> 原題: `AI capabilities and limitations` ／ 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-fluency-for-small-businesses/483580)
+
+### 概要
+
+このレッスンでは、生成AI（Generative AI）がどのように機能するのか、その技術的基盤、現在の能力、そして限界について学びます。大規模言語モデル（LLM）がどのように構築され、訓練されるのかを理解することで、ビジネスにおいてAIを効果的に活用するための視点を養います。
+
+#### 重要ポイント
+
+*   生成AIは既存のデータを分析するのではなく、新しいコンテンツを生成します。
+*   LLMの発展は、Transformerアーキテクチャ、膨大な訓練データ、大規模な計算能力によって可能になりました。
+*   訓練プロセスは、パターン学習のための事前学習（pre-training）と、指示に従う学習のためのファインチューニング（fine-tuning）の2段階で行われます。
+*   現在の強みは、タスクの多様性、会話の流れ、外部ツールとの連携です。
+*   現在の限界には、知識のカットオフ、ハルシネーション（幻覚）、コンテキストウィンドウのサイズ、複雑な多段階推論などが含まれます。
+
+#### 詳しい解説
+
+生成AIは、既存のデータを分析するのではなく、新しいコンテンツを生成する能力を持っています。この能力は、大規模言語モデル（LLM）が、Transformerアーキテクチャ、膨大な訓練データ、そして大規模な計算能力によって構築された結果です。
+
+LLMの訓練は、大きく分けて「事前学習（pre-training）」と「ファインチューニング（fine-tuning）」の2つの段階で行われます。事前学習では、数十億の例からパターンを学習し、ファインチューニングでは、指示に従って役立つように学習します。現在の生成AIの強みは、様々なタスクへの対応力、自然な会話の流れ、外部ツールとの連携能力にあります。一方で、知識のカットオフ、ハルシネーション、コンテキストウィンドウの制限、複雑な推論の限界といった制約も存在します。
+
+#### コード例
+
+このレッスンにコード例はありません。
+
+#### 確認問題
+
+Q1. 生成AIが既存のデータに対して行う主な活動は何ですか？
+<details><summary>解答</summary>新しいコンテンツを生成することです。</details>
+
+Q2. 現在の生成AIの主な限界として挙げられているものは何ですか？
+<details><summary>解答</summary>知識のカットオフ、ハルシネーション、コンテキストウィンドウのサイズ、複雑な多段階推論などが挙げられます。</details>
+
+### 利用可能な素材
+
+IFRAME: 1件、A: 1件
+
+- [IFRAME](https://anthropic.skilljar.com/)
+- [here](https://docs.google.com/forms/d/e/1FAIpQLScUKtBMYFxnHE30yCMAuJ55ntOmfWckEFpHLYuLVBwgtBnmcw/viewform?usp=header)
+
+### 翻訳・要約できなかった箇所
+
+- 取得できたページ本文の範囲で再構成しました。外部リンク先の本文は翻訳対象外です。
+- 埋め込み音声・動画の字幕本文は取得できなかったため、音声部分は翻訳対象外です。
+
+[↑ 目次へ戻る](#目次)
+
+<a id="lesson-04" name="lesson-04"></a>
+
+## 4. 探求！（Explore!）
+
+> 原題: `Explore!` ／ 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-fluency-for-small-businesses/485884)
+
+### 概要
+このレッスンでは、マルコフ過程（Markov）に基づいた「次のトークン生成器」の基本的な仕組みを探求し、言語モデルがどのように次の単語を予測するかを理解します。
+
+### 重要ポイント
+*   マルコフ過程は、与えられた情報に基づいて次の単語を生成する仕組みの基礎です。
+*   初期のモデルは、個人の使用パターンに基づいた単語の推奨（次の単語予測）を行っていました。
+*   メッセージの連なりから単語間の接続（遷移）を数えることで、確率分布を構築します。
+*   このプロセスは、現代の言語モデル（例：Claude）におけるサンプリングの基礎となります。
+
+### 詳しい解説
+かつて、友人とのメッセージ作成において、推奨される次の単語のみを使ってメッセージを組み立てるゲームがありました。これは、少量のコンテンツで「訓練」されたシミュレーターとして機能しました。この初期のモデルは、個々の使用パターンに基づいて単語を推奨し、その推奨に個人の声が反映されることがわかりました。
+
+モデルを訓練するには、メッセージ間の単語の接続を数える作業を行います。例えば、いくつかのメッセージから単語間のつながりを集計し、それを正規化することで、次に続く単語の確率分布を得ることができます。この、既知のデータに基づいて次の単語を選択する行為をサンプリングと呼び、これは現代の言語モデルにおける動作原理と共通しています。
+
+### コード例
+このレッスンにコード例はありません。
+
+### 確認問題
+Q1. マルコフ過程に基づいた初期のモデルが、どのような情報に基づいて次の単語を推奨していましたか？
+<details><summary>解答</summary>個人の使用パターンに基づいています。</details>
+
+Q2. 単語間の接続を数え、行を正規化することで得られるものは何ですか？
+<details><summary>解答</summary>次の単語の確率分布です。</details>
+
+### 利用可能な素材
+
+検出された追加素材はありません。
+
+### 翻訳・要約できなかった箇所
+
+- 取得できたページ本文の範囲で再構成しました。外部リンク先の本文は翻訳対象外です。
+
+[↑ 目次へ戻る](#目次)
+
+---
+
+# 第3章 記述と見極めのループ（The Description-Discernment loop）
+
+<a id="lesson-05" name="lesson-05"></a>
+
+## 5. AIによる洗練（Refining with AI）
+
+> 原題: `Refining with AI` ／ 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-fluency-for-small-businesses/483604)
+
+### 概要
+このレッスンでは、AIを活用して小規模ビジネスに関連する情報を収集・統合するための「Description（記述）」スキルと、その結果を評価・判断する「Discernment（分別）」スキルを習得する方法を学びます。AIを効果的に活用するためには、何を求めるかを明確に伝える記述と、AIの出力を批判的に評価する判断のループが重要です。
+
+#### 重要ポイント
+*   効果的なDescriptionは、ビジネスの状況、目標、必要な情報の具体的な内容を明確に伝えること。
+*   Discernmentは必須であり、AIの主張（特に規制、価格、期限など）を一次情報で検証すること。
+*   DescriptionとDiscernmentは反復的なループ（Iteration）として機能し、プロンプトを洗練させていく。
+*   AIはリサーチを加速するが、最終的な意思決定と専門知識の適用はユーザー自身が行う。
+
+#### 詳しい解説
+AIを最大限に活用するには、「Description」と「Discernment」のループを意識的に実行することが鍵となります。まず、Descriptionの段階では、AIに対して「何が」「どのように」必要なのかを具体的かつ構造的に伝えることで、モデルが実行可能な情報を提供できるようになります。次に、Discernmentの段階では、AIから返された情報に対して、その正確性、関連性、適切性を評価し、その判断を次のプロンプトにフィードバックします。この往復運動を通じて、曖昧な指示から、ビジネス上の意思決定に役立つ、よりシャープな結果を引き出すことができます。
+
+このプロセスは反復的です。AIの応答を評価し、不足している点や誤っている点を特定し、それを基に次のプロンプトを修正・洗練させます。これにより、AIは単なる情報提供者から、特定のビジネスニーズに合わせた洞察を提供するパートナーへと進化します。AIはリサーチを加速しますが、最終的な専門的判断と責任はユーザー自身が負う必要があります。
+
+#### コード例
+このレッスンにコード例はありません。
+
+#### 確認問題
+Q1. AIに効果的な情報を引き出すために、Descriptionの段階で具体的に含めるべき要素は何ですか？
+<details><summary>解答</summary>ビジネスの内容、達成したい目標、具体的に知りたいこと、および時間的・地理的な範囲を含めるべきです。
+</details>
+
+
+Q2. AIが生成した情報を利用する際に、Discernmentを適用する具体的な行動は何ですか？
+<details><summary>解答</summary>AIの主張について、公式ソース（政府ウェブサイト、規制機関など）との照合を行い、検証すること、および情報が自社の規模や状況に適切かどうかを評価することです。
+</details>
+
+
+#### 詳しい解説
+AIを効果的に活用するには、「Description」と「Discernment」のループを意識的に実行することが鍵となります。まず、Descriptionの段階では、AIに対して「何が」「どのように」必要なのかを具体的かつ構造的に伝えることで、モデルが実行可能な情報を提供できるようになります。次に、Discernmentの段階では、
+
+### 利用可能な素材
+
+A: 3件、IFRAME: 1件
+
+- [details](https://anthropic.skilljar.com/#)
+- [IFRAME](https://anthropic.skilljar.com/)
+- [here](https://docs.google.com/forms/d/e/1FAIpQLScUKtBMYFxnHE30yCMAuJ55ntOmfWckEFpHLYuLVBwgtBnmcw/viewform?usp=header)
+
+### 翻訳・要約できなかった箇所
+
+- 取得できたページ本文の範囲で再構成しました。外部リンク先の本文は翻訳対象外です。
+- 埋め込み音声・動画の字幕本文は取得できなかったため、音声部分は翻訳対象外です。
+
+[↑ 目次へ戻る](#目次)
+
+---
+
+# 第4章 委任と勤勉のループ（The Delegation-Diligence loop）
+
+<a id="lesson-06" name="lesson-06"></a>
+
+## 6. 透明性のあるAI利用（Transparent AI use）
+
+> 原題: `Transparent AI use` ／ 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-fluency-for-small-businesses/483606)
+
+### 概要
+このレッスンでは、AIをビジネスで利用する際のプライバシーに関する懸念を明確にし、データ処理の衛生戦略を実践する方法を学びます。また、「委任-注意深さのループ（Delegation-Diligence Loop）」というフレームワークを用いて、AIへのタスク委任と結果の検証プロセスを習得します。
+
+### 重要ポイント
+* AIは入力データを学習に利用するため、プライバシーに関する新たな懸念が生じます。
+* ツールとタスクを一致させ、機密性の高いデータにはより厳格なプライバシー設定を適用する必要があります。
+* AIに共有する前に、個人を特定できる詳細情報を削除するなど、不要な情報を除去（Strip）することが重要です。
+* AIの出力を盲信せず、検証し、責任を持つ（Own）ことが不可欠です。
+* 実践的なプロセスを通じて、AIの能力を最大限に活用しつつ、ビジネス上の判断を維持する方法を学びます。
+
+### 詳しい解説
+AIをビジネスで利用する際には、データが将来のモデルのトレーニングに使用される可能性があるため、プライバシー上の懸念を認識する必要があります。また、使用するAIツールとタスクを照合し、機密性の高いデータにはより厳格なプライバシー設定を適用することが推奨されます。データをAIに提供する前に、名前や連絡先などの個人を特定できる詳細情報を削除するなど、必要な情報のみを共有する「データ衛生戦略」を実践することが重要です。
+
+本レッスンでは、「委任-注意深さのループ」を実例として紹介します。このループは、AIへのタスク委任（Delegation）と結果の検証（Diligence）を往復するプロセスをフレーム化します。まず、AIに何を委任するかを慎重に決定し、次にAIの応答を検証し、結果に対する責任を負うという一連の流れを学びます。このプロセスを通じて、AIの洞察と自身のビジネス上の判断とのギャップを認識し、最終的な成果物に対する責任を明確にすることが求められます。
+
+### コード例
+このレッスンにコード例はありません。
+
+### 確認問題
+Q1. AIにデータを共有する前に、どのような情報を削除すべきですか？
+<details><summary>解答</summary>名前、連絡先詳細、支払い情報、独自の価格設定など、個人を特定できる詳細情報を削除する必要があります。</details>
+
+Q2. AIの応答を評価する際、ビジネスオーナーとして最も重要な判断は何ですか？
+<details><summary>解答</summary>AIが示した結果が実際のデータと一致するかどうか（正確性）、何を保持し、何を編集し、何をカットするか（有用性）、そしてその結果に対して誰が責任を負うか（説明責任）です。</details>
+
+### 利用可能な素材
+
+A: 3件、IFRAME: 1件
+
+- [details](https://anthropic.skilljar.com/#)
+- [IFRAME](https://anthropic.skilljar.com/)
+- [here](https://docs.google.com/forms/d/e/1FAIpQLScUKtBMYFxnHE30yCMAuJ55ntOmfWckEFpHLYuLVBwgtBnmcw/viewform?usp=header)
+
+### 翻訳・要約できなかった箇所
+
+- 取得できたページ本文の範囲で再構成しました。外部リンク先の本文は翻訳対象外です。
+- 埋め込み音声・動画の字幕本文は取得できなかったため、音声部分は翻訳対象外です。
+
+[↑ 目次へ戻る](#目次)
+
+---
+
+# 第5章 すべてをまとめる（Putting it all together）
+
+<a id="lesson-07" name="lesson-07"></a>
+
+## 7. すべてをまとめる（Tying it all together）
+
+> 原題: `Tying it all together` ／ 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-fluency-for-small-businesses/483608)
+
+### 概要
+このレッスンでは、4Dフレームワークの4つの次元を統合し、一般的な小規模ビジネスのタスクに対して再現性のあるワークフロー自動化を構築する方法を学びます。
+
+### 重要ポイント
+*   AIによる自動化の機会を見つけるために、実際の業務のワークロードを分析する。
+*   AIに任せるべきタスクと人間が主導すべきタスクを区別する。
+*   AIによるワークフローを導くために、明確な製品（Product）、プロセス（Process）、パフォーマンス（Performance）の説明を構築する。
+*   自動化の際に、創造（Creation）、展開（Deployment）、透明性（Transparency）に関する注意を払う。
+
+### 詳しい解説
+このレッスンでは、4Dフレームワークの4つの次元を統合して、小規模ビジネスの一般的なタスクに対する実用的なワークフロー自動化を構築する方法を学びます。
+
+まず、問題意識から始め、顧客からの問い合わせや繰り返されるパターンを分析して、AI自動化の候補となるタスクを特定します。次に、「AIがこれを行うべきか？」という視点でタスクを分類します。AIは標準化された応答やドキュメントに基づいた情報処理に適していますが、感情的な判断や複雑な判断が必要なタスクは人間が担当すべきです。
+
+次に、システムを導くために、製品、プロセス、パフォーマンスに関する明確な説明を構築します。システムが何を生成し、どのような手順で動作し、どのようなトーンや制約を持つべきかを定義します。この説明を実際の例でテストし、AIの出力を評価することで、記述のギャップを特定します。最後に、自動化の際に必要な注意（Diligence）を計画します。AIの誤り、顧客への情報提供、そして透明性の確保について、作成時、展開時、透明性の各段階で具体的な安全策を計画します。
+
+### コード例
+このレッスンにコード例はありません。
+
+### 確認問題
+Q1: AI自動化の候補となるタスクを特定する際、どのような点を考慮すべきですか？
+<details><summary>解答</summary>実際の業務のワークロードを分析し、どのタスクが繰り返され、どれだけ時間がかかり、標準化されているかを評価する必要があります。</details>
+
+Q2: AIによる自動化の際に、どのような「注意（Diligence）」を計画する必要がありますか？
+<details><summary>解答</summary>AIの誤り、顧客への情報提供、そして透明性の確保について、作成時、展開時、透明性の各段階で具体的な安全策を計画する必要があります。</details>
+
+### 利用可能な素材
+
+IFRAME: 1件、A: 1件
+
+- [IFRAME](https://anthropic.skilljar.com/)
+- [here](https://docs.google.com/forms/d/e/1FAIpQLScUKtBMYFxnHE30yCMAuJ55ntOmfWckEFpHLYuLVBwgtBnmcw/viewform?usp=header)
+
+### 翻訳・要約できなかった箇所
+
+- 取得できたページ本文の範囲で再構成しました。外部リンク先の本文は翻訳対象外です。
+- 埋め込み音声・動画の字幕本文は取得できなかったため、音声部分は翻訳対象外です。
+
+[↑ 目次へ戻る](#目次)
+
+<a id="lesson-08" name="lesson-08"></a>
+
+## 8. 人間の関与（Human in the loop）
+
+> 原題: `Human in the loop` ／ 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-fluency-for-small-businesses/483609)
+
+### 概要
+
+このレッスンでは、AIを組織に統合する際に、人間の能力を強化し、ビジネス目標を支援する方法、AIへの依存や人間的なつながりを維持することへの懸念に対処する方法、そして価値観を反映した持続可能なAI利用を保証するための組織的なAIポリシーを作成する方法を学びます。
+
+#### 重要ポイント
+
+*   AIを組織に統合することで、人間の能力を強化し、ビジネス目標を支援する。
+*   AIへの依存を避けるため、回避ではなく理解を深める。
+*   AIは人間的な作業を減らすのではなく、より多くの人間的な仕事（関係構築など）のために解放する。
+*   生産性に関する文化的な規範を早期に設定する。
+*   AIポリシーは、プラットフォーム、タスク委任、監督、透明性、価値観に関する決定を文書化し、理解を拡大するのに役立つ。
+
+#### 詳しい解説
+
+「人間が関わるループ」とは、AIの導入において、単なる監視以上の意味を持ちます。AIがどのような問題を解決すべきかを決定する主体となることが重要です。AIへの依存を避けるためには、AIを避けるのではなく、AIが何を行っているのかを理解することが不可欠です。AIの出力について説明できるかどうかは、その理解度を示す良い指標となります。
+
+AIは、手書きのカード作成やパーソナライズされたアウトリーチ、人間関係の構築といった、より人間的な作業のために、私たちを解放するべきです。また、AIが節約した時間について、生産性に関する文化的な規範を早期に議論することが重要です。組織的なAIポリシーは、プラットフォームの選択、タスクの委任、監督、透明性、そして価値観に関する決定を文書化することで、組織全体の理解を拡大し、AIの持続可能な利用を保証します。
+
+#### コード例
+
+このレッスンにコード例はありません。
+
+#### 確認問題
+
+Q1: 「人間が関わるループ」において、AIの利用に関して最も重要な視点は何ですか？
+<details><summary>解答</summary>AIがどのような問題を解決すべきかを人間が決定することです。</details>
+
+Q2: 組織的なAIポリシーを作成する目的は何ですか？
+<details><summary>解答</summary>プラットフォーム、タスク委任、監督、透明性、価値観に関する決定を文書化し、組織全体の理解を共有することです。</details>
+
+### 利用可能な素材
+
+IFRAME: 1件、A: 1件
+
+- [IFRAME](https://anthropic.skilljar.com/)
+- [here](https://docs.google.com/forms/d/e/1FAIpQLScUKtBMYFxnHE30yCMAuJ55ntOmfWckEFpHLYuLVBwgtBnmcw/viewform?usp=header)
+
+### 翻訳・要約できなかった箇所
+
+- 取得できたページ本文の範囲で再構成しました。外部リンク先の本文は翻訳対象外です。
+- 埋め込み音声・動画の字幕本文は取得できなかったため、音声部分は翻訳対象外です。
+
+[↑ 目次へ戻る](#目次)
+
+---
+
+# 第6章 結論と証明書（Conclusion and certificate）
+
+<a id="lesson-09" name="lesson-09"></a>
+
+## 9. 締めくくりと展望（Closure and looking forward）
+
+> 原題: `Closure and looking forward` ／ 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-fluency-for-small-businesses/483611)
+
+### 概要
+
+このレッスンでは、これまでに学んだ内容を実践に移し、AIリテラシーをさらに高めるための具体的なステップとリソースを提供します。
+
+#### 重要ポイント
+
+*   今週、実際の業務タスクを一つ選び、AIのサポートを使って実践する。
+*   4Dフレームワーク（Delegation → Description → Discernment → Diligence）を適用する。
+*   習熟度は線ではなくループであり、複数の能力間を行き来しながらAIリテラシーを実践する。
+*   ブループリント（blueprints）をガイドとして使用し、一般的なビジネスタスクの実行手順に従う。
+*   証明書を活用して、チームやパートナーとのAIリテラシーに関する対話を始める。
+
+#### 詳しい解説
+
+このレッスンでは、学習した知識を具体的な行動に移すための方法を学びます。まず、今週取り組むべき具体的なタスク（例：競合調査、セールスメールの作成など）を選択します。次に、4Dフレームワークを適用します。これは、AIに何を委任するか（Delegation）、何を伝えるか（Description）、結果を評価するか（Discernment）、そして最終的な責任を負うか（Diligence）という一連のプロセスです。このプロセスは直線的ではなく、能力間を行き来するループとして捉えることが重要です。
+
+タスク実行後には、経験を振り返ることで、何がうまくいったか、次に何を改善すべきかを考察します。このプロセスを通じて、AIの出力に対する批判的思考力を養い、今後の業務でこのアプローチを適用する方法を考えます。また、ブループリントやリソースを活用し、継続的な学習と知識の共有を促します。
+
+#### コード例
+
+このレッスンにコード例はありません。
+
+#### 確認問題
+
+Q1: AIの活用を実践する際に、最初に何をすべきですか？
+<details><summary>解答</summary>今週、実際の業務タスクを一つ選び、AIのサポートを使って実践することです。</details>
+
+Q2: 4Dフレームワークにおける「Diligence」の主な役割は何ですか？
+<details><summary>解答</summary>最終的な結果の正確性を検証し、自身の記録や基準との照合を行い、責任を負うことです。</details>
+
+### 利用可能な素材
+
+IFRAME: 1件、A: 2件
+
+- [IFRAME](https://anthropic.skilljar.com/)
+- [claude.com/resources/use-cases](https://claude.com/resources/use-cases)
+- [here](https://docs.google.com/forms/d/e/1FAIpQLScUKtBMYFxnHE30yCMAuJ55ntOmfWckEFpHLYuLVBwgtBnmcw/viewform?usp=header)
+
+### 翻訳・要約できなかった箇所
+
+- 取得できたページ本文の範囲で再構成しました。外部リンク先の本文は翻訳対象外です。
+- 埋め込み音声・動画の字幕本文は取得できなかったため、音声部分は翻訳対象外です。
+
+[↑ 目次へ戻る](#目次)
+
+<a id="lesson-10" name="lesson-10"></a>
+
+## 10. コースクイズ（Course quiz）
+
+> 原題: `Course quiz` ／ 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-fluency-for-small-businesses/485982)
+
+### 概要
+
+このレッスン「Course quiz」は、動画、演習、クイズ、または操作画面を中心とする教材です。取得できた本文だけでは、内容を正確に保った詳しい日本語教材へ再構成できませんでした。
+
+### 重要ポイント
+
+- レッスン名は「Course quiz」です。
+- 章は「Conclusion and certificate」です。
+- 取得本文はタイトルや操作表示などの短い断片だけで、教材内容を正確に再構成できませんでした。
+
+### 詳しい解説
+
+元教材にない事実を加えない方針のため、取得できなかった内容を推測して補っていません。出典ページを閲覧できる環境では、動画、演習、添付資料、または設問を確認してください。
+
+### コード例
+
+このレッスンについて、翻訳可能なコード例は取得できませんでした。
+
+### 確認問題
+
+1. このレッスンが属する章は何ですか？
+   <details><summary>解答</summary>Conclusion and certificate</details>
+2. このページで日本語へ再構成できなかったものは何ですか？
+   <details><summary>解答</summary>取得本文はタイトルや操作表示などの短い断片だけで、教材内容を正確に再構成できませんでした。</details>
+
+### 利用可能な素材
+
+検出された追加素材はありません。
+
+### 翻訳・要約できなかった箇所
+
+- 取得できたページ本文の範囲で再構成しました。外部リンク先の本文は翻訳対象外です。
+
+[↑ 目次へ戻る](#目次)
 
