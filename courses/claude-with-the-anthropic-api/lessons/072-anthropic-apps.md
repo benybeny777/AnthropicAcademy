@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/claude-with-the-anthropic-api/287787 -->
-# Anthropic apps
+# Anthropicアプリ（Anthropic apps）
 
-> 原題: `Anthropic apps`  
-> 講座: [Building with the Claude API](../README.md)  
-> 章: Anthropic apps - Claude Code and computer use  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-with-the-anthropic-api/287787)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `Anthropic apps`
+> 講座: [Claude APIによる開発（Building with the Claude API）](../README.md)
+> 章: Anthropicアプリ - Claude Codeとコンピューター利用（Anthropic apps - Claude Code and computer use）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-with-the-anthropic-api/287787)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要

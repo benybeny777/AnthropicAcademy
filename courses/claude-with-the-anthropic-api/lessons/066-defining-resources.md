@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/claude-with-the-anthropic-api/287782 -->
-# Defining resources
+# リソースの定義（Defining resources）
 
-> 原題: `Defining resources`  
-> 講座: [Building with the Claude API](../README.md)  
-> 章: Model Context Protocol  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-with-the-anthropic-api/287782)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `Defining resources`
+> 講座: [Claude APIによる開発（Building with the Claude API）](../README.md)
+> 章: モデルコンテキストプロトコル（Model Context Protocol）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-with-the-anthropic-api/287782)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要

@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/ai-capabilities-and-limitations/456462 -->
-# Course Quiz
+# コースクイズ（Course Quiz）
 
-> 原題: `Course Quiz`  
-> 講座: [AI Capabilities and Limitations](../README.md)  
-> 章: Putting it all together and next steps  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-capabilities-and-limitations/456462)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `Course Quiz`
+> 講座: [AIの能力と限界（AI Capabilities and Limitations）](../README.md)
+> 章: すべてをまとめる、次のステップ（Putting it all together and next steps）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-capabilities-and-limitations/456462)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要

@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/claude-with-the-anthropic-api/287736 -->
-# A typical eval workflow
+# 典型的な評価ワークフロー（A typical eval workflow）
 
-> 原題: `A typical eval workflow`  
-> 講座: [Building with the Claude API](../README.md)  
-> 章: Prompt evaluation  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-with-the-anthropic-api/287736)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `A typical eval workflow`
+> 講座: [Claude APIによる開発（Building with the Claude API）](../README.md)
+> 章: プロンプト評価（Prompt evaluation）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-with-the-anthropic-api/287736)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要
@@ -39,4 +39,4 @@
 
 ## 翻訳・要約できなかった箇所
 
-- 出典ページは2回取得を試みましたが、翻訳できる本文を取得できませんでした。内容は推測で補っていません。[Anthropic Academyで元ページを確認する](https://anthropic.skilljar.com/claude-with-the-anthropic-api/287736)。[Anthropic Academyで元ページを確認する](https://anthropic.skilljar.com/claude-with-the-anthropic-api/287736)。[Anthropic Academyで元ページを確認する](https://anthropic.skilljar.com/claude-with-the-anthropic-api/287736)。[Anthropic Academyで元ページを確認する](https://anthropic.skilljar.com/claude-with-the-anthropic-api/287736)。[Anthropic Academyで元ページを確認する](https://anthropic.skilljar.com/claude-with-the-anthropic-api/287736)。
+- 出典ページは2回取得を試みましたが、翻訳できる本文を取得できませんでした。内容は推測で補っていません。[Anthropic Academyで元ページを確認する](https://anthropic.skilljar.com/claude-with-the-anthropic-api/287736)。[Anthropic Academyで元ページを確認する](https://anthropic.skilljar.com/claude-with-the-anthropic-api/287736)。[Anthropic Academyで元ページを確認する](https://anthropic.skilljar.com/claude-with-the-anthropic-api/287736)。[Anthropic Academyで元ページを確認する](https://anthropic.skilljar.com/claude-with-the-anthropic-api/287736)。[Anthropic Academyで元ページを確認する](https://anthropic.skilljar.com/claude-with-the-anthropic-api/287736)。[Anthropic Academyで元ページを確認する](https://anthropic.skilljar.com/claude-with-the-anthropic-api/287736)。[Anthropic Academyで元ページを確認する](https://anthropic.skilljar.com/claude-with-the-anthropic-api/287736)。

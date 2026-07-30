@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/introduction-to-claude-cowork/444170 -->
-# Skills: Teach Claude Cowork your way
+# Claude Cowork であなたのやり方で教えるスキル（Skills: Teach Claude Cowork your way）
 
-> 原題: `Skills: Teach Claude Cowork your way`  
-> 講座: [Introduction to Claude Cowork](../README.md)  
-> 章: Make Claude Cowork yours  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/introduction-to-claude-cowork/444170)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `Skills: Teach Claude Cowork your way`
+> 講座: [Claude Cowork入門（Introduction to Claude Cowork）](../README.md)
+> 章: Claude Coworkをあなたのものにする（Make Claude Cowork yours）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/introduction-to-claude-cowork/444170)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要

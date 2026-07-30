@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/claude-code-in-action/487234 -->
-# Course Quiz
+# コースクイズ（Course Quiz）
 
-> 原題: `Course Quiz`  
-> 講座: [Claude Code in Action](../README.md)  
-> 章: Quiz  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-code-in-action/487234)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `Course Quiz`
+> 講座: [Claude Code実践（Claude Code in Action）](../README.md)
+> 章: クイズ（Quiz）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-code-in-action/487234)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要

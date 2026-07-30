@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/claude-with-google-vertex/289189 -->
-# The batch tool
+# バッチツール（The batch tool）
 
-> 原題: `The batch tool`  
-> 講座: [Claude on Google Cloud](../README.md)  
-> 章: Tool use with Claude  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-with-google-vertex/289189)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `The batch tool`
+> 講座: [Google CloudでClaudeを使う（Claude on Google Cloud）](../README.md)
+> 章: Claudeを使ったツールの使用（Tool use with Claude）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-with-google-vertex/289189)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要
@@ -42,4 +42,4 @@ A: 2件、IMG: 3件
 
 ## 翻訳・要約できなかった箇所
 
-- 出典ページは2回取得を試みましたが、翻訳できる本文を取得できませんでした。内容は推測で補っていません。[Anthropic Academyで元ページを確認する](https://anthropic.skilljar.com/claude-with-google-vertex/289189)。[Anthropic Academyで元ページを確認する](https://anthropic.skilljar.com/claude-with-google-vertex/289189)。[Anthropic Academyで元ページを確認する](https://anthropic.skilljar.com/claude-with-google-vertex/289189)。[Anthropic Academyで元ページを確認する](https://anthropic.skilljar.com/claude-with-google-vertex/289189)。[Anthropic Academyで元ページを確認する](https://anthropic.skilljar.com/claude-with-google-vertex/289189)。
+- 出典ページは2回取得を試みましたが、翻訳できる本文を取得できませんでした。内容は推測で補っていません。[Anthropic Academyで元ページを確認する](https://anthropic.skilljar.com/claude-with-google-vertex/289189)。[Anthropic Academyで元ページを確認する](https://anthropic.skilljar.com/claude-with-google-vertex/289189)。[Anthropic Academyで元ページを確認する](https://anthropic.skilljar.com/claude-with-google-vertex/289189)。[Anthropic Academyで元ページを確認する](https://anthropic.skilljar.com/claude-with-google-vertex/289189)。[Anthropic Academyで元ページを確認する](https://anthropic.skilljar.com/claude-with-google-vertex/289189)。[Anthropic Academyで元ページを確認する](https://anthropic.skilljar.com/claude-with-google-vertex/289189)。[Anthropic Academyで元ページを確認する](https://anthropic.skilljar.com/claude-with-google-vertex/289189)。

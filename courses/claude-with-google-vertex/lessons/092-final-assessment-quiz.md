@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/claude-with-google-vertex/290880 -->
-# Final assessment quiz
+# 最終評価クイズ（Final assessment quiz）
 
-> 原題: `Final assessment quiz`  
-> 講座: [Claude on Google Cloud](../README.md)  
-> 章: Final assessment  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-with-google-vertex/290880)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `Final assessment quiz`
+> 講座: [Google CloudでClaudeを使う（Claude on Google Cloud）](../README.md)
+> 章: 最終評価（Final assessment）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-with-google-vertex/290880)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要

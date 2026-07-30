@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/claude-code-in-action/486901 -->
-# Steering Long Sessions
+# 長時間のセッションの誘導（Steering Long Sessions）
 
-> 原題: `Steering Long Sessions`  
-> 講座: [Claude Code in Action](../README.md)  
-> 章: Steer the Work  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-code-in-action/486901)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `Steering Long Sessions`
+> 講座: [Claude Code実践（Claude Code in Action）](../README.md)
+> 章: 作業の誘導（Steer the Work）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-code-in-action/486901)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要

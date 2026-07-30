@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/claude-101/383402 -->
-# Other ways to work with Claude
+# Claudeとのその他の作業方法（Other ways to work with Claude）
 
-> 原題: `Other ways to work with Claude`  
-> 講座: [Claude 101](../README.md)  
-> 章: Putting it all together  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-101/383402)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `Other ways to work with Claude`
+> 講座: [Claude入門（Claude 101）](../README.md)
+> 章: すべてをまとめる（Putting it all together）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-101/383402)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要  

@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/claude-in-amazon-bedrock/276759 -->
-# Multi-Turn conversations with tools
+# ツールを使ったマルチターン会話（Multi-Turn conversations with tools）
 
-> 原題: `Multi-Turn conversations with tools`  
-> 講座: [Claude with Amazon Bedrock](../README.md)  
-> 章: Tool use  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-in-amazon-bedrock/276759)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `Multi-Turn conversations with tools`
+> 講座: [Amazon BedrockでClaudeを使う（Claude with Amazon Bedrock）](../README.md)
+> 章: ツールの使用（Tool use）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-in-amazon-bedrock/276759)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要

@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/claude-in-amazon-bedrock/276827 -->
-# Course wrap up
+# コースまとめ（Course wrap up）
 
-> 原題: `Course wrap up`  
-> 講座: [Claude with Amazon Bedrock](../README.md)  
-> 章: Wrap up  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-in-amazon-bedrock/276827)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `Course wrap up`
+> 講座: [Amazon BedrockでClaudeを使う（Claude with Amazon Bedrock）](../README.md)
+> 章: まとめ（Wrap up）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-in-amazon-bedrock/276827)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要

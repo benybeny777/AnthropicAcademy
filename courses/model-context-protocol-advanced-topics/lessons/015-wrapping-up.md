@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/model-context-protocol-advanced-topics/296350 -->
-# Wrapping up
+# 締めくくり（Wrapping up）
 
-> 原題: `Wrapping up`  
-> 講座: [Model Context Protocol: Advanced Topics](../README.md)  
-> 章: Assessment and next steps  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/model-context-protocol-advanced-topics/296350)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `Wrapping up`
+> 講座: [Model Context Protocol：高度なトピック（Model Context Protocol: Advanced Topics）](../README.md)
+> 章: 評価と次のステップ（Assessment and next steps）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/model-context-protocol-advanced-topics/296350)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要

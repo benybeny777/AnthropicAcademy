@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/path/ai-fluency-for-pk-12-educators/ai-fluency-for-pk-12-train-the-trainer/486646 -->
-# Learner workbook
+# 学習者ワークブック（Learner workbook）
 
-> 原題: `Learner workbook`  
-> 講座: [AI Fluency for pK-12 Train the Trainer](../README.md)  
-> 章: pK-12 Train the Trainer Kit  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/path/ai-fluency-for-pk-12-educators/ai-fluency-for-pk-12-train-the-trainer/486646)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `Learner workbook`
+> 講座: [pK–12講師養成：AIフルエンシー（AI Fluency for pK-12 Train the Trainer）](../README.md)
+> 章: pK-12 トレーナーキット（pK-12 Train the Trainer Kit）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/path/ai-fluency-for-pk-12-educators/ai-fluency-for-pk-12-train-the-trainer/486646)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要

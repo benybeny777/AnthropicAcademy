@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/path/ai-fluency-for-pk-12-educators/ai-fluency-for-pk12-educators/479757 -->
-# AI's constitution, pedagogy, and you
+# AIの憲法、教育学、そしてあなた（AI's constitution, pedagogy, and you）
 
-> 原題: `AI's constitution, pedagogy, and you`  
-> 講座: [AI Fluency for pK–12 Educators](../README.md)  
-> 章: Using AI responsibly  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/path/ai-fluency-for-pk-12-educators/ai-fluency-for-pk12-educators/479757)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `AI's constitution, pedagogy, and you`
+> 講座: [pK–12教育者のためのAIフルエンシー（AI Fluency for pK–12 Educators）](../README.md)
+> 章: AIを責任を持って使う（Using AI responsibly）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/path/ai-fluency-for-pk-12-educators/ai-fluency-for-pk12-educators/479757)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要

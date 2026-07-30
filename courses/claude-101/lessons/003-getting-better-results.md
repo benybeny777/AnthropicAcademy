@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/claude-101/383392 -->
-# Getting better results
+# より良い結果を得る（Getting better results）
 
-> 原題: `Getting better results`  
-> 講座: [Claude 101](../README.md)  
-> 章: Meet Claude  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-101/383392)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `Getting better results`
+> 講座: [Claude入門（Claude 101）](../README.md)
+> 章: Claudeとの出会い（Meet Claude）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-101/383392)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要  

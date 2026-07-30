@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/claude-code-101/469796 -->
-# Subagents
+# サブエージェント（Subagents）
 
-> 原題: `Subagents`  
-> 講座: [Claude Code 101](../README.md)  
-> 章: Customizing Claude Code  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-code-101/469796)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `Subagents`
+> 講座: [Claude Code入門（Claude Code 101）](../README.md)
+> 章: Claude Codeのカスタマイズ（Customizing Claude Code）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-code-101/469796)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要  

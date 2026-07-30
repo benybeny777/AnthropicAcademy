@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/claude-platform-101/486252 -->
-# Choosing the right model
+# 適切なモデルの選択（Choosing the right model）
 
-> 原題: `Choosing the right model`  
-> 講座: [Claude Platform 101](../README.md)  
-> 章: What is the Claude Platform?  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-platform-101/486252)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `Choosing the right model`
+> 講座: [Claude Platform入門（Claude Platform 101）](../README.md)
+> 章: Claude Platformとは？（What is the Claude Platform?）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-platform-101/486252)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要  

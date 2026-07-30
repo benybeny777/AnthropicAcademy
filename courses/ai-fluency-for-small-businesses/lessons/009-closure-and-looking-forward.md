@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/ai-fluency-for-small-businesses/483611 -->
-# Closure and looking forward
+# 締めくくりと展望（Closure and looking forward）
 
-> 原題: `Closure and looking forward`  
-> 講座: [AI Fluency for Small Businesses](../README.md)  
-> 章: Conclusion and certificate  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-fluency-for-small-businesses/483611)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `Closure and looking forward`
+> 講座: [中小企業のためのAIフルエンシー（AI Fluency for Small Businesses）](../README.md)
+> 章: 結論と証明書（Conclusion and certificate）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-fluency-for-small-businesses/483611)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要

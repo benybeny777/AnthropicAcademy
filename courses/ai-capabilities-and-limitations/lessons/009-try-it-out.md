@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/ai-capabilities-and-limitations/457834 -->
-# Try it out
+# 試してみる（Try it out）
 
-> 原題: `Try it out`  
-> 講座: [AI Capabilities and Limitations](../README.md)  
-> 章: Working Memory  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-capabilities-and-limitations/457834)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `Try it out`
+> 講座: [AIの能力と限界（AI Capabilities and Limitations）](../README.md)
+> 章: ワーキングメモリ（Working Memory）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-capabilities-and-limitations/457834)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要

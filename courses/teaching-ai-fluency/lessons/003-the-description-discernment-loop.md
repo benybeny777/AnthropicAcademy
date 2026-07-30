@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/teaching-ai-fluency/327279 -->
-# The Description-Discernment loop
+# 説明・見極めループ（The Description-Discernment loop）
 
-> 原題: `The Description-Discernment loop`  
-> 講座: [Teaching AI Fluency](../README.md)  
-> 章: Introduction and approaches to teaching AI Fluency  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/teaching-ai-fluency/327279)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `The Description-Discernment loop`
+> 講座: [AIフルエンシーを教える（Teaching AI Fluency）](../README.md)
+> 章: AIリテラシーの導入とアプローチ（Introduction and approaches to teaching AI Fluency）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/teaching-ai-fluency/327279)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要

@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/introduction-to-claude-cowork/444171 -->
-# Get better results faster
+# より速くより良い結果を得る（Get better results faster）
 
-> 原題: `Get better results faster`  
-> 講座: [Introduction to Claude Cowork](../README.md)  
-> 章: Make Claude Cowork yours  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/introduction-to-claude-cowork/444171)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `Get better results faster`
+> 講座: [Claude Cowork入門（Introduction to Claude Cowork）](../README.md)
+> 章: Claude Coworkをあなたのものにする（Make Claude Cowork yours）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/introduction-to-claude-cowork/444171)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要

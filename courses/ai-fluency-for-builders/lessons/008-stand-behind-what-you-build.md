@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/ai-fluency-for-builders/486163 -->
-# Stand behind what you build
+# 構築したものを支える（Stand behind what you build）
 
-> 原題: `Stand behind what you build`  
-> 講座: [AI Fluency for Builders](../README.md)  
-> 章: Tying it all together  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-fluency-for-builders/486163)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `Stand behind what you build`
+> 講座: [開発者のためのAIフルエンシー（AI Fluency for Builders）](../README.md)
+> 章: すべてを結びつける（Tying it all together）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-fluency-for-builders/486163)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要

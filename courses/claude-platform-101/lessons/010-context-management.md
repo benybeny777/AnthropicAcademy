@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/claude-platform-101/486261 -->
-# Context management
+# コンテキスト管理（Context management）
 
-> 原題: `Context management`  
-> 講座: [Claude Platform 101](../README.md)  
-> 章: Extending your Agent  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-platform-101/486261)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `Context management`
+> 講座: [Claude Platform入門（Claude Platform 101）](../README.md)
+> 章: エージェントの拡張（Extending your Agent）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-platform-101/486261)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要  

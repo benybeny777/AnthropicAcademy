@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/claude-with-google-vertex/289174 -->
-# Tool schemas
+# ツールスキーマ（Tool schemas）
 
-> 原題: `Tool schemas`  
-> 講座: [Claude on Google Cloud](../README.md)  
-> 章: Tool use with Claude  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-with-google-vertex/289174)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `Tool schemas`
+> 講座: [Google CloudでClaudeを使う（Claude on Google Cloud）](../README.md)
+> 章: Claudeを使ったツールの使用（Tool use with Claude）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-with-google-vertex/289174)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要

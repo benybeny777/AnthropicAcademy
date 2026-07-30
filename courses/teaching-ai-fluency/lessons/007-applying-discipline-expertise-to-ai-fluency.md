@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/teaching-ai-fluency/327284 -->
-# Applying discipline expertise to AI Fluency
+# 専門知識をAIリテラシーに応用する（Applying discipline expertise to AI Fluency）
 
-> 原題: `Applying discipline expertise to AI Fluency`  
-> 講座: [Teaching AI Fluency](../README.md)  
-> 章: AI's Impact on disciplinary content  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/teaching-ai-fluency/327284)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `Applying discipline expertise to AI Fluency`
+> 講座: [AIフルエンシーを教える（Teaching AI Fluency）](../README.md)
+> 章: 学問分野へのAIの影響（AI's Impact on disciplinary content）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/teaching-ai-fluency/327284)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要

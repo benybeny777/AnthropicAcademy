@@ -6,6 +6,9 @@ const COURSES_DIR = path.join(ROOT, "courses");
 const catalog = JSON.parse(
   await fs.readFile(path.join(ROOT, "sources", "catalog-2026-07-30.json"), "utf8"),
 );
+const titleTranslations = JSON.parse(
+  await fs.readFile(path.join(COURSES_DIR, "title-translations.json"), "utf8"),
+);
 const requiredHeadings = [
   "## 概要",
   "## 重要ポイント",
@@ -32,6 +35,10 @@ function lessonFilename(lesson) {
   return `${String(lesson.index).padStart(3, "0")}-${slugify(lesson.title)}.md`;
 }
 
+function bilingual(japanese, english) {
+  return japanese === english ? english : `${japanese}（${english}）`;
+}
+
 async function exists(target) {
   try {
     await fs.access(target);
@@ -42,6 +49,10 @@ async function exists(target) {
 }
 
 const markdownFiles = [path.join(ROOT, "README.md"), path.join(COURSES_DIR, "README.md")];
+const rootCourseIndexContent = await fs.readFile(
+  path.join(COURSES_DIR, "README.md"),
+  "utf8",
+);
 let lessonCount = 0;
 let emptySourceCount = 0;
 
@@ -49,6 +60,28 @@ for (const course of catalog.courses) {
   const courseIndex = path.join(COURSES_DIR, course.slug, "README.md");
   markdownFiles.push(courseIndex);
   if (!(await exists(courseIndex))) errors.push(`講座目次がありません: ${course.slug}`);
+  const courseIndexContent = (await exists(courseIndex))
+    ? await fs.readFile(courseIndex, "utf8")
+    : "";
+  const courseHeading = courseIndexContent.split(/\r?\n/, 1)[0] || "";
+  if (
+    !courseHeading.startsWith("# ") ||
+    !courseHeading.includes(course.title) ||
+    !/[ぁ-んァ-ヶ一-龠々ー]/u.test(courseHeading)
+  ) {
+    errors.push(`${path.relative(ROOT, courseIndex)}: 講座H1が日英併記ではありません`);
+  }
+  const escapedSlug = course.slug.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  const rootCourseLink = rootCourseIndexContent.match(
+    new RegExp(`\\| \\[([^\\]]+)]\\(${escapedSlug}/README\\.md\\) \\|`),
+  );
+  if (
+    !rootCourseLink ||
+    !rootCourseLink[1].includes(course.title) ||
+    !/[ぁ-んァ-ヶ一-龠々ー]/u.test(rootCourseLink[1])
+  ) {
+    errors.push(`courses/README.md: ${course.title} の講座名が日英併記ではありません`);
+  }
 
   for (const lesson of course.lessons) {
     lessonCount += 1;
@@ -59,6 +92,46 @@ for (const course of catalog.courses) {
       continue;
     }
     const content = await fs.readFile(file, "utf8");
+    const translatedTitle = titleTranslations.titles[lesson.title];
+    const chapter = lesson.chapter || "章情報なし";
+    const translatedChapter = titleTranslations.chapters[chapter];
+    if (!translatedTitle) {
+      errors.push(`${path.relative(ROOT, file)}: 日本語タイトル対応がありません`);
+    } else {
+      const expectedTitle = bilingual(translatedTitle, lesson.title);
+      const h1 = content.split(/\r?\n/, 3)[1];
+      if (h1 !== `# ${expectedTitle}`) {
+        errors.push(`${path.relative(ROOT, file)}: H1が日英併記ではありません`);
+      }
+      if (
+        !courseIndexContent.includes(
+          `[${expectedTitle}](lessons/${lessonFilename(lesson)})`,
+        )
+      ) {
+        errors.push(`${path.relative(ROOT, courseIndex)}: 目次タイトルが日英併記ではありません`);
+      }
+    }
+    if (!translatedChapter) {
+      errors.push(`${path.relative(ROOT, file)}: 日本語章タイトル対応がありません`);
+    } else {
+      const expectedChapter = bilingual(translatedChapter, chapter);
+      if (!content.split(/\r?\n/).includes(`> 章: ${expectedChapter}`)) {
+        errors.push(`${path.relative(ROOT, file)}: 章表示が日英併記ではありません`);
+      }
+      if (!courseIndexContent.includes(`## ${expectedChapter}\n`)) {
+        errors.push(`${path.relative(ROOT, courseIndex)}: 章目次が日英併記ではありません`);
+      }
+    }
+    const courseLine = content.match(
+      /^> 講座: \[([^\]]+)]\(\.\.\/README\.md\)\r?$/m,
+    );
+    if (
+      !courseLine ||
+      !courseLine[1].includes(course.title) ||
+      !/[ぁ-んァ-ヶ一-龠々ー]/u.test(courseLine[1])
+    ) {
+      errors.push(`${path.relative(ROOT, file)}: 講座名が日英併記ではありません`);
+    }
     for (const heading of requiredHeadings) {
       if (!content.includes(heading)) {
         errors.push(`${path.relative(ROOT, file)}: 見出し不足 ${heading}`);

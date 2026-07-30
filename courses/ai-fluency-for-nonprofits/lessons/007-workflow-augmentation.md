@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/ai-fluency-for-nonprofits/376886 -->
-# Workflow augmentation
+# ワークフローの拡張（Workflow augmentation）
 
-> 原題: `Workflow augmentation`  
-> 講座: [AI Fluency for nonprofits](../README.md)  
-> 章: Putting it all together  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-fluency-for-nonprofits/376886)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `Workflow augmentation`
+> 講座: [非営利団体のためのAIフルエンシー（AI Fluency for nonprofits）](../README.md)
+> 章: すべてをまとめる（Putting it all together）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-fluency-for-nonprofits/376886)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要

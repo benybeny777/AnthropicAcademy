@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/ai-fluency-for-builders/486159 -->
-# Delegation & the builder's toolkit
+# 委任とビルダーのツールキット（Delegation & the builder's toolkit）
 
-> 原題: `Delegation & the builder's toolkit`  
-> 講座: [AI Fluency for Builders](../README.md)  
-> 章: The 4D framework for builders  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-fluency-for-builders/486159)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `Delegation & the builder's toolkit`
+> 講座: [開発者のためのAIフルエンシー（AI Fluency for Builders）](../README.md)
+> 章: ビルダーのための4Dフレームワーク（The 4D framework for builders）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-fluency-for-builders/486159)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要

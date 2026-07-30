@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/claude-with-the-anthropic-api/287737 -->
-# Code based grading
+# コードベースの評価（Code based grading）
 
-> 原題: `Code based grading`  
-> 講座: [Building with the Claude API](../README.md)  
-> 章: Prompt evaluation  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-with-the-anthropic-api/287737)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `Code based grading`
+> 講座: [Claude APIによる開発（Building with the Claude API）](../README.md)
+> 章: プロンプト評価（Prompt evaluation）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-with-the-anthropic-api/287737)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要

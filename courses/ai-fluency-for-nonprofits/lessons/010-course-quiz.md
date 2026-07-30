@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/ai-fluency-for-nonprofits/376934 -->
-# Course Quiz
+# コースクイズ（Course Quiz）
 
-> 原題: `Course Quiz`  
-> 講座: [AI Fluency for nonprofits](../README.md)  
-> 章: Conclusion and certificate  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-fluency-for-nonprofits/376934)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `Course Quiz`
+> 講座: [非営利団体のためのAIフルエンシー（AI Fluency for nonprofits）](../README.md)
+> 章: 結論と証明書（Conclusion and certificate）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-fluency-for-nonprofits/376934)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要

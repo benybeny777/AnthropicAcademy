@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/ai-fluency-for-nonprofits/376882 -->
-# Writing with AI
+# AIを使った執筆（Writing with AI）
 
-> 原題: `Writing with AI`  
-> 講座: [AI Fluency for nonprofits](../README.md)  
-> 章: The Description-Discernment loop  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-fluency-for-nonprofits/376882)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `Writing with AI`
+> 講座: [非営利団体のためのAIフルエンシー（AI Fluency for nonprofits）](../README.md)
+> 章: 記述と見極めのループ（The Description-Discernment loop）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-fluency-for-nonprofits/376882)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要

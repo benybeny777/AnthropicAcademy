@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/claude-with-google-vertex/289190 -->
-# The full RAG flow
+# RAGの完全な流れ（The full RAG flow）
 
-> 原題: `The full RAG flow`  
-> 講座: [Claude on Google Cloud](../README.md)  
-> 章: Retrieval Augmented Generation  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-with-google-vertex/289190)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `The full RAG flow`
+> 講座: [Google CloudでClaudeを使う（Claude on Google Cloud）](../README.md)
+> 章: 検索拡張生成（Retrieval Augmented Generation）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-with-google-vertex/289190)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要

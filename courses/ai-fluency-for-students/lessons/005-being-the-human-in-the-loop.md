@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/ai-fluency-for-students/327248 -->
-# Being the human in the loop
+# 人間をループに入れる（Being the human in the loop）
 
-> 原題: `Being the human in the loop`  
-> 講座: [AI Fluency for students](../README.md)  
-> 章: Conclusion & certificate  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-fluency-for-students/327248)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `Being the human in the loop`
+> 講座: [学生のためのAIフルエンシー（AI Fluency for students）](../README.md)
+> 章: 結論と証明書（Conclusion & certificate）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-fluency-for-students/327248)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要

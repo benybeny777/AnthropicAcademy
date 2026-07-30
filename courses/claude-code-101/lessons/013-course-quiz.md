@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/claude-code-101/469849 -->
-# Course quiz
+# コースクイズ（Course quiz）
 
-> 原題: `Course quiz`  
-> 講座: [Claude Code 101](../README.md)  
-> 章: Quiz  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-code-101/469849)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `Course quiz`
+> 講座: [Claude Code入門（Claude Code 101）](../README.md)
+> 章: クイズ（Quiz）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-code-101/469849)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要

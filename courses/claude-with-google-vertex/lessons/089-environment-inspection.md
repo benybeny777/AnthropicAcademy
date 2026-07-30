@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/claude-with-google-vertex/289237 -->
-# Environment inspection
+# 環境の検査（Environment inspection）
 
-> 原題: `Environment inspection`  
-> 講座: [Claude on Google Cloud](../README.md)  
-> 章: Agents and workflows  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-with-google-vertex/289237)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `Environment inspection`
+> 講座: [Google CloudでClaudeを使う（Claude on Google Cloud）](../README.md)
+> 章: エージェントとワークフロー（Agents and workflows）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-with-google-vertex/289237)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要

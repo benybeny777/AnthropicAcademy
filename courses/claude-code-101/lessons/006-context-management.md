@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/claude-code-101/469793 -->
-# Context management
+# コンテキスト管理（Context management）
 
-> 原題: `Context management`  
-> 講座: [Claude Code 101](../README.md)  
-> 章: Daily workflows  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-code-101/469793)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `Context management`
+> 講座: [Claude Code入門（Claude Code 101）](../README.md)
+> 章: 日々のワークフロー（Daily workflows）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-code-101/469793)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要  

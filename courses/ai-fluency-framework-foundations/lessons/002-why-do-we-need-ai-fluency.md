@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/ai-fluency-framework-foundations/291870 -->
-# Why do we need AI Fluency?
+# なぜAIリテラシーが必要なのか？（Why do we need AI Fluency?）
 
-> 原題: `Why do we need AI Fluency?`  
-> 講座: [AI Fluency: Framework & Foundations](../README.md)  
-> 章: The AI Fluency Framework  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-fluency-framework-foundations/291870)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `Why do we need AI Fluency?`
+> 講座: [AIフルエンシー：フレームワークと基礎（AI Fluency: Framework & Foundations）](../README.md)
+> 章: AIリテラシーフレームワーク（The AI Fluency Framework）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-fluency-framework-foundations/291870)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要

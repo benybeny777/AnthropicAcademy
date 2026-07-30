@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/claude-with-the-anthropic-api/289124 -->
-# Quiz on features of Claude
+# Claudeの機能に関するクイズ（Quiz on features of Claude）
 
-> 原題: `Quiz on features of Claude`  
-> 講座: [Building with the Claude API](../README.md)  
-> 章: Features of Claude  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-with-the-anthropic-api/289124)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `Quiz on features of Claude`
+> 講座: [Claude APIによる開発（Building with the Claude API）](../README.md)
+> 章: Claudeの機能（Features of Claude）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-with-the-anthropic-api/289124)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要

@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/claude-with-the-anthropic-api/287770 -->
-# Rules of prompt caching
+# プロンプトキャッシュのルール（Rules of prompt caching）
 
-> 原題: `Rules of prompt caching`  
-> 講座: [Building with the Claude API](../README.md)  
-> 章: Features of Claude  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-with-the-anthropic-api/287770)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `Rules of prompt caching`
+> 講座: [Claude APIによる開発（Building with the Claude API）](../README.md)
+> 章: Claudeの機能（Features of Claude）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-with-the-anthropic-api/287770)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要

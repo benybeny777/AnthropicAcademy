@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/claude-with-google-vertex/289156 -->
-# Multi-turn conversations
+# マルチターン会話（Multi-turn conversations）
 
-> 原題: `Multi-turn conversations`  
-> 講座: [Claude on Google Cloud](../README.md)  
-> 章: Accessing Claude with the API  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-with-google-vertex/289156)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `Multi-turn conversations`
+> 講座: [Google CloudでClaudeを使う（Claude on Google Cloud）](../README.md)
+> 章: APIによるClaudeへのアクセス（Accessing Claude with the API）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-with-google-vertex/289156)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要

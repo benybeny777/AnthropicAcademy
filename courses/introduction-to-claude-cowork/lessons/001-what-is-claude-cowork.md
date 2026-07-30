@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/introduction-to-claude-cowork/444164 -->
-# What is Claude Cowork
+# Claude Coworkとは何か？（What is Claude Cowork）
 
-> 原題: `What is Claude Cowork`  
-> 講座: [Introduction to Claude Cowork](../README.md)  
-> 章: Meet Claude Cowork  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/introduction-to-claude-cowork/444164)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `What is Claude Cowork`
+> 講座: [Claude Cowork入門（Introduction to Claude Cowork）](../README.md)
+> 章: Claude Coworkとの出会い（Meet Claude Cowork）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/introduction-to-claude-cowork/444164)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要  

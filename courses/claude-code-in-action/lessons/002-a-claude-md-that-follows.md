@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/claude-code-in-action/486929 -->
-# A CLAUDE.md That Follows
+# 従うCLAUDE.md（A CLAUDE.md That Follows）
 
-> 原題: `A CLAUDE.md That Follows`  
-> 講座: [Claude Code in Action](../README.md)  
-> 章: Configure Claude  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-code-in-action/486929)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `A CLAUDE.md That Follows`
+> 講座: [Claude Code実践（Claude Code in Action）](../README.md)
+> 章: Claudeの設定（Configure Claude）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-code-in-action/486929)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要

@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/ai-fluency-for-builders/486160 -->
-# Description & building great things
+# 説明と素晴らしいものの構築（Description & building great things）
 
-> 原題: `Description & building great things`  
-> 講座: [AI Fluency for Builders](../README.md)  
-> 章: The 4D framework for builders  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-fluency-for-builders/486160)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `Description & building great things`
+> 講座: [開発者のためのAIフルエンシー（AI Fluency for Builders）](../README.md)
+> 章: ビルダーのための4Dフレームワーク（The 4D framework for builders）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-fluency-for-builders/486160)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要

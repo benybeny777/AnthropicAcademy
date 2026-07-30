@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/claude-101/383396 -->
-# Working with skills
+# スキルとの連携（Working with skills）
 
-> 原題: `Working with skills`  
-> 講座: [Claude 101](../README.md)  
-> 章: Organizing your work and knowledge  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-101/383396)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `Working with skills`
+> 講座: [Claude入門（Claude 101）](../README.md)
+> 章: 仕事と知識の整理（Organizing your work and knowledge）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-101/383396)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要  

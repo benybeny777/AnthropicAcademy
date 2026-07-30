@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/teaching-ai-fluency/327281 -->
-# Designing assignments for AI Fluency
+# AIリテラシーのための課題設計（Designing assignments for AI Fluency）
 
-> 原題: `Designing assignments for AI Fluency`  
-> 講座: [Teaching AI Fluency](../README.md)  
-> 章: Assessing AI Fluency  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/teaching-ai-fluency/327281)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `Designing assignments for AI Fluency`
+> 講座: [AIフルエンシーを教える（Teaching AI Fluency）](../README.md)
+> 章: AIリテラシーの評価（Assessing AI Fluency）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/teaching-ai-fluency/327281)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要

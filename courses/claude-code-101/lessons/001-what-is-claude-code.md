@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/claude-code-101/469788 -->
-# What is Claude Code?
+# Claude Codeとは何か？（What is Claude Code?）
 
-> 原題: `What is Claude Code?`  
-> 講座: [Claude Code 101](../README.md)  
-> 章: What is Claude Code?  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-code-101/469788)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `What is Claude Code?`
+> 講座: [Claude Code入門（Claude Code 101）](../README.md)
+> 章: Claude Codeとは？（What is Claude Code?）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-code-101/469788)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要  

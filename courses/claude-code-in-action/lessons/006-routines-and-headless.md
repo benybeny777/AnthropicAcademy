@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/claude-code-in-action/486935 -->
-# Routines and Headless
+# ルーティンとヘッドレス（Routines and Headless）
 
-> 原題: `Routines and Headless`  
-> 講座: [Claude Code in Action](../README.md)  
-> 章: Automate Repeat Work  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-code-in-action/486935)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `Routines and Headless`
+> 講座: [Claude Code実践（Claude Code in Action）](../README.md)
+> 章: 繰り返しの作業の自動化（Automate Repeat Work）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-code-in-action/486935)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要

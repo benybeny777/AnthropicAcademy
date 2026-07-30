@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/claude-with-google-vertex/289246 -->
-# Claude Code in action
+# Claude Codeの実践（Claude Code in action）
 
-> 原題: `Claude Code in action`  
-> 講座: [Claude on Google Cloud](../README.md)  
-> 章: Anthropic apps - Claude Code and computer use  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-with-google-vertex/289246)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `Claude Code in action`
+> 講座: [Google CloudでClaudeを使う（Claude on Google Cloud）](../README.md)
+> 章: Anthropicアプリ - Claude Codeとコンピューター利用（Anthropic apps - Claude Code and computer use）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-with-google-vertex/289246)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要

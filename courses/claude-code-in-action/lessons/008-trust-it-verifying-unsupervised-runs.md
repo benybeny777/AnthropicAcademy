@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/claude-code-in-action/486938 -->
-# Trust It: Verifying Unsupervised Runs
+# Trust It: 非監督学習実行の検証（Trust It: Verifying Unsupervised Runs）
 
-> 原題: `Trust It: Verifying Unsupervised Runs`  
-> 講座: [Claude Code in Action](../README.md)  
-> 章: Verify and Share  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-code-in-action/486938)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `Trust It: Verifying Unsupervised Runs`
+> 講座: [Claude Code実践（Claude Code in Action）](../README.md)
+> 章: 検証と共有（Verify and Share）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-code-in-action/486938)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要
