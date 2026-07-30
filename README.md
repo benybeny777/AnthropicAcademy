@@ -11,6 +11,21 @@ Anthropic Academyの登録済み講座「Claude 101」を、内容を保ちな�
 
 登録されていない他のAnthropic Academy講座は、登録操作を行わず対象外としました。
 
+## GitHubで読む（Markdown版）
+
+ブラウザやローカルサーバーを使わずに、GitHub上でそのまま教材を読めます。
+
+- 目次: [`docs/README.md`](docs/README.md)
+- 各レッスン: [`docs/`](docs) 配下に講座順の番号付きMarkdown（14件）
+
+Markdownは `lessons.js` の教材データから生成しています。教材を更新したときは次を実行し、生成物をコミットしてください。
+
+```powershell
+node tools/generate-markdown.js
+```
+
+`docs/*.md` を直接編集すると再生成時に上書きされます。本文を直すときは `lessons.js` を編集してください。
+
 ## 起動方法
 
 PowerShellでこのフォルダへ移動し、同梱のローカルサーバーを起動します。Node.js以外の追加パッケージは不要です。
@@ -37,6 +52,9 @@ http://127.0.0.1:8000/
 - `serve-local.js` — UTF-8で配信する追加パッケージ不要のローカルサーバー
 - `sources/material-inventory.json` — 調査したレッスンと素材の一覧
 - `sources/claude-101/*.txt` — 各レッスンの取得時点の原文スナップショット
+- `docs/README.md` — GitHubで読むためのMarkdown目次
+- `docs/NN-*.md` — レッスンごとのMarkdown（`lessons.js` から生成）
+- `tools/generate-markdown.js` — `lessons.js` から `docs/` を生成するスクリプト
 
 ## 機能
 
