@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/path/ai-fluency-for-pk-12-educators/ai-fluency-for-pk12-educators/485995 -->
-# How this course was made
+# このコースの作り方（How this course was made）
 
-> 原題: `How this course was made`  
-> 講座: [AI Fluency for pK–12 Educators](../README.md)  
-> 章: How this course was made  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/path/ai-fluency-for-pk-12-educators/ai-fluency-for-pk12-educators/485995)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `How this course was made`
+> 講座: [pK–12教育者のためのAIフルエンシー（AI Fluency for pK–12 Educators）](../README.md)
+> 章: コースの制作経緯（How this course was made）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/path/ai-fluency-for-pk-12-educators/ai-fluency-for-pk12-educators/485995)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要

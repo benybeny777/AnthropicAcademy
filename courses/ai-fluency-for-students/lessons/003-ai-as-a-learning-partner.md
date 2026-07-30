@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/ai-fluency-for-students/326792 -->
-# AI as a learning partner
+# 学習パートナーとしてのAI（AI as a learning partner）
 
-> 原題: `AI as a learning partner`  
-> 講座: [AI Fluency for students](../README.md)  
-> 章: AI Fluency Framework applications for students  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-fluency-for-students/326792)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `AI as a learning partner`
+> 講座: [学生のためのAIフルエンシー（AI Fluency for students）](../README.md)
+> 章: 学生向けのAIリテラシーフレームワーク応用（AI Fluency Framework applications for students）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-fluency-for-students/326792)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要

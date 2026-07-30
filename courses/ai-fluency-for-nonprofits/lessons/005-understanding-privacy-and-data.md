@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/ai-fluency-for-nonprofits/376883 -->
-# Understanding privacy and data
+# プライバシーとデータ理解（Understanding privacy and data）
 
-> 原題: `Understanding privacy and data`  
-> 講座: [AI Fluency for nonprofits](../README.md)  
-> 章: The Delegation-Diligence loop  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-fluency-for-nonprofits/376883)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `Understanding privacy and data`
+> 講座: [非営利団体のためのAIフルエンシー（AI Fluency for nonprofits）](../README.md)
+> 章: 委任と勤勉のループ（The Delegation-Diligence loop）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-fluency-for-nonprofits/376883)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要

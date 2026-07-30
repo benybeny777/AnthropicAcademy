@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/ai-fluency-for-educators/326779 -->
-# AI Fluency Framework review
+# AIリテラシーフレームワークのレビュー（AI Fluency Framework review）
 
-> 原題: `AI Fluency Framework review`  
-> 講座: [AI Fluency for educators](../README.md)  
-> 章: Introduction and AI Fluency Framework  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-fluency-for-educators/326779)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `AI Fluency Framework review`
+> 講座: [教育者のためのAIフルエンシー（AI Fluency for educators）](../README.md)
+> 章: 導入とAIリテラシーフレームワーク（Introduction and AI Fluency Framework）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-fluency-for-educators/326779)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要

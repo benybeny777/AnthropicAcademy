@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/claude-in-amazon-bedrock/276738 -->
-# Model based grading
+# モデルベースの評価（Model based grading）
 
-> 原題: `Model based grading`  
-> 講座: [Claude with Amazon Bedrock](../README.md)  
-> 章: Prompt evaluations  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-in-amazon-bedrock/276738)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `Model based grading`
+> 講座: [Amazon BedrockでClaudeを使う（Claude with Amazon Bedrock）](../README.md)
+> 章: プロンプト評価（Prompt evaluations）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-in-amazon-bedrock/276738)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要
@@ -42,4 +42,4 @@ A: 2件、IMG: 3件
 
 ## 翻訳・要約できなかった箇所
 
-- 出典ページは2回取得を試みましたが、翻訳できる本文を取得できませんでした。内容は推測で補っていません。[Anthropic Academyで元ページを確認する](https://anthropic.skilljar.com/claude-in-amazon-bedrock/276738)。[Anthropic Academyで元ページを確認する](https://anthropic.skilljar.com/claude-in-amazon-bedrock/276738)。[Anthropic Academyで元ページを確認する](https://anthropic.skilljar.com/claude-in-amazon-bedrock/276738)。[Anthropic Academyで元ページを確認する](https://anthropic.skilljar.com/claude-in-amazon-bedrock/276738)。[Anthropic Academyで元ページを確認する](https://anthropic.skilljar.com/claude-in-amazon-bedrock/276738)。
+- 出典ページは2回取得を試みましたが、翻訳できる本文を取得できませんでした。内容は推測で補っていません。[Anthropic Academyで元ページを確認する](https://anthropic.skilljar.com/claude-in-amazon-bedrock/276738)。[Anthropic Academyで元ページを確認する](https://anthropic.skilljar.com/claude-in-amazon-bedrock/276738)。[Anthropic Academyで元ページを確認する](https://anthropic.skilljar.com/claude-in-amazon-bedrock/276738)。[Anthropic Academyで元ページを確認する](https://anthropic.skilljar.com/claude-in-amazon-bedrock/276738)。[Anthropic Academyで元ページを確認する](https://anthropic.skilljar.com/claude-in-amazon-bedrock/276738)。[Anthropic Academyで元ページを確認する](https://anthropic.skilljar.com/claude-in-amazon-bedrock/276738)。[Anthropic Academyで元ページを確認する](https://anthropic.skilljar.com/claude-in-amazon-bedrock/276738)。

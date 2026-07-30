@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/ai-fluency-framework-foundations/291908 -->
-# Conclusion
+# 結論（Conclusion）
 
-> 原題: `Conclusion`  
-> 講座: [AI Fluency: Framework & Foundations](../README.md)  
-> 章: Conclusion & certificate  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-fluency-framework-foundations/291908)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `Conclusion`
+> 講座: [AIフルエンシー：フレームワークと基礎（AI Fluency: Framework & Foundations）](../README.md)
+> 章: 結論と証明書（Conclusion & certificate）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-fluency-framework-foundations/291908)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要

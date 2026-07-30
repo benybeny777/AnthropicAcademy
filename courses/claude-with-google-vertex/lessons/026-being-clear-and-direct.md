@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/claude-with-google-vertex/289170 -->
-# Being clear and direct
+# 明確かつ直接的に伝える（Being clear and direct）
 
-> 原題: `Being clear and direct`  
-> 講座: [Claude on Google Cloud](../README.md)  
-> 章: Prompt engineering techniques  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-with-google-vertex/289170)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `Being clear and direct`
+> 講座: [Google CloudでClaudeを使う（Claude on Google Cloud）](../README.md)
+> 章: プロンプトエンジニアリングのテクニック（Prompt engineering techniques）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-with-google-vertex/289170)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要

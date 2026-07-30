@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/claude-in-amazon-bedrock/276774 -->
-# The full RAG flow
+# RAGの完全な流れ（The full RAG flow）
 
-> 原題: `The full RAG flow`  
-> 講座: [Claude with Amazon Bedrock](../README.md)  
-> 章: Retrieval Augmented Generation  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-in-amazon-bedrock/276774)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `The full RAG flow`
+> 講座: [Amazon BedrockでClaudeを使う（Claude with Amazon Bedrock）](../README.md)
+> 章: 検索拡張生成（Retrieval Augmented Generation）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-in-amazon-bedrock/276774)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要

@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/introduction-to-claude-cowork/452288 -->
-# Quiz on Claude Cowork
+# Claude Coworkのクイズ（Quiz on Claude Cowork）
 
-> 原題: `Quiz on Claude Cowork`  
-> 講座: [Introduction to Claude Cowork](../README.md)  
-> 章: Check your understanding  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/introduction-to-claude-cowork/452288)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `Quiz on Claude Cowork`
+> 講座: [Claude Cowork入門（Introduction to Claude Cowork）](../README.md)
+> 章: 理解度の確認（Check your understanding）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/introduction-to-claude-cowork/452288)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要

@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/ai-capabilities-and-limitations/456439 -->
-# How AI Gets Its Character
+# AIが人格を得る方法（How AI Gets Its Character）
 
-> 原題: `How AI Gets Its Character`  
-> 講座: [AI Capabilities and Limitations](../README.md)  
-> 章: Getting started  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-capabilities-and-limitations/456439)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `How AI Gets Its Character`
+> 講座: [AIの能力と限界（AI Capabilities and Limitations）](../README.md)
+> 章: 始める（Getting started）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-capabilities-and-limitations/456439)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要

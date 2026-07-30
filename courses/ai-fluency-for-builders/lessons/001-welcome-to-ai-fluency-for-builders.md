@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/ai-fluency-for-builders/485881 -->
-# Welcome to AI Fluency for builders
+# ビルダーのためのAIリテラシーへようこそ（Welcome to AI Fluency for builders）
 
-> 原題: `Welcome to AI Fluency for builders`  
-> 講座: [AI Fluency for Builders](../README.md)  
-> 章: Introduction and AI Fluency framework  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-fluency-for-builders/485881)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `Welcome to AI Fluency for builders`
+> 講座: [開発者のためのAIフルエンシー（AI Fluency for Builders）](../README.md)
+> 章: 導入とAIリテラシーフレームワーク（Introduction and AI Fluency framework）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-fluency-for-builders/485881)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要

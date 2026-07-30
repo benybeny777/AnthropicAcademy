@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/ai-fluency-framework-foundations/291880 -->
-# Capabilities & limitations
+# 機能と制限（Capabilities & limitations）
 
-> 原題: `Capabilities & limitations`  
-> 講座: [AI Fluency: Framework & Foundations](../README.md)  
-> 章: Deep Dive 1: What is Generative AI?  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-fluency-framework-foundations/291880)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `Capabilities & limitations`
+> 講座: [AIフルエンシー：フレームワークと基礎（AI Fluency: Framework & Foundations）](../README.md)
+> 章: 深掘り1：生成AIとは何か？（Deep Dive 1: What is Generative AI?）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-fluency-framework-foundations/291880)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要

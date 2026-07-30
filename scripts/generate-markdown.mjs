@@ -39,6 +39,9 @@ const COURSE_TITLES_JA = new Map([
 ]);
 
 const catalog = JSON.parse(await fs.readFile(INPUT, "utf8"));
+const TITLE_TRANSLATIONS = JSON.parse(
+  await fs.readFile(path.join(OUTPUT, "title-translations.json"), "utf8"),
+);
 await fs.mkdir(OUTPUT, { recursive: true });
 
 function slugify(value) {
@@ -110,8 +113,28 @@ function lessonFilename(lesson) {
   return `${String(lesson.index).padStart(3, "0")}-${slugify(lesson.title)}.md`;
 }
 
+function bilingualTitle(japanese, english) {
+  const ja = cleanInline(japanese || english);
+  const en = cleanInline(english);
+  return ja === en ? en : `${ja}（${en}）`;
+}
+
+function translatedLessonTitle(lesson) {
+  return bilingualTitle(TITLE_TRANSLATIONS.titles[lesson.title], lesson.title);
+}
+
+function translatedChapterTitle(lesson) {
+  const chapter = lesson.chapter || "章情報なし";
+  return bilingualTitle(TITLE_TRANSLATIONS.chapters[chapter], chapter);
+}
+
+function translatedCourseTitle(course) {
+  return bilingualTitle(COURSE_TITLES_JA.get(course.title), course.title);
+}
+
 function fallbackBody(lesson, reason) {
-  const title = cleanInline(lesson.title);
+  const title = translatedLessonTitle(lesson);
+  const chapter = translatedChapterTitle(lesson);
   return `## 概要
 
 このレッスン「${title}」は、動画、演習、クイズ、または操作画面を中心とする教材です。取得できた本文だけでは、内容を正確に保った詳しい日本語教材へ再構成できませんでした。
@@ -119,7 +142,7 @@ function fallbackBody(lesson, reason) {
 ## 重要ポイント
 
 - レッスン名は「${title}」です。
-- 章は「${cleanInline(lesson.chapter || "章情報なし")}」です。
+- 章は「${chapter}」です。
 - ${reason}
 
 ## 詳しい解説
@@ -133,7 +156,7 @@ function fallbackBody(lesson, reason) {
 ## 確認問題
 
 1. このレッスンが属する章は何ですか？
-   <details><summary>解答</summary>${cleanInline(lesson.chapter || "章情報なし")}</details>
+   <details><summary>解答</summary>${chapter}</details>
 2. このページで日本語へ再構成できなかったものは何ですか？
    <details><summary>解答</summary>${reason}</details>`;
 }
@@ -148,11 +171,11 @@ function repairBody(body, lesson) {
   const fallback = new Map([
     [
       "## 概要",
-      `このレッスンの主題は「${cleanInline(lesson.title)}」です。日本語再構成結果の一部を取得できなかったため、取得できた節だけを掲載します。`,
+      `このレッスンの主題は「${translatedLessonTitle(lesson)}」です。日本語再構成結果の一部を取得できなかったため、取得できた節だけを掲載します。`,
     ],
     [
       "## 重要ポイント",
-      `- レッスン名は「${cleanInline(lesson.title)}」です。\n- 章は「${cleanInline(lesson.chapter || "章情報なし")}」です。\n- 取得できなかった説明は推測で補っていません。`,
+      `- レッスン名は「${translatedLessonTitle(lesson)}」です。\n- 章は「${translatedChapterTitle(lesson)}」です。\n- 取得できなかった説明は推測で補っていません。`,
     ],
     [
       "## 詳しい解説",
@@ -161,7 +184,7 @@ function repairBody(body, lesson) {
     ["## コード例", "このレッスンについて、翻訳可能なコード例を取得できませんでした。"],
     [
       "## 確認問題",
-      `1. このレッスンが属する章は何ですか？\n   <details><summary>解答</summary>${cleanInline(lesson.chapter || "章情報なし")}</details>\n2. 取得できなかった説明はどのように扱われていますか？\n   <details><summary>解答</summary>元教材にない事実を加えず、未取得であることを明示しています。</details>`,
+      `1. このレッスンが属する章は何ですか？\n   <details><summary>解答</summary>${translatedChapterTitle(lesson)}</details>\n2. 取得できなかった説明はどのように扱われていますか？\n   <details><summary>解答</summary>元教材にない事実を加えず、未取得であることを明示しています。</details>`,
     ],
   ]);
 
@@ -311,13 +334,13 @@ ${notes.map((note) => `- ${note}`).join("\n")}`;
 function pageDocument(course, lesson, body, truncated, repaired = false) {
   const marker = `<!-- generated-from: ${lesson.url} -->`;
   return `${marker}
-# ${cleanInline(lesson.title)}
+# ${translatedLessonTitle(lesson)}
 
-> 原題: \`${cleanInline(lesson.title)}\`  
-> 講座: [${cleanInline(course.title)}](../README.md)  
-> 章: ${cleanInline(lesson.chapter || "章情報なし")}  
-> 出典: [Anthropic Academy](${lesson.url})  
-> ローカル出典: \`sources/catalog-2026-07-30.json\`（Git管理対象外の作業用ファイル）  
+> 原題: \`${cleanInline(lesson.title)}\`
+> 講座: [${translatedCourseTitle(course)}](../README.md)
+> 章: ${translatedChapterTitle(lesson)}
+> 出典: [Anthropic Academy](${lesson.url})
+> ローカル出典: \`sources/catalog-2026-07-30.json\`（Git管理対象外の作業用ファイル）
 > 取得日: ${catalog.capturedAt?.slice(0, 10) || "2026-07-30"}
 
 ${body}
@@ -337,22 +360,23 @@ async function writeCourseIndex(course, stats) {
   }
   const sections = [];
   for (const [chapter, lessons] of chapters) {
-    sections.push(`## ${cleanInline(chapter)}\n`);
+    sections.push(
+      `## ${bilingualTitle(TITLE_TRANSLATIONS.chapters[chapter], chapter)}\n`,
+    );
     for (const lesson of lessons) {
       sections.push(
-        `${lesson.index}. [${cleanInline(lesson.title)}](lessons/${lessonFilename(lesson)})`,
+        `${lesson.index}. [${translatedLessonTitle(lesson)}](lessons/${lessonFilename(lesson)})`,
       );
     }
     sections.push("");
   }
-  const japaneseTitle = COURSE_TITLES_JA.get(course.title) || course.title;
-  const content = `# ${cleanInline(japaneseTitle)}
+  const content = `# ${translatedCourseTitle(course)}
 
 [← 全講座一覧](../README.md)
 
 > 原題: \`${cleanInline(course.title)}\`
 
-Anthropic Academy「${cleanInline(course.title)}」を、取得できた原文の意味を保ちながら日本語の学習教材として再構成したものです。これはAnthropic公式の日本語訳ではありません。
+Anthropic Academy「${translatedCourseTitle(course)}」を、取得できた原文の意味を保ちながら日本語の学習教材として再構成したものです。これはAnthropic公式の日本語訳ではありません。
 
 - レッスン数: ${course.lessons.length}
 - 日本語へ再構成したレッスン: ${stats.translated}
@@ -404,6 +428,22 @@ for (const course of catalog.courses) {
             "$1> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  \n",
           );
         }
+        existing = existing.replace(
+          /^(> (?:原題|講座|章|出典|ローカル出典):[^\r\n]*?)[ \t]+(?=\r?$)/gm,
+          "$1",
+        );
+        existing = existing.replace(
+          /^# [^\r\n]+/m,
+          `# ${translatedLessonTitle(lesson)}`,
+        );
+        existing = existing.replace(
+          /^> 講座: \[[^\]]+]\(\.\.\/README\.md\)\r?$/m,
+          `> 講座: [${translatedCourseTitle(course)}](../README.md)`,
+        );
+        existing = existing.replace(
+          /^> 章: [^\r\n]+\r?$/m,
+          `> 章: ${translatedChapterTitle(lesson)}`,
+        );
         existing = sanitizeMarkdownLinks(existing);
         await fs.writeFile(outputFile, existing, "utf8");
         if (text.length > 300) {
@@ -471,8 +511,7 @@ for (const course of catalog.courses) {
 const rows = courseStats
   .map(
     ({ course, translated: done, unavailable: missing }) => {
-      const japaneseTitle = COURSE_TITLES_JA.get(course.title) || course.title;
-      return `| [${cleanInline(japaneseTitle)}](${course.slug}/README.md)<br><sub>${cleanInline(course.title)}</sub> | ${course.lessons.length} | ${done} | ${missing} |`;
+      return `| [${translatedCourseTitle(course)}](${course.slug}/README.md) | ${course.lessons.length} | ${done} | ${missing} |`;
     },
   )
   .join("\n");

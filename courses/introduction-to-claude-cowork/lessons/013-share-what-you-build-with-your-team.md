@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/introduction-to-claude-cowork/485950 -->
-# Share what you build with your team
+# 構築したものをチームと共有する（Share what you build with your team）
 
-> 原題: `Share what you build with your team`  
-> 講座: [Introduction to Claude Cowork](../README.md)  
-> 章: Sharing and safety in Claude Cowork  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/introduction-to-claude-cowork/485950)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `Share what you build with your team`
+> 講座: [Claude Cowork入門（Introduction to Claude Cowork）](../README.md)
+> 章: Claude Coworkでの共有と安全性（Sharing and safety in Claude Cowork）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/introduction-to-claude-cowork/485950)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要

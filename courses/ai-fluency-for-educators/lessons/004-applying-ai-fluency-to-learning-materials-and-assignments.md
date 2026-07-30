@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/ai-fluency-for-educators/326782 -->
-# Applying AI Fluency to learning materials and assignments
+# AIリテラシーを学習教材と課題に応用する（Applying AI Fluency to learning materials and assignments）
 
-> 原題: `Applying AI Fluency to learning materials and assignments`  
-> 講座: [AI Fluency for educators](../README.md)  
-> 章: AI Fluency applications for educators  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-fluency-for-educators/326782)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `Applying AI Fluency to learning materials and assignments`
+> 講座: [教育者のためのAIフルエンシー（AI Fluency for educators）](../README.md)
+> 章: 教育者向けのAIリテラシー応用（AI Fluency applications for educators）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-fluency-for-educators/326782)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要

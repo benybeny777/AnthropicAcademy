@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/introduction-to-subagents/450700 -->
-# Designing effective subagents
+# 効果的なサブエージェントの設計（Designing effective subagents）
 
-> 原題: `Designing effective subagents`  
-> 講座: [Introduction to subagents](../README.md)  
-> 章: 章情報なし  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/introduction-to-subagents/450700)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `Designing effective subagents`
+> 講座: [Subagents入門（Introduction to subagents）](../README.md)
+> 章: 章情報なし
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/introduction-to-subagents/450700)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要

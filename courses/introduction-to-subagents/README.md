@@ -1,10 +1,10 @@
-# Subagents入門
+# Subagents入門（Introduction to subagents）
 
 [← 全講座一覧](../README.md)
 
 > 原題: `Introduction to subagents`
 
-Anthropic Academy「Introduction to subagents」を、取得できた原文の意味を保ちながら日本語の学習教材として再構成したものです。これはAnthropic公式の日本語訳ではありません。
+Anthropic Academy「Subagents入門（Introduction to subagents）」を、取得できた原文の意味を保ちながら日本語の学習教材として再構成したものです。これはAnthropic公式の日本語訳ではありません。
 
 - レッスン数: 4
 - 日本語へ再構成したレッスン: 4
@@ -14,8 +14,8 @@ Anthropic Academy「Introduction to subagents」を、取得できた原文の�
 
 ## 章情報なし
 
-1. [What are subagents?](lessons/001-what-are-subagents.md)
-2. [Creating a subagent](lessons/002-creating-a-subagent.md)
-3. [Designing effective subagents](lessons/003-designing-effective-subagents.md)
-4. [Using subagents effectively](lessons/004-using-subagents-effectively.md)
+1. [サブエージェントとは何か？（What are subagents?）](lessons/001-what-are-subagents.md)
+2. [サブエージェントの作成（Creating a subagent）](lessons/002-creating-a-subagent.md)
+3. [効果的なサブエージェントの設計（Designing effective subagents）](lessons/003-designing-effective-subagents.md)
+4. [サブエージェントを効果的に使用する（Using subagents effectively）](lessons/004-using-subagents-effectively.md)
 

@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/claude-in-amazon-bedrock/276744 -->
-# Structure with XML tags
+# XMLタグによる構造化（Structure with XML tags）
 
-> 原題: `Structure with XML tags`  
-> 講座: [Claude with Amazon Bedrock](../README.md)  
-> 章: Prompt engineering  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-in-amazon-bedrock/276744)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `Structure with XML tags`
+> 講座: [Amazon BedrockでClaudeを使う（Claude with Amazon Bedrock）](../README.md)
+> 章: プロンプトエンジニアリング（Prompt engineering）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-in-amazon-bedrock/276744)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要
@@ -42,4 +42,4 @@ A: 2件、IMG: 2件
 
 ## 翻訳・要約できなかった箇所
 
-- 出典ページは2回取得を試みましたが、翻訳できる本文を取得できませんでした。内容は推測で補っていません。[Anthropic Academyで元ページを確認する](https://anthropic.skilljar.com/claude-in-amazon-bedrock/276744)。[Anthropic Academyで元ページを確認する](https://anthropic.skilljar.com/claude-in-amazon-bedrock/276744)。[Anthropic Academyで元ページを確認する](https://anthropic.skilljar.com/claude-in-amazon-bedrock/276744)。[Anthropic Academyで元ページを確認する](https://anthropic.skilljar.com/claude-in-amazon-bedrock/276744)。[Anthropic Academyで元ページを確認する](https://anthropic.skilljar.com/claude-in-amazon-bedrock/276744)。
+- 出典ページは2回取得を試みましたが、翻訳できる本文を取得できませんでした。内容は推測で補っていません。[Anthropic Academyで元ページを確認する](https://anthropic.skilljar.com/claude-in-amazon-bedrock/276744)。[Anthropic Academyで元ページを確認する](https://anthropic.skilljar.com/claude-in-amazon-bedrock/276744)。[Anthropic Academyで元ページを確認する](https://anthropic.skilljar.com/claude-in-amazon-bedrock/276744)。[Anthropic Academyで元ページを確認する](https://anthropic.skilljar.com/claude-in-amazon-bedrock/276744)。[Anthropic Academyで元ページを確認する](https://anthropic.skilljar.com/claude-in-amazon-bedrock/276744)。[Anthropic Academyで元ページを確認する](https://anthropic.skilljar.com/claude-in-amazon-bedrock/276744)。[Anthropic Academyで元ページを確認する](https://anthropic.skilljar.com/claude-in-amazon-bedrock/276744)。

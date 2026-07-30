@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/teaching-ai-fluency/327282 -->
-# AI's impact and your discipline
+# AIの影響とあなたの分野（AI's impact and your discipline）
 
-> 原題: `AI's impact and your discipline`  
-> 講座: [Teaching AI Fluency](../README.md)  
-> 章: AI's Impact on disciplinary content  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/teaching-ai-fluency/327282)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `AI's impact and your discipline`
+> 講座: [AIフルエンシーを教える（Teaching AI Fluency）](../README.md)
+> 章: 学問分野へのAIの影響（AI's Impact on disciplinary content）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/teaching-ai-fluency/327282)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要

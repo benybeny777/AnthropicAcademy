@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/introduction-to-agent-skills/434530 -->
-# Troubleshooting skills
+# トラブルシューティングスキル（Troubleshooting skills）
 
-> 原題: `Troubleshooting skills`  
-> 講座: [Introduction to agent skills](../README.md)  
-> 章: 章情報なし  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/introduction-to-agent-skills/434530)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `Troubleshooting skills`
+> 講座: [Agent Skills入門（Introduction to agent skills）](../README.md)
+> 章: 章情報なし
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/introduction-to-agent-skills/434530)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要

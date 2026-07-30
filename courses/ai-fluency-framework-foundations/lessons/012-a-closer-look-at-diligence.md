@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/ai-fluency-framework-foundations/291904 -->
-# A closer look at Diligence
+# 注意深さの深掘り（A closer look at Diligence）
 
-> 原題: `A closer look at Diligence`  
-> 講座: [AI Fluency: Framework & Foundations](../README.md)  
-> 章: Diligence  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-fluency-framework-foundations/291904)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `A closer look at Diligence`
+> 講座: [AIフルエンシー：フレームワークと基礎（AI Fluency: Framework & Foundations）](../README.md)
+> 章: 勤勉さ（Diligence）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-fluency-framework-foundations/291904)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要

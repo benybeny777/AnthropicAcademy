@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/ai-fluency-framework-foundations/291879 -->
-# Generative AI fundamentals
+# 生成AIの基礎（Generative AI fundamentals）
 
-> 原題: `Generative AI fundamentals`  
-> 講座: [AI Fluency: Framework & Foundations](../README.md)  
-> 章: Deep Dive 1: What is Generative AI?  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-fluency-framework-foundations/291879)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `Generative AI fundamentals`
+> 講座: [AIフルエンシー：フレームワークと基礎（AI Fluency: Framework & Foundations）](../README.md)
+> 章: 深掘り1：生成AIとは何か？（Deep Dive 1: What is Generative AI?）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-fluency-framework-foundations/291879)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要

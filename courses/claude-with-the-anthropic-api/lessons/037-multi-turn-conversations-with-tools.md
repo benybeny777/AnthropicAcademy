@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/claude-with-the-anthropic-api/287750 -->
-# Multi-turn conversations with tools
+# ツールを使ったマルチターン会話（Multi-turn conversations with tools）
 
-> 原題: `Multi-turn conversations with tools`  
-> 講座: [Building with the Claude API](../README.md)  
-> 章: Tool use with Claude  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-with-the-anthropic-api/287750)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `Multi-turn conversations with tools`
+> 講座: [Claude APIによる開発（Building with the Claude API）](../README.md)
+> 章: Claudeを使ったツールの使用（Tool use with Claude）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-with-the-anthropic-api/287750)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要

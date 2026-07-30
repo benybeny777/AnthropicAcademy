@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/claude-with-google-vertex/289161 -->
-# A typical eval workflow
+# 典型的な評価ワークフロー（A typical eval workflow）
 
-> 原題: `A typical eval workflow`  
-> 講座: [Claude on Google Cloud](../README.md)  
-> 章: Prompt evaluation  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-with-google-vertex/289161)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `A typical eval workflow`
+> 講座: [Google CloudでClaudeを使う（Claude on Google Cloud）](../README.md)
+> 章: プロンプト評価（Prompt evaluation）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-with-google-vertex/289161)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要

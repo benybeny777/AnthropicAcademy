@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/introduction-to-claude-cowork/485947 -->
-# Claude in Chrome
+# ChromeでのClaude（Claude in Chrome）
 
-> 原題: `Claude in Chrome`  
-> 講座: [Introduction to Claude Cowork](../README.md)  
-> 章: Use Claude wherever you work  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/introduction-to-claude-cowork/485947)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `Claude in Chrome`
+> 講座: [Claude Cowork入門（Introduction to Claude Cowork）](../README.md)
+> 章: 仕事でClaudeを使う（Use Claude wherever you work）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/introduction-to-claude-cowork/485947)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要

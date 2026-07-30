@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/model-context-protocol-advanced-topics/296287 -->
-# The StreamableHTTP transport
+# StreamableHTTPトランスポート（The StreamableHTTP transport）
 
-> 原題: `The StreamableHTTP transport`  
-> 講座: [Model Context Protocol: Advanced Topics](../README.md)  
-> 章: Transports and communication  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/model-context-protocol-advanced-topics/296287)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `The StreamableHTTP transport`
+> 講座: [Model Context Protocol：高度なトピック（Model Context Protocol: Advanced Topics）](../README.md)
+> 章: 輸送とコミュニケーション（Transports and communication）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/model-context-protocol-advanced-topics/296287)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要

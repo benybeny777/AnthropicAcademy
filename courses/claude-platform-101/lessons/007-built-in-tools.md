@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/claude-platform-101/486258 -->
-# Built-in tools
+# 組み込みツール（Built-in tools）
 
-> 原題: `Built-in tools`  
-> 講座: [Claude Platform 101](../README.md)  
-> 章: Extending your Agent  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-platform-101/486258)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `Built-in tools`
+> 講座: [Claude Platform入門（Claude Platform 101）](../README.md)
+> 章: エージェントの拡張（Extending your Agent）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-platform-101/486258)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要  

@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/ai-fluency-for-small-businesses/483606 -->
-# Transparent AI use
+# 透明性のあるAI利用（Transparent AI use）
 
-> 原題: `Transparent AI use`  
-> 講座: [AI Fluency for Small Businesses](../README.md)  
-> 章: The Delegation-Diligence loop  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-fluency-for-small-businesses/483606)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `Transparent AI use`
+> 講座: [中小企業のためのAIフルエンシー（AI Fluency for Small Businesses）](../README.md)
+> 章: 委任と勤勉のループ（The Delegation-Diligence loop）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-fluency-for-small-businesses/483606)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要

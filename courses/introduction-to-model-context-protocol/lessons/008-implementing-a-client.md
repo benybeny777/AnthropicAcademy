@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/introduction-to-model-context-protocol/296696 -->
-# Implementing a client
+# クライアントの実装（Implementing a client）
 
-> 原題: `Implementing a client`  
-> 講座: [Introduction to Model Context Protocol](../README.md)  
-> 章: Connecting with MCP clients  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/introduction-to-model-context-protocol/296696)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `Implementing a client`
+> 講座: [Model Context Protocol入門（Introduction to Model Context Protocol）](../README.md)
+> 章: MCPクライアントとの接続（Connecting with MCP clients）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/introduction-to-model-context-protocol/296696)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要

@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/ai-fluency-for-small-businesses/483578 -->
-# AI Fluency for small businesses
+# 中小企業のためのAIリテラシー（AI Fluency for small businesses）
 
-> 原題: `AI Fluency for small businesses`  
-> 講座: [AI Fluency for Small Businesses](../README.md)  
-> 章: Introduction and AI Fluency framework  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-fluency-for-small-businesses/483578)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `AI Fluency for small businesses`
+> 講座: [中小企業のためのAIフルエンシー（AI Fluency for Small Businesses）](../README.md)
+> 章: 導入とAIリテラシーフレームワーク（Introduction and AI Fluency framework）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-fluency-for-small-businesses/483578)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要

@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/claude-101/385338 -->
-# What's next?
+# 次のステップは？（What's next?）
 
-> 原題: `What's next?`  
-> 講座: [Claude 101](../README.md)  
-> 章: Conclusion & certificate  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-101/385338)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `What's next?`
+> 講座: [Claude入門（Claude 101）](../README.md)
+> 章: 結論と証明書（Conclusion & certificate）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-101/385338)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要  

@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/ai-fluency-for-students/326790 -->
-# Welcome to AI Fluency for students
+# 学生のためのAIリテラシーへようこそ（Welcome to AI Fluency for students）
 
-> 原題: `Welcome to AI Fluency for students`  
-> 講座: [AI Fluency for students](../README.md)  
-> 章: Introduction and AI Fluency Framework  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-fluency-for-students/326790)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `Welcome to AI Fluency for students`
+> 講座: [学生のためのAIフルエンシー（AI Fluency for students）](../README.md)
+> 章: 導入とAIリテラシーフレームワーク（Introduction and AI Fluency Framework）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-fluency-for-students/326790)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要

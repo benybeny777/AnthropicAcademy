@@ -18,6 +18,8 @@ Anthropic Academyで確認できた講座を、日本語の学習教材として
 
 各ページには原題、講座、章、Anthropic Academyの出典URL、ローカル出典ファイル名、取得日を表示しています。本文を取得できなかった動画・演習・クイズ等は推測で補わず、元ページへのリンクとともに明記しています。
 
+講座名・章名・レッスン名は `日本語タイトル（English original）` の形式で併記しています。
+
 ## 閲覧方法
 
 GitHubで `courses/README.md` を開くだけで閲覧できます。ローカルサーバーやWebアプリの起動は不要です。
@@ -52,6 +54,7 @@ AnthropicAcademy/
 │        └─ NNN-lesson-name.md  # 日本語教材
 ├─ scripts/
 │  ├─ generate-markdown.mjs     # ローカル作業用の生成スクリプト
+│  ├─ generate-title-translations.mjs # タイトル日英対応表の生成
 │  └─ validate-markdown.mjs     # 件数・リンク・文字化け等の検証
 ├─ sources/                     # 既存のClaude 101調査資料
 └─ README.md

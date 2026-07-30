@@ -13,28 +13,28 @@ Anthropic Academyで確認できた全講座を、GitHub上で参照しやすい
 
 | 講座 | レッスン | 再構成済み | 本文不足 |
 |---|---:|---:|---:|
-| [Claude入門](claude-101/README.md)<br><sub>Claude 101</sub> | 14 | 13 | 1 |
-| [Claude Code入門](claude-code-101/README.md)<br><sub>Claude Code 101</sub> | 13 | 11 | 2 |
-| [Claude Platform入門](claude-platform-101/README.md)<br><sub>Claude Platform 101</sub> | 14 | 13 | 1 |
-| [Claude Cowork入門](introduction-to-claude-cowork/README.md)<br><sub>Introduction to Claude Cowork</sub> | 15 | 14 | 1 |
-| [Claude Code実践](claude-code-in-action/README.md)<br><sub>Claude Code in Action</sub> | 10 | 9 | 1 |
-| [AIフルエンシー：フレームワークと基礎](ai-fluency-framework-foundations/README.md)<br><sub>AI Fluency: Framework & Foundations</sub> | 15 | 14 | 1 |
-| [Claude APIによる開発](claude-with-the-anthropic-api/README.md)<br><sub>Building with the Claude API</sub> | 85 | 1 | 84 |
-| [Model Context Protocol入門](introduction-to-model-context-protocol/README.md)<br><sub>Introduction to Model Context Protocol</sub> | 14 | 0 | 14 |
-| [教育者のためのAIフルエンシー](ai-fluency-for-educators/README.md)<br><sub>AI Fluency for educators</sub> | 5 | 4 | 1 |
-| [学生のためのAIフルエンシー](ai-fluency-for-students/README.md)<br><sub>AI Fluency for students</sub> | 6 | 6 | 0 |
-| [Model Context Protocol：高度なトピック](model-context-protocol-advanced-topics/README.md)<br><sub>Model Context Protocol: Advanced Topics</sub> | 15 | 3 | 12 |
-| [Amazon BedrockでClaudeを使う](claude-in-amazon-bedrock/README.md)<br><sub>Claude with Amazon Bedrock</sub> | 83 | 0 | 83 |
-| [Google CloudでClaudeを使う](claude-with-google-vertex/README.md)<br><sub>Claude on Google Cloud</sub> | 93 | 1 | 92 |
-| [AIフルエンシーを教える](teaching-ai-fluency/README.md)<br><sub>Teaching AI Fluency</sub> | 8 | 8 | 0 |
-| [非営利団体のためのAIフルエンシー](ai-fluency-for-nonprofits/README.md)<br><sub>AI Fluency for nonprofits</sub> | 10 | 9 | 1 |
-| [Agent Skills入門](introduction-to-agent-skills/README.md)<br><sub>Introduction to agent skills</sub> | 6 | 6 | 0 |
-| [Subagents入門](introduction-to-subagents/README.md)<br><sub>Introduction to subagents</sub> | 4 | 4 | 0 |
-| [AIの能力と限界](ai-capabilities-and-limitations/README.md)<br><sub>AI Capabilities and Limitations</sub> | 14 | 13 | 1 |
-| [中小企業のためのAIフルエンシー](ai-fluency-for-small-businesses/README.md)<br><sub>AI Fluency for Small Businesses</sub> | 10 | 9 | 1 |
-| [開発者のためのAIフルエンシー](ai-fluency-for-builders/README.md)<br><sub>AI Fluency for Builders</sub> | 10 | 9 | 1 |
-| [pK–12教育者のためのAIフルエンシー](ai-fluency-for-pk12-educators/README.md)<br><sub>AI Fluency for pK–12 Educators</sub> | 11 | 10 | 1 |
-| [pK–12講師養成：AIフルエンシー](ai-fluency-for-pk-12-train-the-trainer/README.md)<br><sub>AI Fluency for pK-12 Train the Trainer</sub> | 4 | 3 | 1 |
+| [Claude入門（Claude 101）](claude-101/README.md) | 14 | 13 | 1 |
+| [Claude Code入門（Claude Code 101）](claude-code-101/README.md) | 13 | 11 | 2 |
+| [Claude Platform入門（Claude Platform 101）](claude-platform-101/README.md) | 14 | 13 | 1 |
+| [Claude Cowork入門（Introduction to Claude Cowork）](introduction-to-claude-cowork/README.md) | 15 | 14 | 1 |
+| [Claude Code実践（Claude Code in Action）](claude-code-in-action/README.md) | 10 | 9 | 1 |
+| [AIフルエンシー：フレームワークと基礎（AI Fluency: Framework & Foundations）](ai-fluency-framework-foundations/README.md) | 15 | 14 | 1 |
+| [Claude APIによる開発（Building with the Claude API）](claude-with-the-anthropic-api/README.md) | 85 | 1 | 84 |
+| [Model Context Protocol入門（Introduction to Model Context Protocol）](introduction-to-model-context-protocol/README.md) | 14 | 0 | 14 |
+| [教育者のためのAIフルエンシー（AI Fluency for educators）](ai-fluency-for-educators/README.md) | 5 | 4 | 1 |
+| [学生のためのAIフルエンシー（AI Fluency for students）](ai-fluency-for-students/README.md) | 6 | 6 | 0 |
+| [Model Context Protocol：高度なトピック（Model Context Protocol: Advanced Topics）](model-context-protocol-advanced-topics/README.md) | 15 | 3 | 12 |
+| [Amazon BedrockでClaudeを使う（Claude with Amazon Bedrock）](claude-in-amazon-bedrock/README.md) | 83 | 0 | 83 |
+| [Google CloudでClaudeを使う（Claude on Google Cloud）](claude-with-google-vertex/README.md) | 93 | 1 | 92 |
+| [AIフルエンシーを教える（Teaching AI Fluency）](teaching-ai-fluency/README.md) | 8 | 8 | 0 |
+| [非営利団体のためのAIフルエンシー（AI Fluency for nonprofits）](ai-fluency-for-nonprofits/README.md) | 10 | 9 | 1 |
+| [Agent Skills入門（Introduction to agent skills）](introduction-to-agent-skills/README.md) | 6 | 6 | 0 |
+| [Subagents入門（Introduction to subagents）](introduction-to-subagents/README.md) | 4 | 4 | 0 |
+| [AIの能力と限界（AI Capabilities and Limitations）](ai-capabilities-and-limitations/README.md) | 14 | 13 | 1 |
+| [中小企業のためのAIフルエンシー（AI Fluency for Small Businesses）](ai-fluency-for-small-businesses/README.md) | 10 | 9 | 1 |
+| [開発者のためのAIフルエンシー（AI Fluency for Builders）](ai-fluency-for-builders/README.md) | 10 | 9 | 1 |
+| [pK–12教育者のためのAIフルエンシー（AI Fluency for pK–12 Educators）](ai-fluency-for-pk12-educators/README.md) | 11 | 10 | 1 |
+| [pK–12講師養成：AIフルエンシー（AI Fluency for pK-12 Train the Trainer）](ai-fluency-for-pk-12-train-the-trainer/README.md) | 4 | 3 | 1 |
 
 ## 読み方
 

@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/claude-with-the-anthropic-api/287763 -->
-# Introducing Retrieval Augmented Generation
+# RAGの紹介（Introducing Retrieval Augmented Generation）
 
-> 原題: `Introducing Retrieval Augmented Generation`  
-> 講座: [Building with the Claude API](../README.md)  
-> 章: RAG and Agentic Search  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-with-the-anthropic-api/287763)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `Introducing Retrieval Augmented Generation`
+> 講座: [Claude APIによる開発（Building with the Claude API）](../README.md)
+> 章: RAGとエージェント検索（RAG and Agentic Search）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-with-the-anthropic-api/287763)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要

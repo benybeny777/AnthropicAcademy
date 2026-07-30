@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/introduction-to-model-context-protocol/297196 -->
-# Final assessment on MCP
+# MCPの最終評価（Final assessment on MCP）
 
-> 原題: `Final assessment on MCP`  
-> 講座: [Introduction to Model Context Protocol](../README.md)  
-> 章: Assessment and wrap Up  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/introduction-to-model-context-protocol/297196)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `Final assessment on MCP`
+> 講座: [Model Context Protocol入門（Introduction to Model Context Protocol）](../README.md)
+> 章: 評価とまとめ（Assessment and wrap Up）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/introduction-to-model-context-protocol/297196)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要

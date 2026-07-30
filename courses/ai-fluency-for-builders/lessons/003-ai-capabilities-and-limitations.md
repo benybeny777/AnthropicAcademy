@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/ai-fluency-for-builders/485882 -->
-# AI capabilities & limitations
+# AIの能力と限界（AI capabilities & limitations）
 
-> 原題: `AI capabilities & limitations`  
-> 講座: [AI Fluency for Builders](../README.md)  
-> 章: How AI works  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-fluency-for-builders/485882)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `AI capabilities & limitations`
+> 講座: [開発者のためのAIフルエンシー（AI Fluency for Builders）](../README.md)
+> 章: AIの仕組み（How AI works）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-fluency-for-builders/485882)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要

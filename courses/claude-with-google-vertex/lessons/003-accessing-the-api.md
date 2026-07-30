@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/claude-with-google-vertex/289151 -->
-# Accessing the API
+# APIへのアクセス（Accessing the API）
 
-> 原題: `Accessing the API`  
-> 講座: [Claude on Google Cloud](../README.md)  
-> 章: Accessing Claude with the API  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-with-google-vertex/289151)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `Accessing the API`
+> 講座: [Google CloudでClaudeを使う（Claude on Google Cloud）](../README.md)
+> 章: APIによるClaudeへのアクセス（Accessing Claude with the API）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/claude-with-google-vertex/289151)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要

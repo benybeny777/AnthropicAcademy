@@ -1,11 +1,11 @@
 <!-- generated-from: https://anthropic.skilljar.com/ai-fluency-for-builders/486165 -->
-# Closure & looking forward
+# 締めくくりと展望（Closure & looking forward）
 
-> 原題: `Closure & looking forward`  
-> 講座: [AI Fluency for Builders](../README.md)  
-> 章: Wrapping up  
-> 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-fluency-for-builders/486165)  
-> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）  
+> 原題: `Closure & looking forward`
+> 講座: [開発者のためのAIフルエンシー（AI Fluency for Builders）](../README.md)
+> 章: 締めくくり（Wrapping up）
+> 出典: [Anthropic Academy](https://anthropic.skilljar.com/ai-fluency-for-builders/486165)
+> ローカル出典: `sources/catalog-2026-07-30.json`（Git管理対象外の作業用ファイル）
 > 取得日: 2026-07-30
 
 ## 概要
